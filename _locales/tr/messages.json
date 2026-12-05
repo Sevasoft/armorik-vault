@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Parolalar, kartlar, PIN kodları ve notlar için kasa — şifreli, çevrimdışı, kontrolünüzde.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Kilidi aç",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Kilitle",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Ara…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Kaydet",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Sil",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Kasa",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Kasa oluştur",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Ana parola",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Yeni ana parola",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Ana parola tekrar",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Bu sitenin şifresi yok.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(dahili sayfa)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Parolaları bir sayfada yönet — mobilde kullanışlı",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Geri",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "İptal",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Ayarlar",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Kayıt türü",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Parola / giriş",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Ödeme kartı",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Not",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Tüm türler",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷tüm etiketler",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Kullanıcı adı",
+    "description": "username"
+  },
+  "password": {
+    "message": "Parola",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Oluştur",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Uzunluk: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Semboller",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Başlık",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Notlar",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Etiketler — virgülle ayrılmış",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Oluşturuldu",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Son kullanım",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP sırrı (2FA kodları)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kart numarası",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kart sahibi",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Son kullanma",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Banka / kart notu",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kart PIN’i",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Son parolalar (tıkla = kopyala):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Seçilenleri sil",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sırala: son kullanılan",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sırala: siteye göre",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sırala: en uzun süredir kullanılmayan",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sırala: en yeni",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "olmadan kasaya erişemezsiniz — kurtarılamaz.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Ad",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Parolalar eşleşmiyor",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "En az 4 karakter",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(isimsiz)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Silme hatası",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Geçerli siteye göre filtrelendi — tıklayarak değiştir",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Kopyalamak için tıkla",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Sık kullanılanlardan kaldır",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Sık kullanılanlara ekle",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Kayıt gerçekten silinsin mi? Geri alınamaz.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Not boş",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Kart numarasını girin",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "PIN’i girin",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Site ve parolayı girin",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "zayıf parola",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "orta parola",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "güçlü parola",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "mükemmel parola",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "ödeme kartı",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Genel",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Eşitleme",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Yedekler",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Araçlar",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Eklenti",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Otomatik doldurma",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Güvenlik",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Depolama",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Site tam olarak bir hesaba sahipken otomatik doldur",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Doldururken tüm kasada ara (yabancı siteler bile)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Parolaları alan adına göre eşleştir (yalnızca tam host değil)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Hareketsizlik sonrası otomatik kilitle",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "asla",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 dakika",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 dakika",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 saat",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 saat",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Yerel — yalnızca bu cihaz (pratikte sınırsız)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — eşitlenmiş (~100 KB sınırı)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Önerisiz siteler",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Eklenti güncellemeleri",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "about:addons’da eklenti yönetimini aç",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Parola denetimi",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Denetimi çalıştır",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Dışa / içe aktar",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Dışa aktar (şifreli)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Dışa aktar (şifresi çözülmüş JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Firefox’tan CSV dışa aktarma",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Seçilenleri içe aktar",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "İçe aktarma önizlemesi",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Tehlikeli bölge",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Tüm kayıtları sil",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Tüm kasayı sil",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Son kullanıma göre temizleme",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "6 aydan eski",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "1 yıldan eski",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "2 yıldan eski",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "5 yıldan eski",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Eşleştir",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Eşleştir",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Eşleştirme kodu oluştur",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Veri sızıntısı kontrolü",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Şifreli dışa aktarma yalnızca aynı ana parola ile içe aktarılabilir. Şifresi çözülmüş dışa aktarma ve Firefox CSV dışa aktarması parolaları açık metin olarak içerir — içe aktardıktan sonra dosyayı silin.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "İçe aktarılacak kayıtları işaretleyin — değerler kaydetmeden önce düzenlenebilir. Kopyalar önceden işaretsizdir.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Seçilen süreden daha eski \"son kullanım\" (veya oluşturma) tarihine sahip kayıtları siler. Geri alınamaz.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Yeni sürümler kendiliğinden yüklenir (günde bir kontrol). Manuel kontrol: eklenti yönetimini açın.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Kasa sağlığı kontrolü: zayıf ve tekrar kullanılan parolalar. En büyük risk parola geri dönüşümüdür — bir sitedeki sızıntı diğerlerinin tümünü tehlikeye atar.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "İnternete saldırıya uğramış sitelerin parola veritabanları sürekli sızıyor — toplamda milyarlarca kayıt. Bu kontrol tüm parolalarınızı Have I Been Pwned veritabanı ile karşılaştırır.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Parolanız bir sızıntıda görünüyorsa, onu herkesçe bilinen kabul edin — saldırganlar onu tüm hizmetlerde otomatik olarak dener. Böyle bir parola kullanıldığı her yerde derhal değiştirilmelidir.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Gizlilik: kontrol anonimdir (k-anonimlik yöntemi). Yalnızca parola özetinin ilk 5 karakteri gönderilir — parolanın kendisi bilgisayarınızdan asla çıkmaz.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Kontrol internet bağlantısı gerektirir ve büyük bir kasada onlarca saniye sürer.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Yalnızca parolaları siler — ana parola, ayarlar ve never-list kalır.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Tüm parolaları ve ana parolayı siler (eşitlenmiş veriler dahil).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Kasa kilitli — yan panelden kilidini açın.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Hesaplanıyor…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Hiçbiri",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Kasa düzgün — zayıf veya tekrar kullanılan parola yok.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: sızdırılmış veri tabanlarında hiçbir parola bulunamadı.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Tekrar kullanılan parolalar:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Zayıf parolalar:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Sızdırılmış veri tabanlarında bulunan parolalar (HIBP) — en kısa sürede değiştirin:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Dışa aktarım tüm parolaları OKUNUR halde içerir. Devam edilsin mi?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Ana parola değiştirildi",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (yerel, senkronizasyon yok)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Yerel mod: parolalar yalnızca bu cihazda kalır ve senkronize edilmez.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Geçersiz veya süresi dolmuş kod",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Eşleştirme kodunu girin",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "TÜM parola kayıtları gerçekten silinsin mi? Ana parola kalır. Geri alınamaz.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Tüm kasa gerçekten SİLİNSİN mi? Bu işlem geri alınamaz.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Elle açın: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontrol Firefox'a iade edildi — FF ayarlarında etkinleştirin.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · son hata: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Son uyarı — parolalar kalıcı olarak kaybedilecek. Devam edilsin mi?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "FF ayarlarındaki anahtar artık bu eklenti tarafından kontrol ediliyor.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Sunucu HTTPS üzerinde çalışmalı — aksi halde belirteç okunabilir şekilde gider",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Sunucu kod vermedi — güncel sunucu sürümü kurulu mu?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "sunucu erişilemiyor: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ sunucu hiçbir sürüm kaydetmiyor",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Yan paneli araç çubuğundaki anahtar simgesiyle açın",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Dosya okunamıyor: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Eşleştirildi ve kaydedildi — senkronizasyon aktif",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF parola yöneticisi devre dışı bırakıldı ve eklenti tarafından kilitlendi (doğrulandı).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "xpi indiriliyor — ardından about:addons → ⚙ → Dosyadan eklenti yükle",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "indir",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Bu tarayıcı FF ayarlarının kontrolünü desteklemiyor.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Bu cihaz henüz eşleştirilmedi — önce kodu aşağıdaki alana girin ve Eşleştir'e tıklayın.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Kasa sunucudan güncellendi",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Kasa güncel",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Kasa kilitli",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Kasa kilitli — yan panelde kilidini açın",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Kasa sunucuya yüklendi",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Kasa bu arada kilitlendi — kilidini açın ve tekrar deneyin",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Kaydedildi",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Kaydedildi",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Tüm kayıtlar silindi",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Sunucu URL'sini ve belirteci doldurun (min. 16 karakter)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " ~100 KB sync kotasından",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " kayıt içe aktarıldı",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "İçe aktarılacak bir şey yok — kayıtları işaretleyin",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Kapalı",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 $1 şifresi kaydedilsin mi?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(kullanıcı adı yok)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Yeni ana şifre",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Ana şifre",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Kilidini aç ve kaydet",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Kasa oluştur ve kaydet",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Görmezden gelmek",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Bu site için asla",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Bu site artık tasarruf sunmayacak",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Ana şifre en az 4 karakterden oluşmalıdır",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Ana şifreyi girin",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Kasa mevcut değil",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Şifre kasasının kilidini aç",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Oturum açma kimlik bilgilerini doldurun",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Kasa kilitli",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(isim yok)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Başlığı düzenle",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Giriş başlığı…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Kasadaki diğerleri",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Bu site için şifre yok — yukarıda arayın",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Kasa zaten mevcut",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Yanlış ana şifre",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Bozuk kasa verileri",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Kasanın bir kısmı yardımcı depolama uzantısındadır; bunu about:debugging'e yükleyin ve tekrar deneyin.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Bozuk kasa verileri (yardımcı depolama)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Kasanın şifresi çözülemiyor",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Kasanın ~95 KB'tan fazla olması gerekir; başka bir ~95 KB senkronizasyon kotası için tamamlayıcı depolama uzantısını yükleyin.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Tamamlayıcı depolama:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Depolama kotasını senkronize edin.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "sunucuya ulaşılamıyor",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "CSV'de oturum açma kimlik bilgileri bulunamadı",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Şifrelenmiş dışa aktarma farklı bir ana parolaya ait",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Dosyanın şifresi çözülemiyor",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Bilinmeyen dosya biçimi",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Dosya şifre içermiyor",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Kasa boş",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Giriş bulunamadı",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Girişte TOTP yok",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Geçersiz TOTP sırrı",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Geçersiz TOTP sırrı (ör. 2FA QR kurulumundan base32 bekleniyor)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kısa (< 8 karakter)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "ortak şifre",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "yeterince karmaşık değil",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Geçerli siteye göre filtrelendi — filtreyi devre dışı bırakmak/etkinleştirmek için tıklayın",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 girişleri",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 seçildi",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "$1 girişleri silinsin mi? Geri döndürülemez.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Oluşturuldu: $1 · Son kullanılan: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ diğer girişler aynı şifreyi kullanır ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Şifre gücü: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "$1'lerde yeni",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "İndirilenleri dışa aktar",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "$1 içe aktarıldı, $2 kopyaları atlandı",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "En az 4 karakter",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Şifreler eşleşmiyor",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Hata",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Uzunluk:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Şifre oluşturucu",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Parolalar ana parolayla şifrelenir ve Firefox Sync aracılığıyla senkronize edilir.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopyala",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kodu kopyala",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Ayarlar",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Son şifreler (tıklayın = kopyalayın):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Yeni giriş",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Başlık",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Yönetim sayfasını aç",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Siteyi yeni sekmede aç",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Favorilere sabitle",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "5 dakika sormayın",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Bir ana şifre seçin.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "o olmadan kasaya erişemezsiniz; kurtarılamaz.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "örneğin JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "örneğin Benim bankam, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "iş, banka",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— iki faktörlü kurulumunuzdan base32",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "- virgülle ayrılmış",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopyala",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷tüm etiketler",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Banka / kart notu",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kart sahibi",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Ana şifre",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Yeni ana şifre",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Seçileni sil",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Şifreli dışa aktarmayı indirin",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Giriş türü",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Kaydetmek",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Kullanıcı adı",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kart numarası",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sırala: son kullanılan",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sırala: siteye göre",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Geri",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Ayarlar",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Ödeme kartı",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Not",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Notlar",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Şifre / giriş",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Kasa henüz mevcut değil. Bir ana şifre seçin; tüm verileri koruyacaktır. Bu olmadan hiç kimse şifrelere erişemez.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Uzantı güncellemeleri",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Otomatik doldurma",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Dışa aktarma (şifresi çözülmüş JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Dışa aktarma (şifreli)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Tehlike bölgesi",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Önizlemeyi içe aktar",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Yapılandırılmış cihazdaki kodu buraya kopyalayın",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Uzantı yönetimini about:addons'da açın",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Son kullanıma göre temizle",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Telefon veya yeni cihaz ekleme:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Mevcut ana şifre",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Şimdi senkronize et",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Kasanın tamamını sil",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Yerleşik Firefox şifre yöneticisini devre dışı bırakın",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Kaydetme teklifi olmayan siteler",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Güvenlik",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "İhlalleri kontrol edin",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Ana şifreyi değiştir",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Ana şifreyi değiştir",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "önceden yapılandırılmış cihazda bir kod oluşturun ve bunu yenisine kopyalayın; her şey otomatik olarak ayarlanır.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "uzantı verilerini senkronize etmiyor",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "kullanım tarihi olmayan girişler dahil",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "Tümü",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "şifrelenmiş",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Kasa depolama",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Depolamayı Yerel olarak değiştirin ve yeniden deneyin",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Uyarı:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(yıllardır düzeltmedikleri bir Mozilla hatası). Bu nedenle kasayı kendi sunucumuz aracılığıyla senkronize ediyoruz - kesinlikle",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", hiç kimse şifreleri okuyamaz, o sunucu bile. Bilgisayarda hiçbir şey yapmanıza gerek yoktur: ayarlar otomatik olarak aktarılır.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — şifre yönetimi (sayfa)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Kasa kilitli — açık",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "$1 için şifre yok",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Şifre kasasını aç",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Göstermek",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Kilidi aç"
+  },
+  "cxError": {
+    "message": "Hata"
+  },
+  "cxSearchVault": {
+    "message": "Kasayı arayın…"
+  }
+}

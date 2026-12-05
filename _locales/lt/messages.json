@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Seifas slaptažodžiams, kortelėms, PIN kodams ir užrašams — šifruotas, neprisijungus, jūsų kontroliuojamas.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Atrakinti",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Užrakinti",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Ieškoti…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Išsaugoti",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Ištrinti",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Seifas",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Sukurti saugyklą",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Pagrindinis slaptažodis",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Naujas pagrindinis slaptažodis",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Pagrindinis slaptažodis dar kartą",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Nėra šios svetainės slaptažodžio.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(vidinis puslapis)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Tvarkyti slaptažodžius puslapyje — patogu mobiliajame",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Atgal",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Atšaukti",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Nustatymai",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Įrašo tipas",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Slaptažodis / prisijungimas",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Mokėjimo kortelė",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Užrašas",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Visų tipų",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 visos etiketės",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Žiniatinklis (hostas)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Vartotojo vardas",
+    "description": "username"
+  },
+  "password": {
+    "message": "Slaptažodis",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generuoti",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Ilgis: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Simboliai",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Pavadinimas",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Pastabos",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Žymos",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Sukurta",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Paskutinį kartą naudota",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP paslaptis (2FA kodai)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kortelės numeris",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kortelės turėtojas",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Galiojimas",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bankas / kortelės pastaba",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kortelės PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Naujausi slaptažodžiai (spustelėjimas = kopijuoti):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Ištrinti pasirinktus",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Rikiuoti: paskutinį kartą naudoti",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Rikiuoti: pagal svetainę",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Rūšiuoti: ilgiausiai nenaudotas",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Rūšiuoti: naujausias",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "be jo nepateksite į seifą — jo negalima atkurti.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Pavadinimas",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Slaptažodžiai nesutampa",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Bent 4 simboliai",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(be pavadinimo)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Klaida trinant",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtruota pagal dabartinę svetainę — spustelėkite perjungti",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Spustelėkite kopijuoti",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Pašalinti iš mėgstamiausių",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Pridėti prie mėgstamiausių",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Tikrai ištrinti įrašą? Neatšaukiama.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Užrašas tuščias",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Įveskite kortelės numerį",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Įveskite PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Įveskite svetainę ir slaptažodį",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "silpnas slaptažodis",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "vidutinis slaptažodis",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "stiprus slaptažodis",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "puikus slaptažodis",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "mokėjimo kortelė",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Bendra",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sinchronizavimas",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Atsarginės kopijos",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Įrankiai",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Papildinys",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automatinis užpildymas",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Saugumas",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Saugykla",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automatiškai užpildyti, kai svetainė turi tiksliai vieną paskyrą",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Pildant ieškoti visame seife (net svetimose svetainėse)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Slaptažodžius derinti pagal domeną (ne tik tikslų mazgą)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automatiškai užrakinti po neaktyvumo",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "niekada",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minutės",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minučių",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 valanda",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 valandos",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Vietinis – tik šis įrenginys (praktiškai neribotas)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "„Firefox“ sinchronizavimas – sinchronizuotas (apribojimas ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Svetainės be pasiūlymo",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Papildinio naujinimai",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Atidaryti papildinio valdymą about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Slaptažodžių auditas",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Vykdyti auditą",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Eksportas / importas",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Eksportas (šifruotas)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Eksportas (iššifruotas JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV eksportas iš Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importuoti pasirinktus",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Importo peržiūra",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Pavojinga zona",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Ištrinti visus įrašus",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Išvalyti visą seifą",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Valymas pagal paskutinį naudojimą",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "senesni nei 6 mėnesiai",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "senesni nei 1 metai",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "senesni nei 2 metai",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "senesni nei 5 metai",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Suporuoti",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Suporuoti",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generuoti poravimo kodą",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Duomenų nutekėjimo patikra",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Šifruotą eksportą galima importuoti tik su tuo pačiu pagrindiniu slaptažodžiu. Iššifruotas eksportas ir CSV eksportas iš Firefox turi slaptažodžius atvirai — po importo failą ištrinkite.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Pažymėkite importuotinus įrašus — reikšmes galima redaguoti prieš išsaugant. Dublikatai yra iš anksto atžymėti.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Ištrina įrašus, kurių \"paskutinį kartą naudota\" (arba sukurta) yra senesnė nei pasirinktas laikotarpis. Neatšaukiama.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Naujos versijos įdiegiamos automatiškai (tikrinama kartą per dieną). Rankinis tikrinimas: atidarykite papildinio valdymą.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Seifo sveikatos patikra: silpni ir pakartotinai naudojami slaptažodžiai. Didžiausia rizika yra slaptažodžių perdirbimas — nutekėjimas iš vienos svetainės kelia pavojų visoms kitoms.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Internete nuolat nuteka nulaužtų svetainių slaptažodžių duomenų bazės — milijardai įrašų. Ši patikra lygina visus jūsų slaptažodžius su Have I Been Pwned duomenų baze.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Jei jūsų slaptažodis pasirodo nutekėjime, laikykite jį viešai žinomu — užpuolikai jį automatiškai išbandys visose paslaugose. Tokį slaptažodį būtina nedelsiant pakeisti visur, kur jis naudojamas.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privatumas: patikra yra anoniminė (k-anonimiškumo metodas). Siunčiami tik pirmi 5 slaptažodžio maišos simboliai — pats slaptažodis niekada neišeina iš jūsų kompiuterio.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Patikrai reikalingas interneto ryšys ir su dideliu seifu trunka dešimtis sekundžių.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Ištrina tik slaptažodžius — pagrindinis slaptažodis, nustatymai ir never-list lieka.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Ištrina visus slaptažodžius ir pagrindinį slaptažodį (įskaitant sinchronizuotus duomenis).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Seifas užrakintas — atrakinkite jį šoninėje juostoje.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Skaičiuojama…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Nėra",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Seifas tvarkingas — nėra silpnų ar pakartotinai naudojamų slaptažodžių.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: nė vienas slaptažodis nerastas nutekėjusiose duomenų bazėse.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Pakartotinai naudojami slaptažodžiai:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Silpni slaptažodžiai:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Nutekėjusiose duomenų bazėse rasti slaptažodžiai (HIBP) — pakeiskite juos kuo greičiau:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Eksporte yra visi slaptažodžiai ĮSKAITOMI. Tęsti?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Pagrindinis slaptažodis pakeistas",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (vietinis, be sinchronizavimo)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Vietinis režimas: slaptažodžiai liks tik šiame įrenginyje ir nebus sinchronizuojami.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Neteisingas arba pasibaigęs kodas",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Įveskite susiejimo kodą",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Tikrai ištrinti VISUS slaptažodžių įrašus? Pagrindinis slaptažodis lieka. Neatšaukiama.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Tikrai IŠTRINTI visą seifą? Šis veiksmas neatšaukiamas.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Atidarykite rankiniu būdu: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Valdymas grąžintas Firefox — įjunkite FF nustatymuose.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · paskutinė klaida: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Paskutinis įspėjimas — slaptažodžiai bus visam laikui prarasti. Tęsti?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "FF nustatymų jungiklį dabar valdo šis priedas.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Serveris turėtų veikti per HTTPS — kitaip prieigos raktas keliauja įskaitomas",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Serveris neišdavė kodo — ar įdiegta dabartinė serverio versija?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "serveris nepasiekiamas: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ serveris neregistruoja versijos",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Atidarykite šoninę juostą per rakto piktogramą įrankių juostoje",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Failo nepavyksta perskaityti: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Susieta ir išsaugota — sinchronizavimas aktyvus",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF slaptažodžių tvarkyklė išjungta ir užblokuota priedo (patikrinta).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Atsisiunčia xpi — tada about:addons → ⚙ → Įdiegti priedą iš failo",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "atsisiųsti",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Ši naršyklė nepalaiko FF nustatymų valdymo.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Šis įrenginys dar nesusietas — pirma įveskite kodą žemiau esančiame lauke ir spustelėkite Susieti.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Seifas atnaujintas iš serverio",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Seifas yra aktualus",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Seifas užrakintas",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Seifas užrakintas — atrakinkite jį šoninėje juostoje",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Seifas įkeltas į serverį",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Seifas tuo metu užrakintas — atrakinkite ir bandykite dar kartą",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Išsaugota",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Išsaugota",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Visi įrašai ištrinti",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Užpildykite serverio URL ir prieigos raktą (min. 16 simbolių)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " iš ~100 KB sync kvotos",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " įrašų importuota",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nieko importuoti — pažymėkite įrašus",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Uždaryti",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Išsaugoti $1 slaptažodį?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(be vartotojo vardo)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Naujas pagrindinis slaptažodis",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Pagrindinis slaptažodis",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Atrakinkite ir išsaugokite",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Sukurkite saugyklą ir išsaugokite",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignoruoti",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Niekada šiai svetainei",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Ši svetainė nebesiūlys taupyti",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Pagrindinis slaptažodis turi būti sudarytas iš mažiausiai 4 simbolių",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Įveskite pagrindinį slaptažodį",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Skliautas neegzistuoja",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Atrakinti slaptažodžių saugyklą",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Užpildykite prisijungimo duomenis",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Skliautas užrakintas",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(be vardo)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Redaguoti pavadinimą",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Įrašo pavadinimas…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Kiti iš saugyklos",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Nėra šios svetainės slaptažodžio – ieškokite aukščiau",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Skliautas jau yra",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Neteisingas pagrindinis slaptažodis",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Sugadinti saugyklos duomenys",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Dalis saugyklos yra papildomoje saugyklos plėtinyje – įkelkite ją apie:debugging ir bandykite dar kartą.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Sugadinti saugyklos duomenys (papildoma saugykla)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault negalima iššifruoti",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Saugyklai reikia > ~95 KB – įdiekite papildomą saugyklos plėtinį, kad gautumėte dar ~95 KB sinchronizavimo kvotos.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Papildoma saugykla:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Sinchronizuoti saugyklos kvotą.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "serveris nepasiekiamas",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "CSV faile nerasta prisijungimo duomenų",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Šifruotas eksportavimas priklauso kitam pagrindiniam slaptažodžiui",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Failo iššifruoti negalima",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Nežinomas failo formatas",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Faile nėra slaptažodžių",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Skliautas tuščias",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Įrašas nerastas",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Įrašas neturi TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Neteisinga TOTP paslaptis",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Neteisinga TOTP paslaptis (tikimasi bazė32, pvz., iš 2FA QR sąrankos)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "trumpas (< 8 simboliai)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "bendras slaptažodis",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "nepakankamai sudėtingas",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtruojama pagal dabartinę svetainę – spustelėkite, jei norite išjungti / įjungti filtrą",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 įrašai",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "Pasirinktas $1",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Ištrinti $1 įrašus? Negrįžtama.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Sukurta: $1 · Paskutinį kartą naudota: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ Kiti įrašai naudoja tą patį slaptažodį ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Slaptažodžio stiprumas: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "naujas $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Eksportas atsisiųstas",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importuotas $1, praleistas $2 dublikatas",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Bent 4 simboliai",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Slaptažodžiai nesutampa",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Klaida",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Ilgis:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Slaptažodžių generatorius",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Slaptažodžiai užšifruojami naudojant pagrindinį slaptažodį ir sinchronizuojami naudojant „Firefox Sync“.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopijuoti",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Nukopijuokite kodą",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Nustatymai",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Naujausi slaptažodžiai (spustelėkite = kopijuokite):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Naujas įrašas",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Pavadinimas",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Atidarykite valdymo puslapį",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Atidaryti svetainę naujame skirtuke",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Prisegti prie mėgstamiausių",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Neprašykite 5 minučių",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Pasirinkite pagrindinį slaptažodį.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "be jo negalite pasiekti saugyklos – jos negalima atkurti.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "pvz. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "pvz. Mano bankas „Revolut“.",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "darbas, bankas",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "- base32 iš jūsų dviejų veiksnių sąrankos",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "– atskirti kableliais",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopijuoti",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 visos etiketės",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Banko / kortelės pažyma",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kortelės laikiklis",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Pagrindinis slaptažodis",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Naujas pagrindinis slaptažodis",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Ištrinti pasirinktus",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Atsisiųsti šifruotą eksportą",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Įvesties tipas",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Išsaugoti",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Vartotojo vardas",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kortelės numeris",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Rūšiuoti: naudota paskutinį kartą",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Rūšiuoti: pagal svetainę",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Atgal",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Nustatymai",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Mokėjimo kortelė",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Pastaba",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Pastabos",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Slaptažodis / prisijungimas",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Skliautas dar neegzistuoja. Pasirinkite pagrindinį slaptažodį – jis apsaugos visus duomenis. Be jo niekas negali pasiekti slaptažodžių.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Plėtinių atnaujinimai",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automatinis pildymas",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Eksportuoti (iššifruotas JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Eksportuoti (šifruotas)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Pavojaus zona",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Importuoti peržiūrą",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Nukopijuokite kodą iš sukonfigūruoto įrenginio čia",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Atidarykite plėtinių valdymą apie: addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Išvalykite paskutinio naudojimo metu",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Telefono arba naujo įrenginio pridėjimas:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Dabartinis pagrindinis slaptažodis",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sinchronizuoti dabar",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Nuvalykite visą skliautą",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Išjunkite integruotą „Firefox“ slaptažodžių tvarkyklę",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Svetainės be išsaugojimo pasiūlymo",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Saugumas",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Patikrinkite pažeidimus",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Pakeiskite pagrindinį slaptažodį",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Pakeiskite pagrindinį slaptažodį",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "jau sukonfigūruotame įrenginyje sugeneruokite kodą ir nukopijuokite jį į naują – viskas nustatoma automatiškai.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "nesinchronizuoja plėtinių duomenų",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "įskaitant įrašus be naudojimo datos",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "visi",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "užšifruota",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Saugykla",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Perjunkite saugyklą į Vietinis ir bandykite dar kartą",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Įspėjimas:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Mozilla klaida, kurios jie netaisė daugelį metų). Todėl mes sinchronizuojame saugyklą per savo serverį – griežtai",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", niekas negali perskaityti slaptažodžių, net tas serveris. Kompiuteryje nieko nedaryti: nustatymai perkeliami automatiškai.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — slaptažodžių valdymas (puslapis)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Skliautas užrakintas – atidarytas",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Nėra $1 slaptažodžio",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Atidarykite slaptažodžių saugyklą",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Rodyti",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Atrakinti"
+  },
+  "cxError": {
+    "message": "Klaida"
+  },
+  "cxSearchVault": {
+    "message": "Ieškoti saugykloje…"
+  }
+}

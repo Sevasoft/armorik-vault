@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Tresor für Passwörter, Karten, PINs und Notizen — verschlüsselt, offline, unter Ihrer Kontrolle.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Entsperren",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Sperren",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Suchen…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Speichern",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Löschen",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Tresor",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Tresor erstellen",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Hauptpasswort",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Neues Hauptpasswort",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Hauptpasswort wiederholen",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Kein Passwort für diese Seite.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(interne Seite)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Passwörter in einer Seite verwalten — gut für Mobilgeräte",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Zurück",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Stornieren",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Einstellungen",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Eintragstyp",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Passwort / Login",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Zahlungskarte",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Notiz",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Alle Arten",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 alle Tags",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (Host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Benutzername",
+    "description": "username"
+  },
+  "password": {
+    "message": "Passwort",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generieren",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Länge: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symbole",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Titel",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Notizen",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Schlagworte",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Erstellt",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Zuletzt verwendet",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP-Geheimnis (2FA-Codes)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kartennummer",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Karteninhaber",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Ablauf",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / Kartennotiz",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Karten-PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Zuletzt verwendete Passwörter (Klick = kopieren):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Ausgewählte löschen",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sortieren: zuletzt verwendet",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sortieren: nach Website",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sortierung: am längsten ungenutzt",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sortierung: neueste",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "ohne es kommen Sie nicht in den Tresor — es kann nicht wiederhergestellt werden.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Name",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Passwörter stimmen nicht überein",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Mindestens 4 Zeichen",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(kein Name)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Fehler beim Löschen",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Nach aktueller Website gefiltert — Klick schaltet um",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klicken zum Kopieren",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Aus Favoriten entfernen",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Zu Favoriten hinzufügen",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Eintrag wirklich löschen? Unwiderruflich.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Notiz ist leer",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Kartennummer eingeben",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "PIN eingeben",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Web und Passwort eingeben",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "schwaches Passwort",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "mittleres Passwort",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "starkes Passwort",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "ausgezeichnetes Passwort",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "Zahlungskarte",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Allgemein",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synchronisation",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Backups",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Werkzeuge",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Add-on",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Autofill",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Sicherheit",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Speicher",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automatisch ausfüllen, wenn die Website genau ein Konto hat",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Beim Ausfüllen im ganzen Tresor suchen (auch fremde Websites)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Passwörter nach Domain abgleichen (nicht nur exakter Host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Nach Inaktivität automatisch sperren",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "nie",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 Minuten",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 Minuten",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 Stunde",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 Stunden",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokal – nur dieses Gerät (praktisch unbegrenzt)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync – synchronisiert (Limit ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Websites ohne Angebot",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Add-on-Updates",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Add-on-Verwaltung in about:addons öffnen",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Passwort-Audit",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Audit starten",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / Import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (verschlüsselt)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (entschlüsseltes JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV-Export aus Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Ausgewählte importieren",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Import-Vorschau",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Gefahrenzone",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Alle Einträge löschen",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Gesamten Tresor löschen",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Bereinigung nach letzter Nutzung",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "älter als 6 Monate",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "älter als 1 Jahr",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "älter als 2 Jahre",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "älter als 5 Jahre",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Koppeln",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Koppeln",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Kopplungscode erzeugen",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Check auf Datenlecks",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Der verschlüsselte Export kann nur mit demselben Hauptpasswort importiert werden. Der entschlüsselte Export und der CSV-Export aus Firefox enthalten Passwörter im Klartext — löschen Sie die Datei nach dem Import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Markieren Sie die zu importierenden Einträge — Werte können vor dem Speichern bearbeitet werden. Duplikate sind vormarkiert abgewählt.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Löscht Einträge, deren „zuletzt verwendet\" (oder Erstellung) älter als der gewählte Zeitraum ist. Kann nicht rückgängig gemacht werden.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Neue Versionen installieren sich automatisch (Prüfung einmal täglich). Manuelle Prüfung: Add-on-Verwaltung öffnen.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Überprüfung der Tresor-Gesundheit: schwache und wiederverwendete Passwörter. Das größte Risiko ist Passwort-Recycling — ein Leck einer Website gefährdet alle anderen.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Im Internet leaken ständig Passwortdatenbanken gehackter Websites — insgesamt bereits Milliarden Datensätze. Dieser Check vergleicht alle Ihre Passwörter mit der Datenbank von Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Wenn Ihr Passwort in einem Leck auftaucht, betrachten Sie es als öffentlich bekannt — Angreifer probieren es automatisch auf allen Diensten. Es muss sofort überall geändert werden.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privatsphäre: Die Prüfung ist anonym (k-Anonymität). Nur die ersten 5 Zeichen des Passwort-Hashes werden gesendet — das Passwort selbst verlässt nie Ihren Computer.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Die Prüfung erfordert eine Internetverbindung und dauert bei einem großen Tresor einige zehn Sekunden.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Löscht nur Passwörter — Hauptpasswort, Einstellungen und Never-List bleiben erhalten.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Löscht alle Passwörter und das Hauptpasswort (einschließlich synchronisierter Daten).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Der Tresor ist gesperrt — entsperren Sie ihn in der Seitenleiste.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Berechne…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Keine",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Der Tresor ist in Ordnung — keine schwachen oder wiederverwendeten Passwörter.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: Kein Passwort wurde in geleakten Datenbanken gefunden.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Wiederverwendete Passwörter:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Schwache Passwörter:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Passwörter in geleakten Datenbanken gefunden (HIBP) — ändern Sie sie so schnell wie möglich:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Der Export enthält alle Passwörter im KLARTEXT. Fortfahren?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Hauptpasswort geändert",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokal, keine Synchronisation)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokaler Modus: Passwörter bleiben nur auf diesem Gerät und werden nicht synchronisiert.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Ungültiger oder abgelaufener Code",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Kopplungscode eingeben",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Wirklich ALLE Passworteinträge löschen? Hauptpasswort bleibt. Unwiderruflich.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Wirklich den GESAMTEN Tresor LÖSCHEN? Diese Aktion ist unwiderruflich.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Manuell öffnen: about:addons (Strg+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontrolle an Firefox zurückgegeben — in FF-Einstellungen aktivieren.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · letzter Fehler: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Letzte Warnung — Passwörter gehen dauerhaft verloren. Fortfahren?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Der Schalter in den FF-Einstellungen wird jetzt von diesem Add-on gesteuert.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Der Server sollte über HTTPS laufen — sonst reist das Token im Klartext",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Der Server hat keinen Code ausgegeben — ist die aktuelle Serverversion installiert?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "Server nicht erreichbar: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ Server hat keinen Versionseintrag",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Seitenleiste über das Schlüsselsymbol in der Symbolleiste öffnen",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Datei kann nicht gelesen werden: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Gekoppelt und gespeichert — Synchronisation aktiv",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF-Passwortmanager deaktiviert und durch Add-on gesperrt (verifiziert).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Lädt die xpi herunter — dann about:addons → ⚙ → Add-on aus Datei installieren",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "herunterladen",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Dieser Browser unterstützt keine Steuerung der FF-Einstellungen.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Dieses Gerät ist noch nicht gekoppelt — geben Sie zuerst den Code in das Feld unten ein und klicken Sie auf Koppeln.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Tresor vom Server aktualisiert",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Tresor ist aktuell",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Der Tresor ist gesperrt",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Der Tresor ist gesperrt — in der Seitenleiste entsperren",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Tresor auf Server hochgeladen",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Der Tresor wurde zwischenzeitlich gesperrt — entsperren und erneut versuchen",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Gespeichert",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Gespeichert",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Alle Einträge gelöscht",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Server-URL und Token ausfüllen (min. 16 Zeichen)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " von ~100 KB Sync-Quota",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " Einträge importiert",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nichts zu importieren — Einträge markieren",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Tresor: $1 Einträge, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB im Begleitspeicher",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Neues Passwort muss mindestens 4 Zeichen haben",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 Einträge importiert",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 Duplikate übersprungen",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Einträge löschen, die länger als $1 Tage nicht verwendet wurden? Unwiderruflich.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 Einträge gelöscht",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "$1 Einträge geprüft — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "schwach: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "Gruppen mit gleichem Passwort: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Letzte erfolgreiche Synchronisation: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Letzter Fehler: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 verfügbar (Sie haben $2) — am einfachsten: about:addons → ⚙ → Nach Updates suchen, oder ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ Sie haben die aktuelle Version $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Code 10 Minuten gültig — auf dem neuen Gerät eingeben",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox hat die Einstellung nicht übernommen — manueller Weg: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Einstellen fehlgeschlagen: $1 — versuchen Sie about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Autofill, Sicherheit, Sites ohne",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android-Synchronisation, Speicher",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / Import, Bereinigung",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Gefährlich",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Schließen",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Passwort für $1 speichern?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(kein Benutzername)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Neues Master-Passwort",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Master-Passwort",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Entsperren und speichern",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Tresor erstellen und speichern",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignorieren",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Niemals für diese Seite",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Auf dieser Seite wird das Sparen nicht mehr angeboten",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Das Master-Passwort muss mindestens 4 Zeichen lang sein",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Geben Sie das Master-Passwort ein",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Tresor existiert nicht",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Passwort-Tresor entsperren",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Geben Sie die Anmeldeinformationen ein",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Tresor gesperrt",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(kein Name)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Titel bearbeiten",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Titel des Eintrags…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Andere aus dem Tresor",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Kein Passwort für diese Website – suchen Sie oben",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Tresor existiert bereits",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Falsches Master-Passwort",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Beschädigte Tresordaten",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Ein Teil des Tresors befindet sich in der begleitenden Speichererweiterung – laden Sie ihn in about:debugging und versuchen Sie es erneut.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Beschädigte Tresordaten (Begleitspeicher)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Der Tresor kann nicht entschlüsselt werden",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Der Tresor benötigt > ~95 KB – installieren Sie die begleitende Speichererweiterung für weitere ~95 KB Synchronisierungskontingent.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Begleitspeicher:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Speicherkontingent synchronisieren.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "Server nicht erreichbar",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "In der CSV-Datei wurden keine Anmeldeinformationen gefunden",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Der verschlüsselte Export gehört zu einem anderen Master-Passwort",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Die Datei kann nicht entschlüsselt werden",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Unbekanntes Dateiformat",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Die Datei enthält keine Passwörter",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Der Tresor ist leer",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Eintrag nicht gefunden",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Der Eintrag hat kein TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Ungültiges TOTP-Geheimnis",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Ungültiges TOTP-Geheimnis (Base32 erwartet, z. B. von 2FA QR-Setup)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kurz (< 8 Zeichen)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "gemeinsames Passwort",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "nicht komplex genug",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Gefiltert nach aktueller Site – klicken Sie, um den Filter zu deaktivieren/aktivieren",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1-Einträge",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 ausgewählt",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "$1-Einträge löschen? Irreversibel.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Erstellt: $1 · Zuletzt verwendet: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ andere Einträge verwenden dasselbe Passwort ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Passwortstärke: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "neu in $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Export heruntergeladen",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "$1 importiert, $2-Duplikate übersprungen",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Mindestens 4 Zeichen",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Passwörter stimmen nicht überein",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Fehler",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Länge:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Passwortgenerator",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Passwörter werden mit dem Master-Passwort verschlüsselt und über Firefox Sync synchronisiert.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopie",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Code kopieren",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Einstellungen",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Aktuelle Passwörter (klicken = kopieren):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Neuer Eintrag",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Titel",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Verwaltungsseite öffnen",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Website in neuem Tab öffnen",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "An Favoriten anpinnen",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Bitten Sie nicht um 5 Minuten",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Wählen Sie ein Master-Passwort.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "Ohne sie können Sie nicht auf den Tresor zugreifen – er kann nicht wiederhergestellt werden.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "z.B. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "z.B. Meine Bank, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "Arbeit, Bank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "– base32 aus Ihrem Zwei-Faktor-Setup",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "– Komma getrennt",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopieren",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 alle Tags",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bank-/Kartenschein",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kartenhalter",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Master-Passwort",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Neues Master-Passwort",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Ausgewählte löschen",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Laden Sie den verschlüsselten Export herunter",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Eintragstyp",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Speichern",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Benutzername",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kartennummer",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sortierung: zuletzt verwendet",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sortieren: nach Standort",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Zurück",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Einstellungen",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Zahlungskarte",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Hinweis",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Notizen",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Passwort / Login",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Der Tresor existiert noch nicht. Wählen Sie ein Master-Passwort – es schützt alle Daten. Ohne sie kann niemand auf die Passwörter zugreifen.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Erweiterungsaktualisierungen",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automatisch ausfüllen",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Exportieren (entschlüsseltes JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Export (verschlüsselt)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Gefahrenzone",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Vorschau importieren",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopieren Sie hier den Code vom konfigurierten Gerät",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Öffnen Sie die Erweiterungsverwaltung in about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Bei letzter Verwendung löschen",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Hinzufügen eines Telefons oder neuen Geräts:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Aktuelles Master-Passwort",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Jetzt synchronisieren",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Wischen Sie den gesamten Tresor ab",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Deaktivieren Sie den integrierten Firefox-Passwort-Manager",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Seiten ohne Speicherangebot",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Sicherheit",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Überprüfen Sie Verstöße",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Master-Passwort ändern",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Master-Passwort ändern",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "Generieren Sie auf dem bereits konfigurierten Gerät einen Code und kopieren Sie ihn auf das neue – alles wird automatisch eingerichtet.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "Synchronisiert keine Erweiterungsdaten",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "einschließlich Einträgen ohne Verwendungsdatum",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "alle",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "verschlüsselt",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Tresorspeicher",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Schalten Sie den Speicher auf „Lokal“ um und versuchen Sie es erneut",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Warnung:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(ein Mozilla-Fehler, den sie seit Jahren nicht behoben haben). Deshalb synchronisieren wir den Tresor ausschließlich über unseren eigenen Server",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", niemand kann die Passwörter lesen, nicht einmal dieser Server. Am Computer müssen Sie nichts tun: Die Einstellungen werden automatisch übertragen.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik – Passwortverwaltung (Seite)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Tresor verschlossen – offen",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Kein Passwort für $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Öffnen Sie den Passwort-Tresor",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Zeigen",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Entsperren"
+  },
+  "cxError": {
+    "message": "Fehler"
+  },
+  "cxSearchVault": {
+    "message": "Durchsuchen Sie den Tresor…"
+  }
+}

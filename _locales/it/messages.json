@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Cassaforte per password, carte, PIN e note — crittografata, offline, sotto il tuo controllo.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Sblocca",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Blocca",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Cerca…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Salva",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Elimina",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Cassaforte",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Crea cassaforte",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Password principale",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Nuova password principale",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Password principale di nuovo",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Nessuna password per questo sito.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(pagina interna)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Gestisci le password in una pagina — comodo su mobile",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Indietro",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Annulla",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Impostazioni",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Tipo di voce",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Password / login",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Carta di pagamento",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Nota",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Tutti i tipi",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 tutti i tag",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Nome utente",
+    "description": "username"
+  },
+  "password": {
+    "message": "Password",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Genera",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Lunghezza: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Simboli",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Titolo",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Note",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Tag — separati da virgola",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Creato",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Ultimo utilizzo",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "Segreto TOTP (codici 2FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Numero carta",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Titolare carta",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Scadenza",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Banca / nota carta",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN carta",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Password recenti (clic = copia):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Elimina selezionati",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Ordina: ultimo utilizzo",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Ordina: per sito",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Ordina: inutilizzate da più tempo",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Ordina: più recenti",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "senza di essa non accedi alla cassaforte — non può essere recuperata.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Nome",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Le password non coincidono",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Almeno 4 caratteri",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(senza nome)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Errore durante l’eliminazione",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrato per il sito corrente — clic per alternare",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Clic per copiare",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Rimuovi dai preferiti",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Aggiungi ai preferiti",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Eliminare davvero la voce? Irreversibile.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "La nota è vuota",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Inserisci il numero della carta",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Inserisci il PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Inserisci web e password",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "password debole",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "password media",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "password forte",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "password eccellente",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "carta di pagamento",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Generale",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sincronizzazione",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Backup",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Strumenti",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Componente",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Compilazione",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Sicurezza",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Archivio",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Compila automaticamente quando il sito ha esattamente un account",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Cerca in tutta la cassaforte durante la compilazione (anche siti estranei)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Abbina password per dominio (non solo host esatto)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Blocca automaticamente dopo inattività",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "mai",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minuti",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minuti",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 ora",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 ore",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Locale — solo questo dispositivo (praticamente illimitato)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — sincronizzato (limite ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Siti senza proposta",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Aggiornamenti del componente",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Apri gestione componente in about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Audit delle password",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Esegui audit",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Esporta / importa",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Esporta (crittografato)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Esporta (JSON decrittografato)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Esportazione CSV da Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importa selezionati",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Anteprima importazione",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Zona pericolosa",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Elimina tutte le voci",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Cancella tutta la cassaforte",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Pulizia per ultimo utilizzo",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "più vecchie di 6 mesi",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "più vecchie di 1 anno",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "più vecchie di 2 anni",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "più vecchie di 5 anni",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Associa",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Associa",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Genera codice di associazione",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Controllo violazioni dati",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "L’export crittografato può essere importato solo con la stessa password principale. L’export decrittografato e il CSV di Firefox contengono password in chiaro — elimina il file dopo l’importazione.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Seleziona le voci da importare — i valori possono essere modificati prima del salvataggio. I duplicati sono pre-deselezionati.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Elimina le voci il cui \"ultimo utilizzo\" (o creazione) è più vecchio del periodo scelto. Non annullabile.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Le nuove versioni si installano automaticamente (controllo giornaliero). Controllo manuale: apri la gestione del componente.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Controllo della salute della cassaforte: password deboli e riutilizzate. Il rischio maggiore è il riciclo delle password — una fuga da un sito mette in pericolo tutti gli altri.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Su internet fuoriescono continuamente database di password di siti violati — miliardi di record. Questo controllo confronta tutte le tue password con il database di Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Se la tua password appare in una violazione, considerala pubblicamente nota — gli attacker la provano automaticamente su tutti i servizi. Va cambiata immediatamente ovunque sia usata.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privacy: il controllo è anonimo (metodo k-anonimato). Solo i primi 5 caratteri dell’hash vengono inviati — la password non lascia mai il tuo computer.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Il controllo richiede una connessione internet e richiede decine di secondi per una cassaforte grande.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Elimina solo le password — password principale, impostazioni e never-list restano.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Elimina tutte le password e la password principale (compresi i dati sincronizzati).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "La cassaforte è bloccata — sbloccala nella barra laterale.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Calcolo…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Nessuna",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ La cassaforte è in ordine — nessuna password debole o riutilizzata.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: nessuna password trovata nei database violati.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Password riutilizzate:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Password deboli:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Password trovate in database violati (HIBP) — cambiale il prima possibile:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "L’export contiene tutte le password in CHIARO. Continuare?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Password principale cambiata",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (locale, senza sincronizzazione)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Modalità locale: le password restano solo su questo dispositivo e non saranno sincronizzate.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Codice non valido o scaduto",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Inserisci il codice di associazione",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Eliminare davvero TUTTE le voci delle password? La password principale resta. Irreversibile.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "CANCELLARE davvero tutta la cassaforte? Azione irreversibile.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Apri manualmente: about:addons (Ctrl+Maiusc+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Controllo restituito a Firefox — attiva nelle Impostazioni FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · ultimo errore: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Ultimo avviso — le password andranno perse definitivamente. Continuare?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "L’interruttore nelle impostazioni FF è ora controllato da questo componente.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Il server dovrebbe funzionare su HTTPS — altrimenti il token viaggia in chiaro",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Il server non ha emesso un codice — è installata la versione attuale del server?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server non raggiungibile: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ il server non registra alcuna versione",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Apri la barra laterale tramite l’icona chiave nella barra degli strumenti",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Impossibile leggere il file: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Associato e salvato — sincronizzazione attiva",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ Gestore password FF disattivato e bloccato dal componente (verificato).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Scarica l’xpi — poi about:addons → ⚙ → Installa componente da file",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "scarica",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Questo browser non supporta il controllo delle impostazioni FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Questo dispositivo non è ancora associato — inserisci prima il codice nel campo sotto e clicca Associa.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Cassaforte aggiornata dal server",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ La cassaforte è aggiornata",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "La cassaforte è bloccata",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "La cassaforte è bloccata — sbloccala nella barra laterale",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Cassaforte caricata sul server",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "La cassaforte si è bloccata nel frattempo — sblocca e riprova",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Salvato",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Salvato",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Tutte le voci eliminate",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Compila URL del server e token (min. 16 caratteri)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " della quota sync ~100 KB",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " voci importate",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Niente da importare — seleziona le voci",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Cassaforte: $1 voci, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB nello storage supplementare",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "La nuova password deve avere almeno 4 caratteri",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 voci importate",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 duplicati saltati",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Eliminare le voci inutilizzate da più di $1 giorni? Irreversibile.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 voci eliminate",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "$1 voci controllate — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "deboli: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "gruppi con la stessa password: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Ultima sincronizzazione riuscita: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Ultimo errore: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 disponibile (hai $2) — il modo più semplice: about:addons → ⚙ → Controlla aggiornamenti, oppure ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ hai la versione aggiornata $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Codice valido 10 minuti — inseriscilo sul nuovo dispositivo",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox non ha accettato l’impostazione — via manuale: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Impossibile impostare: $1 — prova about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Compilazione, Sicurezza, Siti senza",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Sync Android, Archivio",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / import, Pulizia",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Pericolosa",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Vicino",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Vuoi salvare la password per $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(nessun nome utente)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Nuova password principale",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Parola d'ordine principale",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Sblocca e salva",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Crea un deposito e salva",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignorare",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Mai per questo sito",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Questo sito non offrirà più il salvataggio",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "La password principale deve contenere almeno 4 caratteri",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Inserisci la password principale",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "La cassaforte non esiste",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Sblocca l'archivio password",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Compila le credenziali di accesso",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Deposito chiuso",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(nessun nome)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Modifica titolo",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Titolo della voce...",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Altri dal caveau",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Nessuna password per questo sito: cerca sopra",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Il deposito esiste già",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Password principale errata",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Dati del deposito danneggiati",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Parte del vault si trova nell'estensione di archiviazione complementare: caricala in about:debugging e riprova.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Dati del deposito danneggiati (archiviazione complementare)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Impossibile decifrare il vault",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "L'insieme di credenziali richiede > ~95 KB: installa l'estensione di archiviazione complementare per altri ~95 KB di quota di sincronizzazione.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Archiviazione complementare:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Sincronizza la quota di archiviazione.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server irraggiungibile",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Nessuna credenziale di accesso trovata nel CSV",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "L'esportazione crittografata appartiene a un'altra password principale",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Il file non può essere decrittografato",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Formato file sconosciuto",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Il file non contiene password",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Il caveau è vuoto",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Voce non trovata",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "La voce non ha TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Segreto TOTP non valido",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Segreto TOTP non valido (base32 previsto, ad esempio dalla configurazione QR 2FA)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "breve (< 8 caratteri)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "password comune",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "non abbastanza complesso",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrato per sito corrente: fare clic per disattivare/attivare il filtro",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "Voci $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 selezionato",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Eliminare le voci $1? Irreversibile.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Creazione: $1 · Ultimo utilizzo: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ altre voci utilizzano la stessa password ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Sicurezza della password: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "novità in $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Esporta scaricato",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "$1 importato, duplicati $2 saltati",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Almeno 4 caratteri",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Le password non corrispondono",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Errore",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Lunghezza:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Generatore di password",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Le password vengono crittografate con la password principale e sincronizzate tramite Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Copia",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Copia il codice",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Impostazioni",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Password recenti (clic = copia):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Nuova voce",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Titolo",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Apri la pagina di gestione",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Apri il sito in una nuova scheda",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Aggiungi ai preferiti",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Non chiedere 5 minuti",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Scegli una password principale.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "senza di esso non puoi accedere al caveau: non può essere recuperato.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "per esempio. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "per esempio. La mia banca, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "lavoro, banca",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "- base32 dalla configurazione a due fattori",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "- separati da virgole",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Copia",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 tutti i tag",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Nota bancaria/carta",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Titolare della carta",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Parola d'ordine principale",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Nuova password principale",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Elimina selezionato",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Scarica l'esportazione crittografata",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Tipo di voce",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Salva",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Nome utente",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Numero della carta",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Ordinamento: ultimo utilizzato",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Ordina: per sito",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Indietro",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Impostazioni",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Carta di pagamento",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Nota",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝Note",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑Password/accedi",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Il caveau non esiste ancora. Scegli una password principale: proteggerà tutti i dati. Senza di esso nessuno può accedere alle password.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Aggiornamenti dell'estensione",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Compilazione automatica",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Esporta (JSON decrittografato)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Esportazione (crittografata)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Zona pericolosa",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Importa anteprima",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Copia qui il codice dal dispositivo configurato",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Apri la gestione delle estensioni in about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Eliminazione tramite l'ultimo utilizzo",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Aggiunta di un telefono o di un nuovo dispositivo:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Password principale attuale",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sincronizza ora",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Pulisci l'intero caveau",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Disattiva il gestore password integrato di Firefox",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Siti senza offerta di salvataggio",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Sicurezza",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Controllare le violazioni",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Cambia la password principale",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Cambia la password principale",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "sul dispositivo già configurato genera un codice e copialo su quello nuovo: tutto si configura automaticamente.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "non sincronizza i dati dell'interno",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "comprese le voci senza data di utilizzo",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "Tutto",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "crittografato",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Deposito in caveau",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Cambia la memoria su Locale e riprova",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Avvertimento:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(un bug di Mozilla che non risolvono da anni). Pertanto sincronizziamo il deposito tramite il nostro server, rigorosamente",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", nessuno può leggere le password, nemmeno quel server. Sul computer non devi fare nulla: le impostazioni vengono trasferite automaticamente.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — gestione password (pagina)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Deposito chiuso: aperto",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Nessuna password per $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Apri la cassaforte delle password",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Spettacolo",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Sbloccare"
+  },
+  "cxError": {
+    "message": "Errore"
+  },
+  "cxSearchVault": {
+    "message": "Cerca nel caveau..."
+  }
+}

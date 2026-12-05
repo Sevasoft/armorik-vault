@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Kluis voor wachtwoorden, kaarten, pincodes en notities — versleuteld, offline, onder uw controle.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Ontgrendelen",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Vergrendelen",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Zoeken…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Opslaan",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Verwijderen",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Kluis",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Kluis aanmaken",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Hoofdwachtwoord",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Nieuw hoofdwachtwoord",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Hoofdwachtwoord opnieuw",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Geen wachtwoord voor deze site.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(interne pagina)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Wachtwoorden beheren in een pagina — handig op mobiel",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Terug",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Annuleren",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Instellingen",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Itemtype",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Wachtwoord / login",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Betaalkaart",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Notitie",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Alle typen",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 alle tags",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Gebruikersnaam",
+    "description": "username"
+  },
+  "password": {
+    "message": "Wachtwoord",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Genereer",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Lengte: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symbolen",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Titel",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Notities",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Labels — gescheiden door komma’s",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Aangemaakt",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Laatst gebruikt",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP-geheim (2FA-codes)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kaartnummer",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kaarthouder",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Vervaldatum",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / kaartnotitie",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kaart-PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Recente wachtwoorden (klik = kopiëren):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Geselecteerde verwijderen",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sorteren: laatst gebruikt",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sorteren: op site",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sorteren: langst niet gebruikt",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sorteren: nieuwste",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "zonder dit komt u niet in de kluis — het kan niet worden hersteld.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Naam",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Wachtwoorden komen niet overeen",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Minstens 4 tekens",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(geen naam)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Fout bij verwijderen",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Gefilterd op huidige site — klik om te schakelen",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klik om te kopiëren",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Verwijderen uit favorieten",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Toevoegen aan favorieten",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Item echt verwijderen? Onomkeerbaar.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Notitie is leeg",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Voer het kaartnummer in",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Voer de PIN in",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Voer web en wachtwoord in",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "zwak wachtwoord",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "gemiddeld wachtwoord",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "sterk wachtwoord",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "uitstekend wachtwoord",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "betaalkaart",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Algemeen",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synchronisatie",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Back-ups",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Hulpmiddelen",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Add-on",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automatisch invullen",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Beveiliging",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Opslag",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automatisch invullen als de site exact één account heeft",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Bij invullen in de hele kluis zoeken (ook vreemde sites)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Wachtwoorden koppelen op domein (niet alleen exacte host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automatisch vergrendelen na inactiviteit",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "nooit",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minuten",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minuten",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 uur",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 uur",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokaal — alleen dit apparaat (praktisch onbeperkt)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — gesynchroniseerd (limiet ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Sites zonder aanbod",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Add-on-updates",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Add-onbeheer openen in about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Wachtwoordaudit",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Audit uitvoeren",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (versleuteld)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (ontsleutelde JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV-export uit Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Geselecteerde importeren",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Importvoorbeeld",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Gevaarlijke zone",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Alle items verwijderen",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Hele kluis wissen",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Opschonen op laatste gebruik",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "ouder dan 6 maanden",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "ouder dan 1 jaar",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "ouder dan 2 jaar",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "ouder dan 5 jaar",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Koppelen",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Koppelen",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Koppelcode genereren",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Controle op datalekken",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "De versleutelde export kan alleen worden geïmporteerd met hetzelfde hoofdwachtwoord. De ontsleutelde export en de CSV-export uit Firefox bevatten wachtwoorden in leesbare tekst — verwijder het bestand na import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Vink de te importeren items aan — waarden kunnen vóór het opslaan worden aangepast. Duplicaten zijn vooraf uitgevinkt.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Verwijdert items waarvan \"laatst gebruikt\" (of aanmaak) ouder is dan de gekozen periode. Kan niet ongedaan worden gemaakt.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nieuwe versies installeren automatisch (dagelijkse controle). Handmatige controle: open het add-onbeheer.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Gezondheidscontrole van de kluis: zwakke en hergebruikte wachtwoorden. Het grootste risico is wachtwoordrecycling — een lek van één site brengt alle andere in gevaar.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Op internet lekken voortdurend wachtwoorddatabases van gehackte websites — miljarden records. Deze controle vergelijkt al uw wachtwoorden met de database van Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Als uw wachtwoord in een lek voorkomt, beschouw het als openbaar bekend — aanvallers proberen het automatisch op alle diensten. Het moet overal waar het wordt gebruikt onmiddellijk worden gewijzigd.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privacy: de controle is anoniem (k-anonimiteit). Alleen de eerste 5 tekens van de hash worden verzonden — het wachtwoord verlaat nooit uw computer.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "De controle vereist een internetverbinding en duurt tientallen seconden bij een grote kluis.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Verwijdert alleen wachtwoorden — hoofdwachtwoord, instellingen en never-list blijven behouden.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Verwijdert alle wachtwoorden en het hoofdwachtwoord (inclusief gesynchroniseerde gegevens).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "De kluis is vergrendeld — ontgrendel hem in de zijbalk.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Berekenen…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Geen",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ De kluis is in orde — geen zwakke of hergebruikte wachtwoorden.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: geen wachtwoord gevonden in gelekte databases.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Hergebruikte wachtwoorden:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Zwakke wachtwoorden:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Wachtwoorden gevonden in gelekte databases (HIBP) — wijzig ze zo snel mogelijk:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "De export bevat alle wachtwoorden in PLATTE TEKST. Doorgaan?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Hoofdwachtwoord gewijzigd",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokaal, geen synchronisatie)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokale modus: wachtwoorden blijven alleen op dit apparaat en worden niet gesynchroniseerd.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Ongeldige of verlopen code",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Voer de koppelcode in",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Echt ALLE wachtwoorditems verwijderen? Hoofdwachtwoord blijft. Onomkeerbaar.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Echt de HELE kluis WISSEN? Deze actie is onomkeerbaar.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Handmatig openen: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Controle teruggegeven aan Firefox — inschakelen in FF-instellingen.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · laatste fout: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Laatste waarschuwing — wachtwoorden gaan permanent verloren. Doorgaan?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "De schakelaar in de FF-instellingen wordt nu door deze add-on bestuurd.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ De server zou op HTTPS moeten draaien — anders reist het token leesbaar",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "De server heeft geen code uitgegeven — is de actuele serverversie geïnstalleerd?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server onbereikbaar: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ server heeft geen versieregistratie",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Open de zijbalk via het sleutelpictogram in de werkbalk",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Kan bestand niet lezen: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Gekoppeld en opgeslagen — synchronisatie actief",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF-wachtwoordbeheer uitgeschakeld en geblokkeerd door de add-on (geverifieerd).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Downloadt de xpi — dan about:addons → ⚙ → Add-on installeren vanuit bestand",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "downloaden",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Deze browser ondersteunt geen controle van FF-instellingen.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Dit apparaat is nog niet gekoppeld — voer eerst de code in het veld hieronder in en klik op Koppelen.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Kluis bijgewerkt vanaf server",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Kluis is up-to-date",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "De kluis is vergrendeld",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "De kluis is vergrendeld — ontgrendel hem in de zijbalk",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Kluis geüpload naar server",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "De kluis is ondertussen vergrendeld — ontgrendel en probeer opnieuw",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Opgeslagen",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Opgeslagen",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Alle items verwijderd",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Vul server-URL en token in (min. 16 tekens)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " van ~100 KB sync-quota",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " items geïmporteerd",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Niets te importeren — vink de items aan",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Kluis: $1 items, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB in aanvullende opslag",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Nieuw wachtwoord moet minstens 4 tekens hebben",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 items geïmporteerd",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 duplicaten overgeslagen",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Items verwijderen die langer dan $1 dagen niet zijn gebruikt? Onomkeerbaar.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 items verwijderd",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "$1 items gecontroleerd — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "zwak: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "groepen met hetzelfde wachtwoord: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Laatste geslaagde synchronisatie: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Laatste fout: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 beschikbaar (u heeft $2) — het eenvoudigst: about:addons → ⚙ → Controleren op updates, of ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ u heeft de nieuwste versie $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Code 10 minuten geldig — voer hem in op het nieuwe apparaat",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox heeft de instelling niet geaccepteerd — handmatige route: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Instellen mislukt: $1 — probeer about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Autofill, Beveiliging, Sites zonder",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android-synchronisatie, Opslag",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / import, Opschoning",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Gevaarlijke",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Dichtbij",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Wachtwoord opslaan voor $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(geen gebruikersnaam)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Nieuw hoofdwachtwoord",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Hoofdwachtwoord",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Ontgrendel en sla op",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Maak een kluis en sla op",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Negeren",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Nooit voor deze site",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Deze site biedt niet langer spaarmogelijkheden",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Het hoofdwachtwoord moet minimaal 4 tekens lang zijn",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Voer het hoofdwachtwoord in",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Kluis bestaat niet",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Ontgrendel de wachtwoordkluis",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Vul de inloggegevens in",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Kluis vergrendeld",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(geen naam)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Titel bewerken",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Titel van bericht…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Anderen uit de kluis",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Geen wachtwoord voor deze site - zoek hierboven",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Kluis bestaat al",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Verkeerd hoofdwachtwoord",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Beschadigde kluisgegevens",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Een deel van de kluis bevindt zich in de bijbehorende opslagextensie: laad deze in about:debugging en probeer het opnieuw.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Beschadigde kluisgegevens (begeleidende opslag)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "De kluis kan niet worden gedecodeerd",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "De kluis heeft > ~95 KB nodig. Installeer de begeleidende opslagextensie voor nog eens ~95 KB synchronisatiequotum.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Bijbehorende opslag:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Synchroniseer opslagquota.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server onbereikbaar",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Er zijn geen inloggegevens gevonden in het CSV-bestand",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "De gecodeerde export hoort bij een ander hoofdwachtwoord",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Het bestand kan niet worden gedecodeerd",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Onbekend bestandsformaat",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Het bestand bevat geen wachtwoorden",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "De kluis is leeg",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Invoer niet gevonden",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "De inzending heeft geen TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Ongeldig TOTP-geheim",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Ongeldig TOTP-geheim (base32 verwacht, bijvoorbeeld van 2FA QR-installatie)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kort (< 8 karakters)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "gemeenschappelijk wachtwoord",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "niet complex genoeg",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Gefilterd op huidige site: klik om het filter in/uit te schakelen",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1-vermeldingen",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 geselecteerd",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "$1-vermeldingen verwijderen? Onomkeerbaar.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Gemaakt: $1 · Laatst gebruikt: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ andere vermeldingen gebruiken hetzelfde wachtwoord ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Wachtwoordsterkte: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "nieuw in $1's",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Exporteren gedownload",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "$1 geïmporteerd, $2-duplicaten overgeslagen",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Minimaal 4 tekens",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Wachtwoorden komen niet overeen",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Fout",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Lengte:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Wachtwoordgenerator",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Wachtwoorden worden gecodeerd met het hoofdwachtwoord en gesynchroniseerd via Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopiëren",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopieer code",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Instellingen",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Recente wachtwoorden (klik = kopiëren):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Nieuwe invoer",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Titel",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Beheerpagina openen",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Open de site in een nieuw tabblad",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Vastmaken aan favorieten",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Vraag geen 5 minuten",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Kies een hoofdwachtwoord.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "zonder dit heeft u geen toegang tot de kluis; deze kan niet worden hersteld.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "bijv. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "bijv. Mijn bank, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "werk, bank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 vanuit uw tweefactorconfiguratie",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "- komma gescheiden",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopiëren",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 alle tags",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bank-/kaartbiljet",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kaarthouder",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Hoofdwachtwoord",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Nieuw hoofdwachtwoord",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Geselecteerde verwijderen",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Download gecodeerde export",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Invoertype",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Redden",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Gebruikersnaam",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kaartnummer",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Soort: laatst gebruikt",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sorteren: op site",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Terug",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Instellingen",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Betaalkaart",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝Let op",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Notities",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Wachtwoord / inloggen",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "De kluis bestaat nog niet. Kies een hoofdwachtwoord; dit beschermt alle gegevens. Zonder dit heeft niemand toegang tot de wachtwoorden.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Extensie-updates",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automatisch aanvullen",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Exporteren (gedecodeerde JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Exporteren (gecodeerd)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Gevarenzone",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Voorbeeld importeren",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopieer hier de code van het geconfigureerde apparaat",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Open extensiebeheer in about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Reinigen bij laatste gebruik",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Een telefoon of nieuw apparaat toevoegen:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Huidig ​​hoofdwachtwoord",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Synchroniseer nu",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Wis de hele kluis",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Schakel de ingebouwde wachtwoordbeheerder van Firefox uit",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Sites zonder opslagaanbieding",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Beveiliging",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Controleer inbreuken",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Wijzig het hoofdwachtwoord",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Wijzig het hoofdwachtwoord",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "genereer op het reeds geconfigureerde apparaat een code en kopieer deze naar het nieuwe apparaat - alles wordt automatisch ingesteld.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "synchroniseert geen extensiegegevens",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "inclusief vermeldingen zonder gebruiksdatum",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "alle",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "gecodeerd",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Kluisopslag",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Schakel de opslag naar Lokaal en probeer het opnieuw",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Waarschuwing:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(een Mozilla-bug die ze al jaren niet meer hebben opgelost). Daarom synchroniseren we de kluis strikt via onze eigen server",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", kan niemand de wachtwoorden lezen, zelfs die server niet. Op de computer hoeft u niets te doen: de instellingen worden automatisch overgedragen.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — wachtwoordbeheer (pagina)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Kluis vergrendeld - open",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Geen wachtwoord voor $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Wachtwoordkluis openen",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Show",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Ontgrendelen"
+  },
+  "cxError": {
+    "message": "Fout"
+  },
+  "cxSearchVault": {
+    "message": "Doorzoek de kluis..."
+  }
+}

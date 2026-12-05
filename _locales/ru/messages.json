@@ -1,0 +1,1195 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Хранилище паролей, карт, PIN-кодов и заметок — зашифрованное, автономное, под вашим контролем.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Разблокировать",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Замок",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Поиск…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Сохранять",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Удалить",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Сейф",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Создать хранилище",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Мастер-пароль",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Новый мастер-пароль",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Мастер-пароль еще раз",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Нет пароля для этого сайта.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(внутренняя страница)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Управляйте паролями на странице — хорошо для мобильных устройств",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Назад",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Отмена",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Настройки",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Тип записи",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑Пароль/логин",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Платежная карта",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 ПИН-код",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Примечание",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Все типы",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 все теги",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Интернет (хост)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Имя пользователя",
+    "description": "username"
+  },
+  "password": {
+    "message": "Пароль",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Генерировать",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Длина:",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Символы",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Заголовок",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Примечания",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Теги — через запятую",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Созданный",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Последнее использование",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "Секрет TOTP (коды 2FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Номер карты",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Держатель карты",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Срок действия",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Примечание банка/карты",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "ПИН-код карты",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Недавние пароли (нажмите = скопировать):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Удалить выбранное",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Сортировать: последний использованный",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Сортировать: по сайту",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Сортировка: по длительности неиспользования",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Сортировка: самые новые",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "без него вы потеряете доступ к хранилищу — его невозможно восстановить.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Имя",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Пароли не совпадают",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Минимум 4 символа",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(без имени)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Ошибка удаления",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Отфильтровано по текущему сайту — нажмите, чтобы переключиться",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Нажмите, чтобы скопировать",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Удалить из избранного",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Добавить в избранное",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Действительно удалить запись? Необратимо.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Примечание пусто",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Введите номер карты",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Введите PIN-код",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Введите веб-сайт и пароль",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "слабый пароль",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "средний пароль",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "надежный пароль",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "отличный пароль",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "платежная карта",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Общий",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Синхронизация",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Резервные копии",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Инструменты",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Добавить",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Автозаполнение",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Безопасность",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Хранилище",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Автозаполнение, когда на сайте ровно одна учетная запись",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Поиск по всему хранилище при заполнении (даже на зарубежных сайтах)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Сопоставление паролей по домену (а не только по точному хосту)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Автоблокировка после бездействия",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "никогда",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 минут",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 минут",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 час",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 часа",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Локальный — только для этого устройства (практически без ограничений)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — синхронизировано (ограничение ~100 КБ)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Никогда не включать в список",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Дополнительные обновления",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Откройте управление надстройками в about:addons.",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Аудит паролей",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Запустить аудит",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Экспорт/импорт",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Экспорт (зашифрованный)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Экспорт (расшифрованный JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Экспорт CSV из Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Импортировать выбранное",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Импортировать предварительный просмотр",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Опасная зона",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Удалить все записи",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Протрите все хранилище",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Очистка при последнем использовании",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "старше 6 месяцев",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "старше 1 года",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "старше 2 лет",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "старше 5 лет",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Пара",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Пара",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Создать код сопряжения",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Проверка утечки данных",
+    "description": "hibpSec"
+  },
+  "expNote": {
+    "message": "Зашифрованный экспорт можно импортировать только с тем же мастер-паролем. Расшифрованный экспорт и экспорт CSV из Firefox (about:логины → Экспорт) содержат пароли в виде обычного текста — удалите файл после импорта.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Отметьте записи для импорта — значения можно редактировать перед сохранением. Дубликаты предварительно не проверяются.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Удаляет записи, «последнее использование» которых (или создание, если никогда не использовалось) старше выбранного периода. Невозможно отменить.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Новые версии устанавливаются автоматически (проверяется раз в день). Ручная проверка: откройте управление надстройками.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Проверка работоспособности хранилища: слабые и повторно используемые пароли. Самый большой риск — это повторное использование паролей: утечка с одного сайта ставит под угрозу все остальные.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Базы паролей со взломанных веб-сайтов постоянно просачиваются в Интернет — всего миллиарды записей. В ходе этой проверки все ваши пароли сравниваются с базой данных Have I Been Pwned, которая отслеживает утечку паролей.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Если ваш пароль оказывается взломанным, считайте его общеизвестным — злоумышленники автоматически пробуют его на всех сервисах. Такой пароль необходимо немедленно изменить, везде, где он используется.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Конфиденциальность: проверка анонимна (метод k-анонимности). Отправляются только первые 5 символов хеша пароля — сам пароль или полный хеш никогда не покинут ваш компьютер. Служба возвращает список кандидатов, и вы проверяете совпадение локально.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Проверка требует подключения к Интернету и занимает десятки секунд для большого хранилища.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Удаляет только пароли — мастер-пароль, настройки и никогда-список остаются.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Удаляет все пароли и главный пароль (включая синхронизированные данные).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Хранилище заблокировано — разблокируйте его на боковой панели.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Расчет…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Никто",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Хранилище исправно — нет слабых или повторно используемых паролей.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: в утекших базах данных пароль не найден.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Повторно используемые пароли:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Слабые пароли:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Пароли, найденные в утекших базах данных (HIBP) — смените их как можно скорее:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Экспорт содержит все пароли в ОБЫЧНОМ ТЕКСТЕ. Продолжать?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Мастер-пароль изменен",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": "(локальный, без синхронизации)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Локальный режим: пароли остаются только на этом устройстве и не синхронизируются с другими.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Неверный или просроченный код",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Введите код сопряжения",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Действительно удалить ВСЕ записи паролей? Мастер-пароль остается. Необратимо.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Действительно ПРОТИРАТЬ все хранилище? Это действие необратимо.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Открыть вручную: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Управление вернулось в Firefox — включите его в настройках FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": "· последняя ошибка:",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Последнее предупреждение — пароли будут безвозвратно утеряны. Продолжать?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Переключение настроек FF теперь контролируется этим дополнением.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Сервер должен работать по протоколу HTTPS — в противном случае токен передается по сети в виде обычного текста.",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Сервер не выдал код — развернута ли текущая версия сервера?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "сервер недоступен:",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ на сервере нет записи версии",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Откройте боковую панель с помощью значка ключа на панели инструментов.",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Невозможно прочитать файл:",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Сопряжено и сохранено — синхронизация активна",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ Менеджер паролей FF отключен и заблокирован дополнением (проверено).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Скачивает xpi — далее о:addons → ⚙ → Установить дополнение из файла (или ⚙ → Проверить наличие обновлений и FF сам его установит)",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "скачать",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Этот браузер не поддерживает управление настройками FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Это устройство еще не сопряжено — сначала введите код в поле ниже и нажмите «Подключить».",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Хранилище обновляется с сервера",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Хранилище обновлено",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Хранилище заперто",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Хранилище заблокировано — разблокируйте его на боковой панели.",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Хранилище загружено на сервер",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Хранилище тем временем заблокировано — разблокируйте и повторите попытку.",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Сохранено",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Сохранено",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Все записи удалены",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Введите URL-адрес сервера и токен (минимум 16 символов).",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": "квота синхронизации ~100 КБ",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": "записи импортированы",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Импортировать нечего — отметьте нужные записи",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Хранилище: записи $1, $2 KB$3$4.",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": "+ $1 КБ в сопутствующем хранилище",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Новый пароль должен содержать не менее 4 символов.",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "Записи $1 импортированы.",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", дубликаты $1 пропущены",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Удалить записи, не используемые более $1 дней? Необратимо.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "Записи $1 удалены.",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "Проверены записи $1 —",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "слабый: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "группы с общим паролем: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Последняя успешная синхронизация: $1.",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Последняя ошибка: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ Доступен $1 (у вас есть $2) — проще всего: about:addons → ⚙ → Проверить наличие обновлений или",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ у вас установлена ​​последняя версия $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Код действителен 10 минут — скопируйте его на новое устройство.",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox не принял настройку — используйте ручной маршрут: about:config → Signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Не удалось установить: $1 — попробуйте:config → Signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Автозаполнение, Безопасность, Сайты без",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Синхронизация Android, Хранилище",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Экспорт/импорт, Очистка",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Аудит, Опасно",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Закрывать",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Сохранить пароль для $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(без имени пользователя)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Новый мастер-пароль",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Мастер-пароль",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Разблокировать и сохранить",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Создать хранилище и сохранить",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "игнорировать",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Никогда для этого сайта",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Этот сайт больше не будет предлагать сохранение",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Мастер-пароль должен содержать не менее 4 символов.",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Введите мастер-пароль",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Хранилище не существует",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Разблокировать хранилище паролей",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Заполните учетные данные для входа",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Хранилище заблокировано",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(без имени)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Изменить заголовок",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Название записи…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Другие из хранилища",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Нет пароля для этого сайта — поиск выше",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Хранилище уже существует",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Неправильный мастер-пароль",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Поврежденные данные хранилища",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Часть хранилища находится в дополнительном расширении хранилища — загрузите его в about:debugging и повторите попытку.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Поврежденные данные хранилища (дополнительное хранилище)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Хранилище не может быть расшифровано",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Хранилищу требуется > ~95 КБ — установите дополнительное расширение хранилища, чтобы получить еще ~95 КБ квоты синхронизации.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Сопутствующее хранилище:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Квота хранилища для синхронизации.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "сервер недоступен",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "В CSV-файле не найдены учетные данные для входа.",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Зашифрованный экспорт принадлежит другому мастер-паролю.",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Файл не может быть расшифрован",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Неизвестный формат файла",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Файл не содержит паролей",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Хранилище пусто",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Запись не найдена",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "В записи нет TOTP.",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Неверный секрет TOTP",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Неверный секрет TOTP (ожидается base32, например, при настройке QR 2FA)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "короткий (< 8 символов)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "общий пароль",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "недостаточно сложный",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Фильтруется по текущему сайту — нажмите, чтобы отключить/включить фильтр.",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "Записи $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 выбран",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Удалить записи $1? Необратимо.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Создано: $1 · Последнее использование: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ другие записи используют тот же пароль ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Надежность пароля: $1/100.",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "новое в $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Экспортировать скачанное",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Импортирован $1, пропущены дубликаты $2.",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Минимум 4 символа",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Пароли не совпадают",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Ошибка",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Длина:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Генератор паролей",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Пароли шифруются с помощью главного пароля и синхронизируются через Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Копировать",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Скопировать код",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Настройки",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Недавние пароли (нажмите = скопировать):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Новая запись",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Заголовок",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Открыть страницу управления",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Открыть сайт в новой вкладке",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Закрепить в избранном",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Не спрашивайте 5 минут",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Выберите мастер-пароль.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "без него вы не сможете получить доступ к хранилищу — его невозможно восстановить.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "например JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "например Мой банк Револют",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "работа, банк",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 из вашей двухфакторной настройки",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— через запятую",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Копировать",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 все теги",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Примечание банка/карты",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Держатель карты",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Мастер-пароль",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Новый мастер-пароль",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Удалить выбранное",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Скачать зашифрованный экспорт",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Тип записи",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Сохранять",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Имя пользователя",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Номер карты",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Сортировать: последний использованный",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Сортировать: по сайту",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Назад",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Настройки",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Платежная карта",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Примечание",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Заметки",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑Пароль/логин",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Хранилища еще не существует. Выберите мастер-пароль — он защитит все данные. Без него никто не сможет получить доступ к паролям.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Обновления расширений",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Автозаполнение",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Экспорт (расшифрованный JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Экспорт (зашифрованный)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Опасная зона",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Импортировать предварительный просмотр",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Скопируйте сюда код с настроенного устройства.",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Откройте управление расширениями в about:addons.",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Очистка при последнем использовании",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Добавление телефона или нового устройства:",
+    "description": "pairTitle2"
+  },
+  "cxUnlock": {
+    "message": "Разблокировать"
+  },
+  "cxError": {
+    "message": "Ошибка"
+  },
+  "cxSearchVault": {
+    "message": "Обыскать хранилище…"
+  }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../ui.css">
+</head>
+<body>
+  <h1 style="position:relative;padding-right:52px">🔑 <span data-i18n="extName"></span> <span id="ver-tag" style="position:absolute;right:0;top:1px;font-size:10px;font-weight:400;opacity:.7"></span></h1>
+
+  <div id="v-unlock" class="hidden">
+    <input autocomplete="off" type="password" id="u-pw" data-i18n-ph="masterPw" autofocus>
+    <div class="err" id="u-err"></div>
+    <button class="primary" id="u-go" style="width:100%" data-i18n="unlock"></button>
+    <div class="muted" style="margin-top:8px"><span data-i18n="setupHint">Hesla jsou zašifrovaná hlavním heslem a synchronizovaná přes Firefox Sync.</span></div>
+  </div>
+
+  <div id="v-setup" class="hidden">
+    <div class="muted"><span data-i18n="chooseMaster">Zvolte hlavní heslo.</span> <b><span data-i18n="attention">Pozor:</span></b> <span data-i18n="masterWarn">bez něj se k trezoru nedostanete — nelze ho obnovit.</span></div>
+    <input autocomplete="off" type="password" id="s-pw1" data-i18n-ph="newMasterPw">
+    <input autocomplete="off" type="password" id="s-pw2" placeholder="Znovu">
+    <div class="err" id="s-err"></div>
+    <button class="primary" id="s-go" style="width:100%" data-i18n="createVault"></button>
+  </div>
+
+  <div id="v-list" class="hidden">
+    <div class="row">
+      <input autocomplete="off" type="text" id="q" class="grow" data-i18n-ph="search">
+      <button id="b-new" title="Nový záznam" data-i18n-title="newEntry">＋</button>
+      <button id="b-gen" title="Generátor hesel" data-i18n-title="genTitle">⚄</button>
+      <button id="b-mgr" class="ghost" title="Otevřít správu ve stránce" data-i18n-title="openManager">📋</button>
+      <button id="b-lock" class="ghost" title="Zamknout">🔒</button>
+    </div>
+    <div class="row" style="margin-top:4px">
+      <span class="grow"></span>
+      <a href="#" id="a-opt" style="color:#10151a;align-self:center"><span data-i18n="settings2">Nastavení</span></a>
+    </div>
+    <div class="ok" id="io-ok"></div>
+    <div class="err" id="io-err"></div>
+    <div class="row" style="margin-top:2px">
+      <button class="ghost hidden" id="site-chip" style="font-size:11px;padding:3px 8px"></button>
+    </div>
+    <div class="row hidden" id="sel-bar" style="margin-top:4px">
+      <span id="sel-count" class="muted grow"></span>
+      <button class="danger" id="b-del-sel" data-i18n="delSelected"></button>
+      <button class="ghost" id="b-clear-sel" data-i18n="cancel"></button>
+    </div>
+    <div class="row">
+            <select id="s-type" style="max-width:45%">
+        <option value="" data-i18n="allTypes"></option>
+        <option value="login" data-i18n="tLogin"></option>
+        <option value="card" data-i18n="tCard"></option>
+        <option value="pin" data-i18n="tPin"></option>
+        <option value="note" data-i18n="tNote"></option>
+      </select>
+      <select id="s-tag" class="hidden" style="max-width:45%">
+        <option value="" data-i18n="allTagsOpt">🏷 všechny štítky</option>
+      </select>
+      <select id="s-sort" class="grow" title="Řazení">
+        <option value="lastUsed" selected data-i18n="sortLastUsed"></option>
+        <option value="host" data-i18n="sortHost"></option>
+        
+        <option value="lastUsedAsc" data-i18n="sortUnused"></option>
+        <option value="created" data-i18n="sortNewest"></option>
+      </select>
+    </div>
+    <div class="list" id="list"></div>
+    <div class="muted" id="count"></div>
+  </div>
+
+  <div id="v-edit" class="hidden">
+    <div class="row">
+      <button id="e-back" class="ghost" data-i18n="back"></button>
+      <span class="grow"></span>
+      <button id="e-del" class="danger" data-i18n="delete"></button>
+    </div>
+    <div class="row" style="align-items:center">
+      <label class="grow" style="margin:0"><span data-i18n="titleL">Název</span></label>
+      <button id="e-fav" class="ghost" title="Připnout do oblíbených" data-i18n-title="pinFav" style="font-size:18px;padding:2px 8px">☆</button>
+    </div>
+    <input autocomplete="off" type="text" id="e-title">
+    <label data-i18n="entryType"></label>
+    <select id="e-type">
+      <option value="login" data-i18n="tLogin"></option>
+      <option value="card" data-i18n="tCard"></option>
+      <option value="pin" data-i18n="tPin"></option>
+      <option value="note" data-i18n="tNote"></option>
+    </select>
+    <div id="ef-login">
+      <div id="ef-host-w"><label data-i18n="webHost"></label>
+      <div class="row">
+        <input autocomplete="off" type="text" id="e-host" class="grow">
+        <button id="e-host-open" class="ghost" title="Otevřít web v novém tabu" data-i18n-title="openWebTab" type="button">↗</button>
+      </div>
+    </div>
+      <div id="ef-user-w"><label data-i18n="username"></label><input autocomplete="off" type="text" id="e-user"></div>
+      <div id="ef-pass-w">
+        <label id="e-pass-label" data-i18n="password"></label>
+        <div class="row">
+          <input autocomplete="off" type="password" id="e-pass" class="grow">
+          <button id="e-show" class="ghost" title="Zobrazit" data-i18n-title="showPw">👁</button>
+          <button id="e-copy" class="ghost" title="Kopírovat" data-i18n-title="copy">⧉</button>
+        </div>
+        <div id="e-strength" style="height:4px;border-radius:2px;background:var(--line);margin:4px 0 2px;overflow:hidden">
+          <div id="e-strength-bar" style="height:100%;width:0;transition:width .2s"></div>
+        </div>
+        <div class="muted" id="e-strength-label" style="font-size:11px;min-height:14px;margin-bottom:14px"></div>
+      </div>
+      <div id="ef-totp-w">
+        <label><span data-i18n="totpL">TOTP secret (2FA kódy)</span> <span class="muted" style="font-weight:400"><span data-i18n="totpHint">— base32 z nastavení dvoufázového ověření</span></span></label>
+        <input autocomplete="off" type="text" id="e-totp" placeholder="např. JBSWY3DPEHPK3PXP" data-i18n-ph="totpPh">
+        <div class="row hidden" id="e-totp-live" style="align-items:center;margin:-2px 0 6px">
+          <span class="mono grow" id="e-totp-code" style="font-size:20px;letter-spacing:2px;color:var(--accent)"></span>
+          <span class="muted" id="e-totp-timer" style="font-size:11px"></span>
+          <button id="e-totp-copy" class="ghost" title="Kopírovat kód" data-i18n-title="copyCode">⧉</button>
+        </div>
+      </div>
+    </div>
+    <div id="ef-card" class="hidden">
+      <label data-i18n="cardHolder"></label><input autocomplete="off" type="text" id="ec-holder">
+      <label data-i18n="cardNum"></label>
+      <div class="row">
+        <input autocomplete="off" type="password" id="ec-num" class="grow mono" placeholder="1234 5678 9012 3456">
+        <button id="ec-num-show" class="ghost" title="Zobrazit" data-i18n-title="showPw">👁</button>
+        <button id="ec-num-copy" class="ghost" title="Kopírovat" data-i18n-title="copy">⧉</button>
+      </div>
+      <div class="row">
+        <div class="grow"><label data-i18n="cardExp"></label><input autocomplete="off" type="text" id="ec-exp" placeholder="MM/RR" style="margin-right:4px"></div>
+        <div class="grow"><label>CVV</label><div class="row" style="margin:0"><input autocomplete="off" type="password" id="ec-cvv" class="grow" placeholder="123"><button id="ec-cvv-show" class="ghost" title="Zobrazit" data-i18n-title="showPw" data-i18n-title="showPw">👁</button></div></div>
+      </div>
+      <label data-i18n="pinCard"></label>
+      <div class="row">
+        <input autocomplete="off" type="password" id="ec-pin" class="grow" placeholder="••••">
+        <button id="ec-pin-show" class="ghost" title="Zobrazit" data-i18n-title="showPw">👁</button>
+        <button id="ec-pin-copy" class="ghost" title="Kopírovat" data-i18n-title="copy">⧉</button>
+      </div>
+      <label data-i18n="cardBank"></label><input autocomplete="off" type="text" id="ec-bank" placeholder="např. ČS, Revolut" data-i18n-ph="titlePh">
+    </div>
+    <label><span data-i18n="notesL">Poznámky</span></label>
+    <textarea autocomplete="off" id="e-notes" rows="2" style="width:100%;resize:vertical"></textarea>
+    <label><span data-i18n="tagsL">Štítky</span><span class="muted" style="font-weight:400"><span data-i18n="tagsHint">— oddělené čárkou</span></span></label>
+    <input autocomplete="off" type="text" id="e-tags" placeholder="práce, banka" data-i18n-ph="tagsPh">
+    <div class="muted" id="e-dates"></div>
+    <div class="err" id="e-err"></div>
+    <button class="primary" id="e-save" style="width:100%" data-i18n="save"></button>
+  </div>
+
+  <div id="v-gen" class="hidden">
+    <div class="row"><button id="g-back" class="ghost" data-i18n="back"></button></div>
+    <label><span data-i18n="genLen">Délka:</span><span id="g-lenv">20</span></label>
+    <input autocomplete="off" type="range" id="g-len" min="8" max="64" value="20">
+    <div class="row"><input autocomplete="off" type="checkbox" id="g-upper" checked><label for="g-upper">A–Z</label>
+      <input autocomplete="off" type="checkbox" id="g-digit" checked><label for="g-digit">0–9</label>
+      <input autocomplete="off" type="checkbox" id="g-symbol" checked><label for="g-symbol">Symboly</label></div>
+    <input autocomplete="off" type="text" id="g-out" class="mono" readonly>
+    <div class="row">
+      <button class="primary grow" id="g-regen" data-i18n="generate"></button>
+      <button class="ghost" id="g-copy"><span data-i18n="copyBtn">⧉ Kopírovat</span></button>
+    </div>
+    <div id="g-hist-wrap" class="hidden" style="margin-top:10px">
+      <div class="muted" style="margin-bottom:4px"><span data-i18n="genRecent">Nedávná hesla (klik = kopírovat):</span></div>
+      <div id="g-hist"></div>
+    </div>
+  </div>
+
+  <div id="cfm" class="hidden" style="position:fixed;inset:0;background:rgba(16,21,26,.35);display:flex;align-items:center;justify-content:center;z-index:50">
+    <div style="background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;width:260px;color:var(--text);box-shadow:0 8px 30px rgba(0,0,0,.3)">
+      <div id="cfm-msg" style="margin-bottom:10px"></div>
+      <label style="display:flex;gap:6px;align-items:center;font-size:12px;color:#10151a;margin-bottom:12px">
+        <input autocomplete="off" type="checkbox" id="cfm-mute"> <span data-i18n="mute5">Příštích 5 minut se neptat</span></label>
+      <div class="row">
+        <button class="danger grow" id="cfm-yes" data-i18n="delete"></button>
+        <button class="ghost" id="cfm-no" data-i18n="cancel"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../i18n.js"></script>
+  <script src="sidebar.js"></script>
+</body>
+</html>

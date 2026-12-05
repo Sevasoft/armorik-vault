@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Valv för lösenord, kort, PIN-koder och anteckningar — krypterat, offline, under din kontroll.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Lås upp",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Lås",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Sök…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Spara",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Ta bort",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Valv",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Skapa valv",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Huvudlösenord",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Nytt huvudlösenord",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Huvudlösenord igen",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Inget lösenord för denna webbplats.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(intern sida)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Hantera lösenord på en sida — bra för mobil",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Tillbaka",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Avbryt",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Inställningar",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Posttyp",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Lösenord / inloggning",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Betalkort",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Anteckning",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Alla typer",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 alla taggar",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Webb (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Användarnamn",
+    "description": "username"
+  },
+  "password": {
+    "message": "Lösenord",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generera",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Längd: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symboler",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Titel",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Anteckningar",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Taggar — kommaseparerade",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Skapad",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Senast använd",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP-hemlighet (2FA-koder)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kortnummer",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kortinnehavare",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Giltighet",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / kortnotering",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kortets PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Senaste lösenord (klick = kopiera):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Ta bort markerade",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sortera: senast använda",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sortera: efter webbplats",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sortera: längst oanvända",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sortera: nyaste",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "utan den kommer du inte åt valvet — den kan inte återskapas.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Namn",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Lösenorden stämmer inte överens",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Minst 4 tecken",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(inget namn)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Fel vid borttagning",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrerat efter aktuell webbplats — klicka för att växla",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klicka för att kopiera",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Ta bort från favoriter",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Lägg till i favoriter",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Verkligen ta bort posten? Oåterkalleligt.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Anteckningen är tom",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Ange kortnumret",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Ange PIN-koden",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Ange webbplats och lösenord",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "svagt lösenord",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "medelstarkt lösenord",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "starkt lösenord",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "utmärkt lösenord",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "betalkort",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Allmänt",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synkronisering",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Säkerhetskopior",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Verktyg",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Tillägg",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Autofyllning",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Säkerhet",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Lagring",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Fyll i automatiskt när webbplatsen har exakt ett konto",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Sök i hela valvet vid ifyllning (även främmande webbplatser)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Matcha lösenord efter domän (inte bara exakt värd)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Lås automatiskt efter inaktivitet",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "aldrig",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minuter",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minuter",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 timme",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 timmar",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokal — endast denna enhet (praktiskt taget obegränsat)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — synkroniserat (gräns ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Webbplatser utan erbjudande",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Tilläggsuppdateringar",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Öppna tilläggshantering i about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Lösenordsgranskning",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Kör granskning",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (krypterad)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (avkrypterad JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV-export från Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importera valda",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Importförhandsvisning",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Farozon",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Ta bort alla poster",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Radera hela valvet",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Rensning efter senaste användning",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "äldre än 6 månader",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "äldre än 1 år",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "äldre än 2 år",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "äldre än 5 år",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Parkoppla",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Parkoppla",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generera parkopplingskod",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Kontroll av dataläckor",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Den krypterade exporten kan bara importeras med samma huvudlösenord. Den avkrypterade exporten och CSV-exporten från Firefox innehåller lösenord i klartext — radera filen efter import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Markera de poster som ska importeras — värdena kan redigeras innan de sparas. Dubbletter är avmarkerade i förväg.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Tar bort poster vars \"senast använd\" (eller skapelse) är äldre än vald period. Kan inte ångras.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nya versioner installeras automatiskt (kontroll en gång dagligen). Manuell kontroll: öppna tilläggshanteringen.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Hälsokontroll av valvet: svaga och återanvända lösenord. Den största risken är lösenordsåteranvändning — ett läck från en webbplats äventyrar alla andra.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "På internet läcker ständigt lösenordsdatabaser från hackade webbplatser — miljarder poster. Denna kontroll jämför alla dina lösenord med databasen Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Om ditt lösenord förekommer i ett läck, betrakta det som offentligt känt — angripare provar det automatiskt på alla tjänster. Det måste ändras omedelbart överallt där det används.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Integritet: kontrollen är anonym (k-anonymitet). Endast de första 5 tecknen i lösenordets hash skickas — själva lösenordet lämnar aldrig din dator.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Kontrollen kräver internetanslutning och tar flera tiotals sekunder för ett stort valv.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Tar bara bort lösenord — huvudlösenord, inställningar och never-list finns kvar.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Tar bort alla lösenord och huvudlösenordet (inklusive synkroniserade data).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Valvet är låst — lås upp det i sidofältet.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Beräknar…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Inga",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Valvet är i ordning — inga svaga eller återanvända lösenord.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: inget lösenord hittades i läckta databaser.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Återanvända lösenord:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Svaga lösenord:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Lösenord hittade i läckta databaser (HIBP) — ändra dem så snart som möjligt:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Exporten innehåller alla lösenord i KLARTEXT. Fortsätt?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Huvudlösenord ändrat",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokalt, ingen synkronisering)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokalt läge: lösenord stannar bara på denna enhet och synkroniseras inte.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Ogiltig eller utgången kod",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Ange parkopplingskoden",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Verkligen ta bort ALLA lösenordsposter? Huvudlösenordet finns kvar. Oåterkalleligt.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Verkligen RADERA hela valvet? Åtgärden är oåterkallelig.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Öppna manuellt: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontrollen återlämnad till Firefox — aktivera i FF-inställningar.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · senaste felet: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Sista varningen — lösenorden går permanent förlorade. Fortsätt?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Omkopplaren i FF-inställningarna styrs nu av detta tillägg.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Servern bör köras på HTTPS — annars färdas token i klartext",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Servern utfärdade ingen kod — är den aktuella serverversionen installerad?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server otillgänglig: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ servern har ingen versionsregistrering",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Öppna sidofältet via nyckelikonen i verktygsfältet",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Filen kan inte läsas: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Parkopplad och sparad — synkronisering aktiv",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF-lösenordshanterare avaktiverad och låst av tillägget (verifierat).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Laddar ner xpi — sedan about:addons → ⚙ → Installera tillägg från fil",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "ladda ner",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Denna webbläsare stöder inte kontroll av FF-inställningar.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Denna enhet är inte parkopplad ännu — ange först koden i fältet nedan och klicka Parkoppla.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Valv uppdaterat från servern",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Valvet är uppdaterat",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Valvet är låst",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Valvet är låst — lås upp det i sidofältet",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Valv uppladdat till servern",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Valvet låstes under tiden — lås upp och försök igen",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Sparat",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Sparat",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Alla poster borttagna",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Fyll i server-URL och token (min. 16 tecken)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " av ~100 KB sync-kvot",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " poster importerade",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Inget att importera — markera posterna",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Nära",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Spara lösenord för $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(inget användarnamn)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Nytt huvudlösenord",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Huvudlösenord",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Lås upp och spara",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Skapa valv och spara",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignorera",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Aldrig för den här sidan",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Denna webbplats kommer inte längre att erbjuda sparande",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Huvudlösenordet måste vara minst 4 tecken",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Ange huvudlösenordet",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Valv finns inte",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Lås upp lösenordsvalvet",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Fyll i inloggningsuppgifter",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Valv låst",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(inget namn)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Redigera titel",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Bidragstitel...",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Andra från valvet",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Inget lösenord för denna webbplats – sök ovan",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Arkiv finns redan",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Fel huvudlösenord",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Skadade valvdata",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "En del av valvet finns i den kompletterande lagringstillägget - ladda den i about:debugging och försök igen.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Skadade valvdata (kompanjonslagring)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Valvet kan inte dekrypteras",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Valvet behöver > ~95 KB — installera det kompletterande lagringstillägget för ytterligare ~95 KB synkroniseringskvot.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Medföljande lagring:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Synkronisera lagringskvot.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "servern går inte att nå",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Inga inloggningsuppgifter hittades i CSV-filen",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Den krypterade exporten tillhör ett annat huvudlösenord",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Filen kan inte dekrypteras",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Okänt filformat",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Filen innehåller inga lösenord",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Valvet är tomt",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Posten hittades inte",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Posten har ingen TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Ogiltig TOTP-hemlighet",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Ogiltig TOTP-hemlighet (base32 förväntas, t.ex. från 2FA QR-konfiguration)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kort (< 8 tecken)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "vanligt lösenord",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "inte tillräckligt komplex",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrerat efter aktuell webbplats — klicka för att inaktivera/aktivera filtret",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1-poster",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 vald",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Ta bort $1-poster? Irreversibel.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Skapad: $1 · Senast använd: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ andra poster använder samma lösenord ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Lösenordsstyrka: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "ny i $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Exporten har laddats ned",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importerade $1, hoppade över $2-dubbletter",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Minst 4 tecken",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Lösenord stämmer inte överens",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Fel",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Längd:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Lösenordsgenerator",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Lösenord krypteras med huvudlösenordet och synkroniseras via Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopiera",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopiera kod",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Inställningar",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Senaste lösenord (klicka = kopiera):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Nytt inlägg",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Titel",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Öppna hanteringssidan",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Öppna webbplatsen i ny flik",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Fäst till favoriter",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Be inte om 5 minuter",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Välj ett huvudlösenord.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "utan det kan du inte komma åt valvet - det kan inte återställas.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "till exempel JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "till exempel Min bank, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "arbete, bank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 från din tvåfaktorsinställning",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— kommaseparerad",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopiera",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 alla taggar",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bank/kortsedel",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Korthållare",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Huvudlösenord",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Nytt huvudlösenord",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Ta bort markerade",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Ladda ner krypterad export",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Typ av inträde",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Spara",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Användarnamn",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kortnummer",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sortering: senast använd",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sortera: efter webbplats",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Tillbaka",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Inställningar",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Betalkort",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Obs",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Anteckningar",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Lösenord / inloggning",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Valvet finns inte ännu. Välj ett huvudlösenord — det skyddar all data. Utan det kan ingen komma åt lösenorden.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Tilläggsuppdateringar",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Autofyll",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Exportera (dekrypterad JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Exportera (krypterad)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Riskzon",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Importera förhandsgranskning",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopiera koden från den konfigurerade enheten här",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Öppna tilläggshantering i about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Rensa vid senaste användning",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Lägga till en telefon eller ny enhet:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Aktuellt huvudlösenord",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Synkronisera nu",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Torka av hela valvet",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Inaktivera den inbyggda Firefox lösenordshanteraren",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Webbplatser utan spara erbjudande",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Säkerhet",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Kontrollera överträdelser",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Byt huvudlösenord",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Byt huvudlösenord",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "på den redan konfigurerade enheten generera en kod och kopiera den till den nya — allt ställs in automatiskt.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "synkroniserar inte tilläggsdata",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "inklusive poster utan användningsdatum",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "alla",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "krypterad",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Valvlagring",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Byt lagring till lokal och försök igen",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Varning:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(en Mozilla-bugg som de inte har fixat på flera år). Därför synkroniserar vi valvet genom vår egen server — strikt",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", ingen kan läsa lösenorden, inte ens den servern. På datorn behöver du inte göra något: inställningar överförs automatiskt.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — lösenordshantering (sida)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Valv låst — öppet",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Inget lösenord för $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Öppna lösenordsvalvet",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Visa",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Låsa upp"
+  },
+  "cxError": {
+    "message": "Fel"
+  },
+  "cxSearchVault": {
+    "message": "Sök i valvet..."
+  }
+}

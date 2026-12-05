@@ -1,0 +1,1343 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Trezor hesel, karet, PINů a poznámek — šifrovaný, offline, pod vaší kontrolou.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Odemknout",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Zamknout",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Hledat…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Uložit",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Smazat",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Trezor",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Vytvořit trezor",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Hlavní heslo",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Nové hlavní heslo",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Hlavní heslo znovu",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Žádné heslo pro tento web.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(interní stránka)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Správa hesel ve stránce — vhodné pro mobil",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Zpět",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Zrušit",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Nastavení",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Typ záznamu",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Heslo / přihlášení",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Platební karta",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Poznámka",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Všechny typy",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 všechny štítky",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Uživatelské jméno",
+    "description": "username"
+  },
+  "password": {
+    "message": "Heslo",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generovat",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Délka: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symboly",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Název",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Poznámky",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Štítky",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Vytvořeno",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Naposledy použito",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP secret (2FA kódy)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Číslo karty",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Držitel karty",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Expirace",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Banka / poznámka ke kartě",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN karty",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Nedávná hesla (klik = kopírovat):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Smazat vybrané",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "naposledy použité",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "podle webu",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "nejdéle nepoužívané",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "nejnovější",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "bez něj se k trezoru nedostanete — nelze ho obnovit.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Název",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Hesla se neshodují",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Alespoň 4 znaky",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(bez jména)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Chyba při mazání",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrováno podle aktuálního webu — kliknutím filtr zrušíte/zapnete",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Kliknutím zkopírovat",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Odebrat z oblíbených",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Připnout do oblíbených",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Opravdu smazat záznam? Nevratné.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Poznámka je prázdná",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Vyplňte číslo karty",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Vyplňte PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Vyplňte web a heslo",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "slabé heslo",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "středně silné heslo",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "silné heslo",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "výborné heslo",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "platební karta",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Obecné",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synchronizace",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Zálohy",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Nástroje",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Doplněk",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Doplňování",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Zabezpečení",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Úložiště",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automaticky vyplnit, když má web právě jeden účet",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Při doplňování hledat v celém trezoru (i cizí weby)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Párovat hesla podle domény (nejen přesného hostu)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automaticky zamknout po nečinnosti",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "nikdy",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minut",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minut",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 hodina",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 hodin",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokální — jen toto zařízení (prakticky bez limitu)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — synchronizované (limit ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Weby bez nabídky",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Aktualizace doplňku",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Otevřít správu doplňku v about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Audit hesel",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Audit hesel",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (zašifrovaný)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (dešifrovaný JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV export z Firefoxu",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importovat vybrané",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Náhled importu",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Nebezpečná zóna",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Smazat všechny záznamy",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Vymazat celý trezor",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Promazání podle posledního použití",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "starší než 6 měsíců",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "starší než 1 rok",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "starší než 2 roky",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "starší než 5 let",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Spárovat",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Spárovat",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Vygenerovat párovací kód",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Kontrola úniků hesel",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Zašifrovaný export lze importovat jen se stejným hlavním heslem. Dešifrovaný export a CSV export z Firefoxu (about:logins → Exportovat) obsahují hesla čitelně — po importu soubor smažte.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Zaškrtněte záznamy k importu — hodnoty lze před uložením upravit. Duplicity jsou předem odškrtnuté.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Smaže záznamy, jejichž „naposledy použito\" (nebo vytvoření, když použití není) je starší než zvolená doba. Nedá se vrátit.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nové verze se instalují samy (kontrola jednou denně). Ruční kontrola: otevřete správu doplňku.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Kontrola zdraví trezoru: slabá a opakovaně použitá hesla. Největší riziko je recyklace hesla — únik z jednoho webu ohrozí všechny ostatní.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Na internetu průběžně unikají databáze hesel z napadených webů — celkem jde už o miliardy záznamů. Tato kontrola porovná všechna vaše hesla s databází služby Have I Been Pwned, která uniklá hesla eviduje.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Pokud se vaše heslo v úniku objevilo, považujte ho za veřejně známé — útočníci ho zkoušejí automaticky na všech službách. Takové heslo je nutné okamžitě změnit, a to všude, kde je použité.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Soukromí: kontrola je anonymní (metoda k-anonymita). Do internetu se posílá pouze prvních 5 znaků otisku hesla — samotné heslo ani celý otisk nikdy neopustí váš počítač. Služba vrátí seznam kandidátů a shodu si ověříte sami lokálně.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Kontrola vyžaduje připojení k internetu a u velkého trezoru trvá desítky sekund.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Smaže jen hesla — hlavní heslo, nastavení i never-list zůstanou.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Smaže všechna hesla i hlavní heslo (včetně synchronizovaných dat).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Trezor je zamčený — odemkněte ho v sidebaru.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Počítám…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Žádné",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Trezor je v pořádku — žádná slabá ani opakovaná hesla.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: žádné heslo nebylo nalezeno v uniklých databázích.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Opakovaně použitá hesla:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Slabá hesla:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Hesla nalezená v uniklých databázích (HIBP) — změňte je co nejdřív:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Export obsahuje všechna hesla ČITELNĚ. Pokračovat?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Hlavní heslo změněno",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokální, bez synchronizace)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokální režim: hesla zůstanou jen na tomto zařízení a nebudou se synchronizovat na ostatní.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Neplatný nebo prošlý kód",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Opiš párovací kód",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Opravdu smazat VŠECHNY záznamy hesel? Hlavní heslo zůstane. Nevratné.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Opravdu VYMAZAT celý trezor? Tato akce je nevratná.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Otevři ručně: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Ovládání vráceno Firefoxu — zapnutí proveď v Nastavení FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · poslední chyba: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Poslední varování — hesla budou trvale ztracena. Pokračovat?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Přepínač ve FF nastavení je teď ovládán tímto doplňkem.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Server by měl běžet na HTTPS — jinak token putuje po síti čitelně",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Server kód nevydal — je nasazená aktuální verze serveru?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server nedostupný: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ server neeviduje žádnou verzi",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Sidebar otevři přes ikonu klíče v toolbaru",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Soubor nelze přečíst: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Spárováno a uloženo — synchronizace aktivní",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ Správce hesel FF vypnut a zablokován doplňkem (ověřeno).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Stáhne xpi — pak about:addons → ⚙ → Instalovat doplněk ze souboru (nebo ⚙ → Zkontrolovat aktualizace a FF nainstaluje sám)",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "stáhnout",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Tento prohlížeč nepodporuje ovládání nastavení FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Toto zařízení ještě není spárované — nejdřív opište kód do pole níže a klikněte Spárovat.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Trezor aktualizován ze serveru",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Trezor je aktuální",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Trezor je zamčený",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Trezor je zamčený — odemkněte ho v postranním panelu",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Trezor nahrán na server",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Trezor se mezitím zamkl — odemkněte a zkuste znovu",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Uloženo",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Uloženo",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Všechny záznamy smazány",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Vyplň URL serveru a token (min. 16 znaků)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " z ~100 KB sync kvóty",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " záznamů importováno",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nic k importu — zaškrtněte záznamy",
+    "description": "x"
+  },
+  "usageLine": {
+    "message": "Trezor: $1 záznamů, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB v doprovodném doplňku",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Nové heslo musí mít aspoň 4 znaky",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "Importováno $1 záznamů",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", přeskočeno $1 duplicit",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Smazat záznamy nepoužívané déle než $1 dní? Akce je nevratná.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "Smazáno $1 záznamů",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "Zkontrolováno $1 záznamů — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "slabých: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "skupin se stejným heslem: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Poslední úspěšná synchronizace: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Poslední chyba: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ k dispozici $1 (máte $2) — nejjednodušší: about:addons → ⚙ → Zkontrolovat aktualizace, nebo ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ máte aktuální verzi $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Kód platí 10 minut — opiš ho na novém zařízení",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox nastavení nepřijal — použij ruční cestu: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Nepodařilo se nastavit: $1 — zkus about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Doplňování, Zabezpečení, Weby bez",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Synchronizace pro Android, Úložiště",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / import, Promazání",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Nebezpečná",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Zavřít",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Uložit heslo pro $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(bez uživatelského jména)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Nové hlavní heslo",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Hlavní heslo",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Odemknout a uložit",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Vytvořit trezor a uložit",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignorovat",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Nikdy pro web",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Web nebude nabízet uložení",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Hlavní heslo musí mít aspoň 4 znaky",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Zadejte hlavní heslo",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Trezor neexistuje",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Odemknout trezor hesel",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Vyplnit přihlašovací údaje",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Trezor zamčen",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(bez jména)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Upravit název",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Název záznamu…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Ostatní z trezoru",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Žádné heslo pro tento web — hledejte nahoře",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Trezor už existuje",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Špatné hlavní heslo",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Poškozená data trezoru",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Část trezoru je v doprovodném doplňku „FF Password Store\" — načtěte ho v about:debugging a zkuste znovu.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Poškozená data trezoru (doprovodný doplněk)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Trezor nelze dešifrovat",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Trezor potřebuje > ~95 KB — nainstalujte doprovodný doplněk „FF Password Store\" (složka ff-password-store/), získáte dalších ~95 KB sync kvóty.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Doprovodný doplněk: ",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Kvóta sync úložiště.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "nedostupný server",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "V CSV se nenašly žádné přihlašovací údaje",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Šifrovaný export patří k jinému hlavnímu heslu",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Soubor nelze dešifrovat",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Neznámý formát souboru",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Soubor neobsahuje žádná hesla",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Trezor je prázdný",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Záznam nenalezen",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Záznam nemá TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Neplatný TOTP secret",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Neplatný TOTP secret (očekáván base32, např. z QR nastavení 2FA)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "krátké (< 8 znaků)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "běžné heslo",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "málo složité",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrováno podle aktuálního webu — kliknutím filtr zrušíte/zapnete",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 záznamů",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 vybráno",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Smazat $1 záznamů? Nevratné.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Vytvořeno: $1 · Naposledy použito: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": " — ⚠ stejné heslo používají i jiné záznamy ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Síla hesla: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "za $1 s nový",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Export stažen",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importováno $1, přeskočeno $2 duplicit",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Alespoň 4 znaky",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Hesla se neshodují",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Chyba",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Délka:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Generátor hesel",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Hesla jsou zašifrovaná hlavním heslem a synchronizovaná přes Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopírovat",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopírovat kód",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Nastavení",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Nedávná hesla (klik = kopírovat):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Nový záznam",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Název",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Otevřít správu ve stránce",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Otevřít web v novém tabu",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Připnout do oblíbených",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Příštích 5 minut se neptat",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Zvolte hlavní heslo.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "bez něj se k trezoru nedostanete — nelze ho obnovit.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "např. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "např. ČS, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "práce, banka",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 z nastavení dvoufázového ověření",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— oddělené čárkou",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopírovat",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 všechny štítky",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Banka / poznámka ke kartě",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Držitel karty",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Hlavní heslo",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Nové hlavní heslo",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Smazat vybrané",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Stáhnout zašifrovaný export",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Typ záznamu",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Uložit",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Uživatelské jméno",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Číslo karty",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Řadit: naposledy použité",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Řadit: podle webu",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Zpět",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Nastavení",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Platební karta",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Poznámka",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Poznámky",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Heslo / přihlášení",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Trezor zatím neexistuje. Zvolte hlavní heslo — bude chránit všechna data. Bez něj se k heslům nikdo nedostane.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Aktualizace doplňku",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Doplňování",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Export (dešifrovaný JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Export (zašifrovaný)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Nebezpečná zóna",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Náhled importu",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Opište sem kód z nastaveného zařízení",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Otevřít správu doplňku v about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Promazání podle posledního použití",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Přidání telefonu nebo nového zařízení:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Stávající hlavní heslo",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Synchronizovat nyní",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Vymazat celý trezor",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Vypnout vestavěný správce hesel Firefoxu",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Weby bez nabídky uložení",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Zabezpečení",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Zkontrolovat úniky",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Změna hlavního hesla",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Změnit hlavní heslo",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "na již nastaveném zařízení vygenerujte kód a na novém ho opište — vše se nastaví samo.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "nesynchronizuje data doplňků",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "včetně záznamů bez data použití",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "vše",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "zašifrovaný",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Úložiště trezoru",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Přepnout úložiště na Lokální a zkusit znovu",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Pozor:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(chyba Mozilly, kterou dlouhodobě neopravují). Proto trezor přenášíme přes vlastní server — výhradně",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", hesla čitelně nevidí nikdo, ani ten server. Na počítači nemusíte nic řešit: nastavení se přenese samo.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — správa hesel (stránka)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Trezor zamčen — otevřít",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Žádné heslo pro $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Otevřít trezor hesel",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Zobrazit",
+    "description": "showPw"
+  },
+  "tabVault": {
+    "message": "Trezor",
+    "description": "tabVault"
+  },
+  "entriesCount_1": {
+    "message": "$1 záznam",
+    "description": "entriesCount_1"
+  },
+  "entriesCount_2_4": {
+    "message": "$1 záznamy",
+    "description": "entriesCount_2_4"
+  },
+  "selectedN_1": {
+    "message": "$1 vybrán",
+    "description": "selectedN_1"
+  },
+  "selectedN_2_4": {
+    "message": "$1 vybrány",
+    "description": "selectedN_2_4"
+  },
+  "delNConfirm_1": {
+    "message": "Smazat $1 záznam? Nevratné.",
+    "description": "delNConfirm_1"
+  },
+  "delNConfirm_2_4": {
+    "message": "Smazat $1 záznamy? Nevratné.",
+    "description": "delNConfirm_2_4"
+  },
+  "importedFull_1": {
+    "message": "Importován $1 záznam",
+    "description": "importedFull_1"
+  },
+  "importedFull_2_4": {
+    "message": "Importovány $1 záznamy",
+    "description": "importedFull_2_4"
+  },
+  "prunedN_1": {
+    "message": "Smazán $1 záznam",
+    "description": "prunedN_1"
+  },
+  "prunedN_2_4": {
+    "message": "Smazány $1 záznamy",
+    "description": "prunedN_2_4"
+  },
+  "ioImported_1": {
+    "message": "Importován $1, přeskočeno $2 duplicit",
+    "description": "ioImported_1"
+  },
+  "ioImported_2_4": {
+    "message": "Importovány $1, přeskočeno $2 duplicit",
+    "description": "ioImported_2_4"
+  },
+  "cxUnlock": {
+    "message": "Odemknout"
+  },
+  "cxError": {
+    "message": "Chyba"
+  },
+  "cxSearchVault": {
+    "message": "Hledat v trezoru…"
+  }
+}

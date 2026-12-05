@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Сховище для паролів, карток, PIN-кодів і нотаток — зашифроване, офлайн, під вашим контролем.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Розблокувати",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Замок",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Пошук…",
+    "description": "search"
+  },
+  "save": {
+    "message": "зберегти",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Видалити",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Сховище",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Створити сховище",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Головний пароль",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Новий головний пароль",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Знову головний пароль",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Немає пароля для цього сайту.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(внутрішня сторінка)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Керуйте паролями на сторінці — добре для мобільних пристроїв",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Назад",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Скасувати",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Налаштування",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Тип запису",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Пароль / логін",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Платіжна картка",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN-код",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Примітка",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Всі види",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 всі теги",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Веб (хост)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Ім'я користувача",
+    "description": "username"
+  },
+  "password": {
+    "message": "Пароль",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Генерувати",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Довжина:",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Символи",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Назва",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Примітки",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Теги — через кому",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Створено",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Останнє використання",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "Секрет TOTP (коди 2FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Номер картки",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Візитниця",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Термін дії",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Відмітка з банку/картки",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "ПІН картки",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Останні паролі (натисніть = копіювати):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Видалити вибране",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Сортування: останній використаний",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Сортувати: по сайту",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Сортувати: найдовше не використовувався",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Сортувати: новітні",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "без нього ви втрачаєте доступ до сховища — його неможливо відновити.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Ім'я",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Паролі не збігаються",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Мінімум 4 символи",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(без імені)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Помилка видалення",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Відфільтровано за поточним сайтом — натисніть, щоб перемкнути",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Натисніть, щоб скопіювати",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Видалити з вибраного",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Додати в обране",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Справді видалити запис? Необоротний.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Примітка порожня",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Введіть номер картки",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Введіть PIN-код",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Введіть веб і пароль",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "слабкий пароль",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "середній пароль",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "надійний пароль",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "відмінний пароль",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "платіжна картка",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Загальний",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Синхронізація",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Резервні копії",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Інструменти",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "доповнення",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Автозаповнення",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Безпека",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Зберігання",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Автозаповнення, коли на сайті є рівно один обліковий запис",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Пошук у всьому сховищі при заповненні (навіть на іноземних сайтах)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Збіг паролів за доменом (а не лише за точним хостом)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Автоблокування після бездіяльності",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "ніколи",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 хвилин",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 хвилин",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 година",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 години",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Локальний — лише цей пристрій (практично необмежено)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — синхронізовано (обмеження ~100 КБ)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Ніколи не перераховувати",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Оновлення додатків",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Відкрийте керування додатками в about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Аудит паролів",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Запустити аудит",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Експорт / імпорт",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Експорт (зашифрований)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Експорт (розшифрований JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Експорт CSV з Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Вибрано імпорт",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Попередній перегляд імпорту",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "НЕБЕЗПЕЧНА ЗОНА",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Видалити всі записи",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Витерти все склепіння",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Очищення при останньому використанні",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "старше 6 місяців",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "старше 1 року",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "старше 2 років",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "старше 5 років",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Пара",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Пара",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Створіть код сполучення",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Перевірка на порушення даних",
+    "description": "hibpSec"
+  },
+  "expNote": {
+    "message": "Зашифрований експорт можна імпортувати лише з тим самим головним паролем. Розшифрований експорт і експорт CSV із Firefox (about:logins → Export) містять паролі у вигляді звичайного тексту — видаліть файл після імпорту.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Позначте записи для імпорту — значення можна редагувати перед збереженням. Дублікати попередньо не перевіряються.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Видаляє записи, «останнє використання» (або створення, якщо ніколи не використовувалося) старше за вибраний період. Не можна скасувати.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Нові версії встановлюються автоматично (перевіряються раз на день). Перевірка вручну: відкрийте керування додатками.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Перевірка справності сховища: слабкі та повторно використовувані паролі. Найбільшим ризиком є ​​переробка пароля — витік з одного сайту ставить під загрозу всі інші.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Бази даних паролів зі зламаних веб-сайтів постійно просочуються в Інтернет — загалом мільярди записів. Ця перевірка порівнює всі ваші паролі з базою даних Have I Been Pwned, яка відстежує витік паролів.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Якщо ваш пароль з’являється під час злому, ставтеся до нього як до загальновідомого — зловмисники автоматично пробують його на всіх службах. Такий пароль необхідно негайно змінити, скрізь, де він використовується.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Конфіденційність: перевірка анонімна (метод k-anonymity). Надсилаються лише перші 5 символів хешу пароля — сам пароль або повний хеш ніколи не залишають ваш комп’ютер. Служба повертає список кандидатів, і ви перевіряєте відповідність локально.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Перевірка потребує підключення до Інтернету та займає десятки секунд для великого сховища.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Видаляє лише паролі — головний пароль, налаштування та список ніколи не залишаються.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Видаляє всі паролі та головний пароль (включаючи синхронізовані дані).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Сховище заблоковано — розблокуйте його на бічній панелі.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Розрахунок…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Жодного",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Сховище справне — немає слабких або повторно використовуваних паролів.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: у витоку баз даних не знайдено пароля.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Повторно використані паролі:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Слабкі паролі:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Паролі, знайдені в витікаючих базах даних (HIBP) — змініть їх якомога швидше:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Експорт містить усі паролі у ЗВИЩОМУ ТЕКСТІ. Продовжити?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Головний пароль змінено",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": "(локальний, без синхронізації)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Локальний режим: паролі залишаються лише на цьому пристрої та не синхронізуються з іншими.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Недійсний або прострочений код",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Введіть код сполучення",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Справді видалити ВСІ паролі? Головний пароль залишається. Необоротний.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Дійсно стерти все сховище? Ця дія незворотна.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Відкрити вручну: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Керування повернуто до Firefox — увімкніть його в налаштуваннях FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": "· остання помилка:",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Останнє попередження — паролі буде втрачено назавжди. Продовжити?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Перемикач налаштувань FF тепер контролюється цим доповненням.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Сервер має працювати на HTTPS — інакше токен передається по мережі у вигляді звичайного тексту",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Сервер не видав код — чи розгорнуто поточну версію сервера?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "сервер недоступний:",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ сервер не має запису версії",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Відкрийте бічну панель за допомогою значка ключа на панелі інструментів",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Неможливо прочитати файл:",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Сполучено та збережено — синхронізація активна",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ Менеджер паролів FF вимкнено та заблоковано надбудовою (перевірено).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Завантажує xpi — потім about:addons → ⚙ → Установити доповнення з файлу (або ⚙ → Перевірити наявність оновлень, і FF встановить його самостійно)",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "завантажити",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Цей браузер не підтримує керування налаштуваннями FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Цей пристрій ще не підключено — спочатку введіть код у поле нижче та натисніть «Пара».",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Сховище оновлено з сервера",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Сховище оновлено",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Сховище замкнене",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Сховище заблоковано — розблокуйте його на бічній панелі",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Сховище завантажено на сервер",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Тим часом сховище заблоковано — розблокуйте та повторіть спробу",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Збережено",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Збережено",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Усі записи видалено",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Заповніть URL-адресу сервера та маркер (мінімум 16 символів)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": "~100 КБ квоти синхронізації",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": "імпортованих записів",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Нічого для імпорту — позначте записи",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Сховище: записи $1, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": "+ $1 КБ у супутньому сховищі",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Новий пароль має бути не менше 4 символів",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "Записи $1 імпортовано",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", дублікати $1 пропущено",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Видалити записи, які не використовувалися більше $1 днів? Необоротний.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "Записи $1 видалено",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "Перевірено записи $1 —",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "слабкий: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "групи, які мають спільний пароль: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Остання успішна синхронізація: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Остання помилка: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ Доступний $1 (у вас є $2) — найпростіше: about:addons → ⚙ → Перевірити наявність оновлень або",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ у вас остання версія $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Код дійсний 10 хвилин — скопіюйте його на новий пристрій",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox не прийняв налаштування — використовуйте маршрут вручну: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Не вдалося встановити: $1 — спробуйте about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Автозаповнення, Безпека, Сайти без",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Синхронізація Android, Зберігання",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Експорт / імпорт, очищення",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Аудит, Небезпечно",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Закрити",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Зберегти пароль для $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(немає імені користувача)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Новий головний пароль",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Головний пароль",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Розблокуйте та збережіть",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Створіть сховище та збережіть",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ігнорувати",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Ніколи для цього сайту",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Цей сайт більше не пропонуватиме збереження",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Майстер-пароль має бути не менше 4 символів",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Введіть головний пароль",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Сховища не існує",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Розблокувати сховище паролів",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Заповніть облікові дані для входу",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Сховище заблоковано",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(без імені)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Редагувати назву",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Назва запису…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Інші зі сховища",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Немає пароля для цього сайту — шукайте вище",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Сховище вже існує",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Неправильний головний пароль",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Пошкоджені дані сховища",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Частина сховища знаходиться в супутньому сховищі — завантажте його в about:debugging і повторіть спробу.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Пошкоджені дані сховища (супутнє сховище)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault неможливо розшифрувати",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Для сховища потрібно > ~95 КБ — установіть супутнє розширення для зберігання ще ~95 КБ квоти синхронізації.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Супутнє сховище:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Синхронізувати квоту пам’яті.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "сервер недоступний",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "У файлі CSV не знайдено облікові дані для входу",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Зашифрований експорт належить до іншого головного пароля",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Файл неможливо розшифрувати",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Невідомий формат файлу",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Файл не містить паролів",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Сховище порожнє",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Запис не знайдено",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Запис не має TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Недійсний секрет TOTP",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Недійсний секрет TOTP (очікується base32, наприклад, із налаштування 2FA QR)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "короткий (< 8 символів)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "загальний пароль",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "недостатньо складний",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Відфільтровано за поточним сайтом — натисніть, щоб вимкнути/увімкнути фільтр",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "записи $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "Вибрано $1",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Видалити записи $1? Необоротний.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Створено: $1 · Останнє використання: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ інші записи використовують той самий пароль ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Надійність пароля: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "нове в $1 с",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Експорт завантажено",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Імпортовано $1, пропущено дублікати $2",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Мінімум 4 символи",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Паролі не збігаються",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Помилка",
+    "description": "errGeneric"
+  },
+  "importPreview": {
+    "message": "Попередній перегляд імпорту",
+    "description": "importPreview"
+  },
+  "genLen": {
+    "message": "Довжина:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Генератор паролів",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Паролі шифруються головним паролем і синхронізуються за допомогою Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Копія",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Скопіюйте код",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Налаштування",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Останні паролі (натисніть = копіювати):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Новий запис",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Назва",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Відкрити сторінку керування",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Відкрити сайт у новій вкладці",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Закріпити в обраному",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Не просіть 5 хвилин",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Виберіть головний пароль.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "без нього ви не можете отримати доступ до сховища — його неможливо відновити.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "напр. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "напр. Мій банк, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "робота, банк",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 із вашої двофакторної установки",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— через кому",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Копіювати",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 всі теги",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Відмітка з банку/картки",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Візитниця",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Головний пароль",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Новий головний пароль",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Видалити вибране",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Завантажте зашифрований експорт",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Тип запису",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "зберегти",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Ім'я користувача",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Номер картки",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Сортування: останній використаний",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Сортувати: по сайту",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Назад",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Налаштування",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Платіжна картка",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Примітка",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Нотатки",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Пароль / логін",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Сховища ще не існує. Виберіть головний пароль — він захистить усі дані. Без нього ніхто не зможе отримати доступ до паролів.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Оновлення розширень",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Автозаповнення",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Експорт (розшифрований JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Експорт (зашифрований)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "НЕБЕЗПЕЧНА ЗОНА",
+    "description": "dangerZone"
+  },
+  "pairCodeHint": {
+    "message": "Скопіюйте сюди код із налаштованого пристрою",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Відкрийте керування розширеннями в about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Очищення при останньому використанні",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Додавання телефону або нового пристрою:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Поточний головний пароль",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Синхронізувати зараз",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Витріть усе сховище",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Вимкніть вбудований менеджер паролів Firefox",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Сайти без пропозиції збереження",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Безпека",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Перевірте порушення",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Змінити головний пароль",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Змінити головний пароль",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "на вже налаштованому пристрої згенерувати код і скопіювати його на новий — все налаштовується автоматично.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "не синхронізує дані розширення",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "включаючи записи без дати використання",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "все",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "зашифрований",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Сховище сховища",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Перемкніть сховище на локальне та повторіть спробу",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "УВАГА:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(помилка Mozilla, яку вони не виправили роками). Тому ми синхронізуємо сховище через наш власний сервер — строго",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", ніхто не може прочитати паролі, навіть той сервер. На комп'ютері нічого не потрібно робити: налаштування передаються автоматично.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — управління паролями (сторінка)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Сховище замкнено — відкрито",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Немає пароля для $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Відкрити сховище паролів",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Показати",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Розблокувати"
+  },
+  "cxError": {
+    "message": "Помилка"
+  },
+  "cxSearchVault": {
+    "message": "Обшукати сховище…"
+  }
+}

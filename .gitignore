@@ -1,0 +1,5 @@
+web-ext-artifacts/
+*.xpi
+node_modules/
+__pycache__/
+.DS_Store

@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "密码、卡、PIN 码和笔记的保管库 — 加密、离线、由您控制。",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "开锁",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "锁",
+    "description": "lock"
+  },
+  "search": {
+    "message": "搜索…",
+    "description": "search"
+  },
+  "save": {
+    "message": "节省",
+    "description": "save"
+  },
+  "delete": {
+    "message": "删除",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "避难所",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "创建保管库",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "主密码",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "新主密码",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "再次设置主密码",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "该网站没有密码。",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "（内页）",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "在页面中管理密码 - 适合移动设备",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← 返回",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "取消",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "设置",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "条目类型",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 密码/登录",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 支付卡",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 密码",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 注意",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "所有类型",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷所有标签",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "网络（主机）",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "用户名",
+    "description": "username"
+  },
+  "password": {
+    "message": "密码",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ 生成",
+    "description": "generate"
+  },
+  "len": {
+    "message": "长度：",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "符号",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "标题",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "笔记",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "标签——逗号分隔",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "已创建",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "上次使用",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP 秘密（2FA 代码）",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "卡号",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "持卡人",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "到期日",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "银行/卡票据",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "卡密码",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "最近的密码（点击=复制）：",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "删除所选内容",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "排序：最后使用的",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "排序：按站点",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "排序：最长未使用时间",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "排序： 最新",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "如果没有它，您将无法访问保管库 - 它无法恢复。",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "姓名",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "密码不匹配",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "至少 4 个字符",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "（无名）",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "删除时出错",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "按当前站点过滤 — 单击以切换",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "点击复制",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "从收藏夹中删除",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "添加到收藏夹",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "真的删除条目吗？不可逆转。",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "备注为空",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "输入卡号",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "输入 PIN 码",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "输入网址和密码",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "弱密码",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "中等密码",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "强密码",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "优秀的密码",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "支付卡",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "一般的",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "同步",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "备份",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "工具",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "添加在",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "自动填充",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "安全",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "贮存",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "当网站只有一个帐户时自动填充",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "填充时搜索整个金库（甚至是国外站点）",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "按域匹配密码（不仅仅是确切的主机）",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "不活动后自动锁定",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "绝不",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5分钟",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15分钟",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1小时",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24小时",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "本地 — 仅此设备（几乎无限制）",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — 同步（~100 KB 限制）",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "从未列出",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "附加更新",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "在about:addons中打开插件管理",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "密码审核",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "运行审核",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "出口/进口",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "导出（加密）",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "导出（解密的 JSON）",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "从 Firefox 导出 CSV",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "导入选定的",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "导入预览",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "危险区域",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "删除所有条目",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "擦拭整个金库",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "按上次使用清除",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "6个月以上",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "1岁以上",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "2岁以上",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "5岁以上",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "一对",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "一对",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "生成配对码",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "数据泄露检查",
+    "description": "hibpSec"
+  },
+  "expNote": {
+    "message": "加密导出只能使用相同的主密码导入。 Firefox 的解密导出和 CSV 导出（关于：登录 → 导出）包含纯文本密码 - 导入后删除文件。",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "勾选要导入的条目 - 可以在保存之前编辑值。重复项是预先未检查的。",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "删除“上次使用”（或创建，如果从未使用过）早于所选时间段的条目。 Cannot be undone.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "新版本会自动安装（每天检查一次）。手动检查：打开插件管理。",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "保管库健康检查：弱密码和重复使用的密码。最大的风险是密码回收——一个网站的泄露会危及所有其他网站。",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "被入侵网站的密码数据库不断泄漏到互联网上——总共有数十亿条记录。此检查会将您的所有密码与 Have I Been Pwned 数据库进行比较，该数据库跟踪泄露的密码。",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "如果您的密码出现泄露，请将其视为公开的——攻击者会在所有服务上自动尝试该密码。无论在何处使用此类密码，都必须立即更改。",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "隐私：支票是匿名的（k-匿名方法）。仅发送密码散列的前 5 个字符 - 密码本身或完整散列永远不会离开您的计算机。该服务返回候选人列表，您可以在本地验证匹配情况。",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "检查需要互联网连接，对于大型金库来说需要数十秒的时间。",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "仅删除密码——保留主密码、设置和永不列出的密码。",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "删除所有密码和主密码（包括同步数据）。",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "保管库已锁定 - 在侧边栏中将其解锁。",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "正在计算...",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "没有任何",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ 保管库运行状况良好 — 没有弱密码或重复使用的密码。",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP：在泄露的数据库中未找到密码。",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ 重复使用的密码：",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ 弱密码：",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 在泄露的数据库（HIBP）中发现的密码 - 尽快更改它们：",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "导出包含纯文本形式的所有密码。继续？",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "主密码已更改",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": "（本地，不同步）",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ 本地模式：密码仅保留在本设备上，不会同步到其他设备。",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "代码无效或过期",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "输入配对码",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "真的删除所有密码条目吗？主密码仍然存在。不可逆转。",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "真的抹掉整个金库吗？此操作是不可逆转的。",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "手动打开：about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "控制权返回 Firefox — 在 FF 设置中启用它。",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": "· 最后的错误：",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "最后警告 - 密码将永久丢失。继续？",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "FF 设置切换现在由该插件控制。",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ 服务器应在 HTTPS 上运行 - 否则令牌以纯文本形式通过网络传输",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "服务器未发出代码 - 是否部署了当前服务器版本？",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "服务器不可用：",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ 服务器无版本记录",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "通过工具栏中的钥匙图标打开侧边栏",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "无法读取文件：",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ 已配对并保存 — 同步处于活动状态",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF 密码管理器已被插件禁用并锁定（已验证）。",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "下载 xpi — 然后 about:addons → ⚙ → 从文件安装插件（或 ⚙ → 检查更新，FF 自行安装）",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "下载",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "此浏览器不支持控制 FF 设置。",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "该设备尚未配对 - 首先在下面的字段中输入代码，然后单击配对。",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ 从服务器更新Vault",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Vault 是最新的",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "金库已锁",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "保管库已锁定 - 在侧边栏中将其解锁",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Vault 上传至服务器",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "保险库同时锁定 - 解锁并重试",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ 已保存",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "已保存",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "所有条目已删除",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "填写服务器 URL 和令牌（最少 16 个字符）",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": "约 100 KB 同步配额",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": "导入条目",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "没有可导入的内容 — 勾选条目",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "保管库：$1 条目、$2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": "+ 配套存储中的 $1 KB",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "新密码必须至少 4 个字符",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 条目已导入",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 重复项被跳过",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "删除超过 $1 天未使用的条目吗？不可逆转。",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 条目已删除",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "检查 $1 条目 —",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "弱：$1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "共享密码的组：$1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "上次成功同步：$1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "最后错误：$1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 可用（您有 $2） — 最简单：about:addons → ⚙ → 检查更新，或",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ 您拥有最新版本 $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "代码有效期 10 分钟 — 将其复制到新设备上",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox 不接受该设置 — 使用手动路由：about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "无法设置：$1 — 尝试一下：config→signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "自动填充、安全性、没有的网站",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android 同步、存储",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "导出/导入、清除",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "审计，危险",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "关闭",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 保存 $1 的密码吗？",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "（无用户名）",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "新主密码",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "主密码",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "解锁并保存",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "创建保管库并保存",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "忽略",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "从来没有这个网站",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "该网站将不再提供保存服务",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "主密码必须至少为 4 个字符",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "输入主密码",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "保险库不存在",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "解锁密码库",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "填写登录凭据",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 金库已锁定",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "（无名）",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "编辑标题",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "条目标题...",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "其他来自金库的",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "该网站没有密码 - 在上方搜索",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "保险库已存在",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "主密码错误",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "损坏的保管库数据",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "保管库的一部分位于配套存储扩展中 - 将其加载到 about:debugging 中，然后重试。",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "损坏的保管库数据（配套存储）",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "保管库无法解密",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "保管库需要 > ~95 KB — 安装配套存储扩展以获得另外 ~95 KB 的同步配额。",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "伴侣存储：",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "同步存储配额。",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "服务器无法访问",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "在 CSV 中找不到登录凭据",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "加密导出属于不同的主密码",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "文件无法解密",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "未知的文件格式",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "该文件不包含密码",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "金库是空的",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "未找到条目",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "该条目没有 TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "TOTP 机密无效",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "TOTP 机密无效（需要使用 base32，例如来自 2FA QR 设置）",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "短（< 8 个字符）",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "通用密码",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "不够复杂",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "按当前站点过滤 — 单击以禁用/启用过滤器",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 条目",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 已选择",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "删除 $1 条目吗？不可逆转。",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "创建：$1 · 最后使用：$2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ 其他条目使用相同的密码（$1×）",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "密码强度：$1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "$1 的新功能",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "导出下载的",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "导入 $1，跳过 $2 重复项",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "至少 4 个字符",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "密码不匹配",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "错误",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "长度：",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "密码生成器",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "密码使用主密码进行加密，并通过 Firefox Sync 进行同步。",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "复制",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "复制代码",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "设置",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "最近的密码（点击=复制）：",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "新条目",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "标题",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "打开管理页面",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "在新选项卡中打开网站",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "固定到收藏夹",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "不要要求5分钟",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "选择主密码。",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "如果没有它，您将无法访问保管库 - 它无法恢复。",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "例如JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "例如我的银行，革命",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "工作、银行",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— 来自两因素设置的 base32",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— 逗号分隔",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ 复制",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷所有标签",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "银行/卡票据",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "持卡人",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "主密码",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "新主密码",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "删除所选内容",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "下载加密导出",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "条目类型",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "节省",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "用户名",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "卡号",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "排序：最后使用的",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "排序：按站点",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← 返回",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ 设置",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 支付卡",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 注意",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 笔记",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 密码/登录",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "保险库尚不存在。选择一个主密码——它将保护所有数据。没有它，任何人都无法访问密码。",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "扩展更新",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "自动填充",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "导出（解密的 JSON）",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "导出（加密）",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "危险区域",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "导入预览",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "从此处复制已配置设备的代码",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "在about:addons中打开扩展管理",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "按上次使用清除",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "添加电话或新设备：",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "当前主密码",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "立即同步",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "擦拭整个金库",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "禁用内置 Firefox 密码管理器",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "没有保存优惠的网站",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "安全",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "检查违规行为",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "更改主密码",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "更改主密码",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "在已配置的设备上生成一个代码并将其复制到新设备上 - 一切都会自动设置。",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "不同步扩展数据",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "包括没有使用日期的条目",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "全部",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "加密的",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "保险库存储",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ 将存储切换到本地并重试",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "警告：",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "（他们多年来没有修复 Mozilla 的错误）。因此，我们通过我们自己的服务器严格同步保管库",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": "，没有人可以读取密码，甚至该服务器也不能读取密码。在计算机上您无需执行任何操作：设置会自动传输。",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — 密码管理（页面）",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 金库已锁定 — 打开",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "$1 没有密码",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "打开密码库",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "展示",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "开锁"
+  },
+  "cxError": {
+    "message": "错误"
+  },
+  "cxSearchVault": {
+    "message": "搜索金库……"
+  }
+}

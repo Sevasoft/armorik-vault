@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Trezor jelszavakhoz, kártyákhoz, PIN-kódokhoz és jegyzetekhez — titkosított, offline, az Ön felügyelete alatt.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Feloldás",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Zárolás",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Keresés…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Mentés",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Törlés",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Trezor",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Trezor létrehozása",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Mesterjelszó",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Új mesterjelszó",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Mesterjelszó újra",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Nincs jelszó ehhez az oldalhoz.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(belső oldal)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Jelszavak kezelése oldalon — mobilon praktikus",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Vissza",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Mégse",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Beállítások",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Bejegyzés típusa",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Jelszó / belépés",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Bankkártya",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Jegyzet",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Összes típus",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 minden címke",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Felhasználónév",
+    "description": "username"
+  },
+  "password": {
+    "message": "Jelszó",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generálás",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Hossz: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Szimbólumok",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Cím",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Jegyzetek",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Címkék — vesszővel elválasztva",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Létrehozva",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Utoljára használva",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP titok (2FA kódok)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kártyaszám",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kártyatulajdonos",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Lejárat",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / kártyamegjegyzés",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kártya PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Legutóbbi jelszavak (kattintás = másolás):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Kijelöltek törlése",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Rendezés: utoljára használt",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Rendezés: webhely szerint",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Rendezés: legrégebben nem használt",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Rendezés: legújabb",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "nélküle nem jut be a trezorba — nem állítható vissza.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Név",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "A jelszavak nem egyeznek",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Legalább 4 karakter",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(név nélkül)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Hiba törléskor",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Szűrve az aktuális webhelyre — kattintásra vált",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Kattintás a másoláshoz",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Eltávolítás a kedvencekből",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Hozzáadás a kedvencekhez",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Tényleg törli a bejegyzést? Visszafordíthatatlan.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "A jegyzet üres",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Adja meg a kártyaszámot",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Adja meg a PIN-t",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Adja meg a webhelyet és a jelszót",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "gyenge jelszó",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "közepes jelszó",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "erős jelszó",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "kiváló jelszó",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "bankkártya",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Általános",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Szinkronizáció",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Biztonsági mentések",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Eszközök",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Kiegészítő",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automatikus kitöltés",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Biztonság",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Tároló",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automatikus kitöltés, ha az oldalnak pontosan egy fiókja van",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Kitöltéskor az egész trezorban keressen (idegen oldalak is)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Jelszavak párosítása domain szerint (nem csak pontos host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automatikus zárolás tétlenség után",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "soha",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 perc",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 perc",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 óra",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 óra",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Helyi — csak ez az eszköz (gyakorlatilag korlátlan)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — szinkronizált (~100 KB korlát)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Webhelyek ajánlat nélkül",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Kiegészítő frissítései",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Kiegészítő kezelése az about:addons-ban",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Jelszóaudit",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Audit futtatása",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (titkosított)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (visszafejtett JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV export Firefoxból",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Kijelöltek importálása",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Import előnézet",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Veszélyzóna",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Összes bejegyzés törlése",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Teljes trezor törlése",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Törlés utolsó használat szerint",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "6 hónapnál régebbi",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "1 évnél régebbi",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "2 évnél régebbi",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "5 évnél régebbi",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Párosítás",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Párosítás",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Párosító kód generálása",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Adatszivárgás-ellenőrzés",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "A titkosított export csak ugyanazzal a mesterjelszóval importálható. A visszafejtett export és a Firefox CSV-exportja a jelszavakat olvashatóan tartalmazza — importálás után törölje a fájlt.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Jelölje be az importálandó bejegyzéseket — az értékek mentés előtt szerkeszthetők. A duplikátumok előre ki vannak kapcsolva.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Törli azokat a bejegyzéseket, amelyek „utoljára használva\" (vagy létrehozás) dátuma régebbi a választott időszaknál. Nem visszafordítható.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Az új verziók automatikusan települnek (naponta egyszeri ellenőrzés). Kézi ellenőrzés: nyissa meg a kiegészítő kezelését.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "A trezor egészségének ellenőrzése: gyenge és újrahasznált jelszavak. A legnagyobb kockázat a jelszó-újrahasznosítás — egy webhely szivárgása az összes többit veszélyezteti.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Az interneten folyamatosan szivárognak ki feltört webhelyek jelszóadatbázisai — összesen már milliárdnyi rekord. Ez az ellenőrzés az összes jelszavát összeveti a Have I Been Pwned adatbázisával.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Ha a jelszava szivárgásban jelenik meg, tekintse nyilvánosan ismertnek — a támadók automatikusan kipróbálják minden szolgáltatásnál. Azonnal meg kell változtatni mindenhol, ahol használja.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Adatvédelem: az ellenőrzés névtelen (k-anonimitás módszer). Csak a jelszó-hash első 5 karaktere kerül elküldésre — a jelszó soha nem hagyja el a számítógépét.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Az ellenőrzés internetkapcsolatot igényel és nagy trezornál több tíz másodpercig tart.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Csak a jelszavakat törli — a mesterjelszó, a beállítások és a never-list megmarad.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Mindent töröl: az összes jelszót és a mesterjelszót (beleértve a szinkronizált adatokat).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "A trezor zárolva — oldja fel az oldalsávban.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Számítás…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Nincs",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ A trezor rendben — nincs gyenge vagy újrahasznált jelszó.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: egyetlen jelszó sem található szivárgott adatbázisokban.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Újrahasznált jelszavak:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Gyenge jelszavak:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Szivárgott adatbázisokban talált jelszavak (HIBP) — mielőbb változtassa meg őket:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Az export az összes jelszót OLVASHATÓAN tartalmazza. Folytatja?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Mesterjelszó megváltoztatva",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (helyi, szinkronizáció nélkül)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Helyi mód: a jelszavak csak ezen az eszközön maradnak, nem szinkronizálódnak.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Érvénytelen vagy lejárt kód",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Írja be a párosító kódot",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Tényleg törli az ÖSSZES jelszóbejegyzést? A mesterjelszó megmarad. Visszafordíthatatlan.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Tényleg TÖRLI a teljes trezort? Ez a művelet visszafordíthatatlan.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Nyissa meg manuálisan: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "A vezérlés visszaadva a Firefoxnak — kapcsolja be a FF beállításokban.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · utolsó hiba: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Utolsó figyelmeztetés — a jelszavak véglegesen elvesznek. Folytatja?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "A FF beállítások kapcsolóját most ez a kiegészítő vezérli.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ A szervernek HTTPS-en kellene futnia — különben a token olvashatóan utazik",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "A szerver nem adott ki kódot — telepítve van a szerver aktuális verziója?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "szerver nem elérhető: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ a szerver nem tartalmaz verzióinformációt",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Nyissa meg az oldalsávot a kulcs ikonnal az eszköztáron",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "A fájl nem olvasható: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Párosítva és mentve — szinkronizáció aktív",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF jelszókezelő kikapcsolva és a kiegészítő által zárolva (ellenőrizve).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Letölti az xpi-t — aztán about:addons → ⚙ → Kiegészítő telepítése fájlból",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "letöltés",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Ez a böngésző nem támogatja a FF beállítások vezérlését.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Ez az eszköz még nincs párosítva — először írja be a kódot az alábbi mezőbe, és kattintson a Párosításra.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Trezor frissítve a szerverről",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ A trezor naprakész",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "A trezor zárolva",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "A trezor zárolva — oldja fel az oldalsávban",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Trezor feltöltve a szerverre",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "A trezor időközben zárolódott — oldja fel és próbálja újra",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Mentve",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Mentve",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Minden bejegyzés törölve",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Töltse ki a szerver URL-t és a tokent (min. 16 karakter)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " a ~100 KB-os sync kvótából",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " bejegyzés importálva",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nincs importálandó — jelölje be a bejegyzéseket",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Trezor: $1 bejegyzés, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB a kiegészítő tárolóban",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Az új jelszónak legalább 4 karakteresnek kell lennie",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 bejegyzés importálva",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 duplikátum kihagyva",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Törli a $1 napnál régebben nem használt bejegyzéseket? Visszafordíthatatlan.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 bejegyzés törölve",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "$1 bejegyzés ellenőrizve — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "gyenge: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "azonos jelszavú csoportok: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Utolsó sikeres szinkronizáció: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Utolsó hiba: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 elérhető (jelenlegi: $2) — legegyszerűbb: about:addons → ⚙ → Frissítések keresése, vagy ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ a legújabb verziója van: $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "A kód 10 percig érvényes — írja be az új eszközön",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ A Firefox nem fogadta el a beállítást — kézi út: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Nem sikerült beállítani: $1 — próbálja: about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Kitöltés, Biztonság, Webhelyek nélkül",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android szinkronizáció, Tároló",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / import, Tisztítás",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Veszélyes",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Közeli",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Menti a $1 jelszavát?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(nincs felhasználónév)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Új fő jelszó",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Mester jelszó",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Oldja fel és mentse",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Hozzon létre tárolót és mentse",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Figyelmen kívül hagyni",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Soha erre az oldalra",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Ez a webhely a továbbiakban nem kínál mentést",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "A fő jelszónak legalább 4 karakterből kell állnia",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Adja meg a fő jelszót",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Vault nem létezik",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "A jelszótároló feloldása",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Töltse ki a bejelentkezési hitelesítő adatokat",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 A trezor zárva van",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(nincs név)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Cím szerkesztése",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Bejegyzés címe…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Mások a trezorból",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Nincs jelszó ehhez az oldalhoz – keressen fent",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Vault már létezik",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Hibás mester jelszó",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Sérült trezoradatok",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "A tároló egy része a társtárbővítményben található – töltse be az about:debugging fájlba, és próbálja újra.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Sérült trezoradatok (társtárhely)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "A Vault nem dekódolható",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "A tárolónak több mint ~95 KB-ra van szüksége – telepítse a kiegészítő tárbővítményt további ~95 KB szinkronizálási kvótához.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Társtárhely:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Tárhelykvóta szinkronizálása.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "szerver elérhetetlen",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Nem találhatók bejelentkezési hitelesítő adatok a CSV-fájlban",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "A titkosított export egy másik fő jelszóhoz tartozik",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "A fájl nem dekódolható",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Ismeretlen fájlformátum",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "A fájl nem tartalmaz jelszavakat",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "A páncélszekrény üres",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Bejegyzés nem található",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "A bejegyzésnek nincs TOTP-je",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Érvénytelen TOTP-titok",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Érvénytelen TOTP-titok (a base32 várható, például a 2FA QR beállításból)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "rövid (< 8 karakter)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "közös jelszó",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "nem elég bonyolult",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Jelenlegi webhely szerint szűrve – kattintson a szűrő letiltásához/engedélyezéséhez",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 bejegyzések",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 kiválasztva",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Törli a $1 bejegyzéseket? Visszafordíthatatlan.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Létrehozva: $1 · Utoljára használt: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ A többi bejegyzés ugyanazt a jelszót használja ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Jelszó erőssége: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "új a $1 s-ben",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Exportálás letöltve",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importált $1, kihagyta a $2 ismétlődéseket",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Legalább 4 karakter",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "A jelszavak nem egyeznek",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Hiba",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Hossz:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Jelszógenerátor",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "A jelszavakat a fő jelszóval titkosítják, és a Firefox Sync segítségével szinkronizálják.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Másolat",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kód másolása",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Beállítások elemre",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Legutóbbi jelszavak (kattintás = másolás):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Új bejegyzés",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Cím",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Nyissa meg a kezelési oldalt",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Webhely megnyitása új lapon",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Rögzítés a kedvencekhez",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Ne kérjen 5 percet",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Válasszon fő jelszót.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "nélküle nem férhet hozzá a trezorhoz – nem lehet visszaállítani.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "például JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "például Az én bankom, a Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "munka, bank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 a kéttényezős beállításból",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— vesszővel elválasztva",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Másolás",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 minden címke",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bank/kártya jegyzet",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kártyatartó",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Mester jelszó",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Új fő jelszó",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Kijelölt törlése",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Titkosított export letöltése",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Bejegyzés típusa",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Megtakarítás",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Felhasználónév",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kártyaszám",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Rendezés: utoljára használt",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Rendezés: webhely szerint",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Vissza",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Beállítások",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Fizetőkártya",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Megjegyzés",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Jegyzetek",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Jelszó / bejelentkezés",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "A trezor még nem létezik. Válasszon fő jelszót – az minden adatot véd. Enélkül senki sem férhet hozzá a jelszavakhoz.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Kiterjesztés frissítések",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automatikus kitöltés",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Exportálás (visszafejtett JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Exportálás (titkosított)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Veszélyzóna",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Előnézet importálása",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Másolja ide a kódot a konfigurált eszközről",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Nyissa meg a bővítménykezelést az about:addonsban",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Öblítés az utolsó használat során",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Telefon vagy új eszköz hozzáadása:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Jelenlegi fő jelszó",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Szinkronizálás most",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Törölje a teljes trezort",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Tiltsa le a beépített Firefox jelszókezelőt",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Mentési ajánlat nélküli webhelyek",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Biztonság",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Ellenőrizze a jogsértéseket",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Fő jelszó módosítása",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Fő jelszó módosítása",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "a már konfigurált eszközön generáljon egy kódot, és másolja át az újra – minden automatikusan beállításra kerül.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "nem szinkronizálja a kiterjesztés adatait",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "beleértve a felhasználási dátum nélküli bejegyzéseket is",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "minden",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "titkosítva",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Vault tároló",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Váltsa át a tárhelyet Helyi értékre, és próbálkozzon újra",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Figyelmeztetés:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Mozilla bug, amit évek óta nem javítottak). Ezért a tárolót a saját szerverünkön keresztül szinkronizáljuk – szigorúan",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", senki sem tudja elolvasni a jelszavakat, még a szerver sem. A számítógépen semmit sem kell tennie: a beállítások automatikusan átvitelre kerülnek.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — jelszókezelés (oldal)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 A trezor zárva – nyitva",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Nincs jelszó a $1 számára",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Nyissa meg a jelszótárolót",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Megmutat",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Kinyit"
+  },
+  "cxError": {
+    "message": "Hiba"
+  },
+  "cxSearchVault": {
+    "message": "Keresd a trezort…"
+  }
+}

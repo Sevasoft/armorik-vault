@@ -1,0 +1,1295 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Vault for passwords, cards, PINs and notes — encrypted, offline, under your control.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Unlock",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Lock",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Search…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Save",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Delete",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Vault",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Create vault",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Master password",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "New master password",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Master password again",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "No password for this site.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(internal page)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Manage passwords in a page — good for mobile",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Back",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Cancel",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Settings",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Entry type",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Password / login",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Payment card",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Note",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "All types",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 all tags",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Username",
+    "description": "username"
+  },
+  "password": {
+    "message": "Password",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generate",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Length: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symbols",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Title",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Notes",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Tags",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Created",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Last used",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP secret (2FA codes)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Card number",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Card holder",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Expiry",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / card note",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Card PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Recent passwords (click = copy):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Delete selected",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "last used",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "by site",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "longest unused",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "newest",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "without it you lose access to the vault — it cannot be recovered.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Name",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Passwords do not match",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "At least 4 characters",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(no name)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Error deleting",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtered by current site — click to toggle",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Click to copy",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Remove from favorites",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Add to favorites",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Really delete the entry? Irreversible.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Note is empty",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Enter the card number",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Enter the PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Enter web and password",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "weak password",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "medium password",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "strong password",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "excellent password",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "payment card",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "General",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synchronization",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Backups",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Tools",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Add-on",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Autofill",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Security",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Storage",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Autofill when the site has exactly one account",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Search the whole vault when filling (even foreign sites)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Match passwords by domain (not just exact host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Auto-lock after inactivity",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "never",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minutes",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minutes",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 hour",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 hours",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Local — this device only (practically unlimited)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — synced (limit ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Never-list",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Add-on updates",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Open add-on management in about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Password audit",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Run audit",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (encrypted)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (decrypted JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV export from Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Import selected",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Import preview",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Danger zone",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Delete all entries",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Wipe the whole vault",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Purge by last use",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "older than 6 months",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "older than 1 year",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "older than 2 years",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "older than 5 years",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Pair",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Pair",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generate pairing code",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Data breach check",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Encrypted export can only be imported with the same master password. Decrypted export and CSV export from Firefox (about:logins → Export) contain passwords in plain text — delete the file after import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Tick the entries to import — values can be edited before saving. Duplicates are pre-unchecked.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Deletes entries whose \"last used\" (or creation, if never used) is older than the chosen period. Cannot be undone.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "New versions install automatically (checked once a day). Manual check: open add-on management.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Vault health check: weak and reused passwords. The biggest risk is password recycling — a leak from one site endangers all others.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Password databases from breached websites leak onto the internet continuously — billions of records in total. This check compares all your passwords against the Have I Been Pwned database, which tracks leaked passwords.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "If your password appears in a breach, treat it as publicly known — attackers try it automatically on all services. Such a password must be changed immediately, everywhere it is used.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privacy: the check is anonymous (k-anonymity method). Only the first 5 characters of the password hash are sent — the password itself or the full hash never leave your computer. The service returns a list of candidates and you verify the match locally.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "The check requires an internet connection and takes tens of seconds for a large vault.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Deletes only passwords — master password, settings and never-list remain.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Deletes all passwords and the master password (including synchronized data).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "The vault is locked — unlock it in the sidebar.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Calculating…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "None",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ The vault is healthy — no weak or reused passwords.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: no password was found in leaked databases.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Reused passwords:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Weak passwords:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Passwords found in leaked databases (HIBP) — change them as soon as possible:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "The export contains all passwords in PLAIN TEXT. Continue?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Master password changed",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (local, no sync)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Local mode: passwords stay only on this device and will not sync to others.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Invalid or expired code",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Enter the pairing code",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Really delete ALL password entries? Master password remains. Irreversible.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Really WIPE the entire vault? This action is irreversible.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Open manually: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Control returned to Firefox — enable it in FF Settings.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · last error: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Final warning — passwords will be permanently lost. Continue?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "The FF settings toggle is now controlled by this add-on.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Server should run on HTTPS — otherwise the token travels over the network in plain text",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "The server did not issue a code — is the current server version deployed?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server unavailable: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ server has no version record",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Open the sidebar via the key icon in the toolbar",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Cannot read file: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Paired and saved — synchronization active",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF password manager disabled and locked by the add-on (verified).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Downloads the xpi — then about:addons → ⚙ → Install add-on from file (or ⚙ → Check for updates and FF installs it itself)",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "download",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "This browser does not support controlling FF settings.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "This device is not paired yet — first enter the code in the field below and click Pair.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Vault updated from server",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Vault is up to date",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "The vault is locked",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "The vault is locked — unlock it in the sidebar",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Vault uploaded to server",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "The vault locked in the meantime — unlock and try again",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Saved",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Saved",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "All entries deleted",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Fill in server URL and token (min. 16 chars)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " of ~100 KB sync quota",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " entries imported",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nothing to import — tick the entries",
+    "description": "x"
+  },
+  "usageLine": {
+    "message": "Vault: $1 entries, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB in companion storage",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "New password must be at least 4 characters",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 entries imported",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 duplicates skipped",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Delete entries unused for more than $1 days? Irreversible.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 entries deleted",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "Checked $1 entries — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "weak: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "groups sharing a password: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Last successful sync: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Last error: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 available (you have $2) — easiest: about:addons → ⚙ → Check for updates, or ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ you have the latest version $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Code valid for 10 minutes — copy it onto the new device",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox did not accept the setting — use the manual route: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Failed to set: $1 — try about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Autofill, Security, Sites without",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android sync, Storage",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / import, Purge",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Dangerous",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Close",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Save password for $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(no username)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "New master password",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Master password",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Unlock and save",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Create vault and save",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignore",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Never for this site",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "This site will no longer offer saving",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Master password must be at least 4 characters",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Enter the master password",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Vault does not exist",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Unlock password vault",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Fill login credentials",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Vault locked",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(no name)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Edit title",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Entry title…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Others from the vault",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "No password for this site — search above",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Vault already exists",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Wrong master password",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Corrupted vault data",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Part of the vault is in the companion storage extension — load it in about:debugging and try again.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Corrupted vault data (companion storage)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault cannot be decrypted",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "The vault needs > ~95 KB — install the companion storage extension for another ~95 KB of sync quota.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Companion storage: ",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Sync storage quota.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server unreachable",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "No login credentials found in the CSV",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "The encrypted export belongs to a different master password",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "The file cannot be decrypted",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Unknown file format",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "The file contains no passwords",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "The vault is empty",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Entry not found",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "The entry has no TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Invalid TOTP secret",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Invalid TOTP secret (base32 expected, e.g. from 2FA QR setup)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "short (< 8 characters)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "common password",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "not complex enough",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtered by current site — click to disable/enable the filter",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 entries",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 selected",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Delete $1 entries? Irreversible.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Created: $1 · Last used: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": " — ⚠ other entries use the same password ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Password strength: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "new in $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Export downloaded",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Imported $1, skipped $2 duplicates",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "At least 4 characters",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Passwords do not match",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Error",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Length:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Password generator",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Passwords are encrypted with the master password and synced via Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Copy",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Copy code",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Settings",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Recent passwords (click = copy):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "New entry",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Title",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Open management page",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Open site in new tab",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Pin to favorites",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Do not ask for 5 minutes",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Choose a master password.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "without it you cannot access the vault — it cannot be recovered.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "e.g. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "e.g. My bank, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "work, bank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 from your two-factor setup",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— comma separated",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Copy",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 all tags",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bank / card note",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Card holder",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Master password",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "New master password",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Delete selected",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Download encrypted export",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Entry type",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Save",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Username",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Card number",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sort: last used",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sort: by site",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Back",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Settings",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Payment card",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Note",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Notes",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Password / login",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "The vault does not exist yet. Choose a master password — it will protect all data. Without it no one can access the passwords.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Extension updates",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Autofill",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Export (decrypted JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Export (encrypted)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Danger zone",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Import preview",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Copy the code from the configured device here",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Open extension management in about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Purge by last use",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Adding a phone or new device:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Current master password",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sync now",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Wipe entire vault",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Disable the built-in Firefox password manager",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Sites without save offer",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Security",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Check breaches",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Change master password",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Change master password",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "on the already configured device generate a code and copy it on the new one — everything is set up automatically.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "does not sync extension data",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "including entries without a use date",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "all",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "encrypted",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Vault storage",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Switch storage to Local and retry",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Warning:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(a Mozilla bug they have not fixed for years). Therefore we sync the vault through our own server — strictly",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", nobody can read the passwords, not even that server. On the computer you need to do nothing: settings transfer automatically.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — password management (page)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Vault locked — open",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "No password for $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Open password vault",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Show",
+    "description": "showPw"
+  },
+  "tabVault": {
+    "message": "Vault",
+    "description": "tabVault"
+  },
+  "cxUnlock": {
+    "message": "Unlock"
+  },
+  "cxError": {
+    "message": "Error"
+  },
+  "cxSearchVault": {
+    "message": "Search the vault…"
+  }
+}

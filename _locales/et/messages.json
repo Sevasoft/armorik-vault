@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Seif paroolidele, kaartidele, PIN-koodidele ja märkmetele — krüpteeritud, offline, teie kontrolli all.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Ava lukk",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Lukusta",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Otsi…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Salvesta",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Kustuta",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Seif",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Loo seif",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Peakontrollsalasõna",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Uus peakontrollsalasõna",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Peakontrollsalasõna uuesti",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Sellel saidil pole parooli.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(sisemine leht)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Halda paroole lehel — mugav mobiilis",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Tagasi",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Tühista",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Seaded",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Kirje tüüp",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Parool / sisselogimine",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Pangakaart",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Märkus",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Kõik tüübid",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 kõik sildid",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Veeb (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Kasutajanimi",
+    "description": "username"
+  },
+  "password": {
+    "message": "Parool",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Genereeri",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Pikkus: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Sümbolid",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Pealkiri",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Märkmed",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Sildid — komaga eraldatult",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Loodud",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Viimati kasutatud",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP saladus (2FA koodid)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kaardi number",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kaardi omanik",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Kehtivus",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Pank / kaardi märkus",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kaardi PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Hiljutised paroolid (klõps = kopeeri):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Kustuta valitud",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sorteeri: viimati kasutatud",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sorteeri: saidi järgi",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sorteeri: kõige kauem kasutamata",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sorteeri: uusimad",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "ilma selleta ei pääse seifi — seda ei saa taastada.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Nimi",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Paroolid ei ühti",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Vähemalt 4 märki",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(nimi puudub)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Viga kustutamisel",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtritud praeguse saidi järgi — klõps lülitab",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klõps kopeerimiseks",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Eemalda lemmikutest",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Lisa lemmikutesse",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Kustutada kirje? Pöördumatu.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Märkus on tühi",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Sisesta kaardi number",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Sisesta PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Sisesta veebileht ja parool",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "nõrk parool",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "keskmine parool",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "tugev parool",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "suurepärane parool",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "pangakaart",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Üldine",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sünkroniseerimine",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Varundused",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Tööriistad",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Laiendus",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automaattäitmine",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Turvalisus",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Salvestusruum",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Täida automaatselt, kui saidil on täpselt üks konto",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Täitmisel otsi kogu seifist (ka võõraid saite)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Paroolide sobitamine domeeni järgi (mitte ainult täpne host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automaatne lukustus pärast tegevusetust",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "mitte kunagi",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minutit",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minutit",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 tund",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 tundi",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Kohalik — ainult see seade (praktiliselt piiramatu)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — sünkroniseeritud (piir ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Saidid ilma pakkumiseta",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Laienduse värskendused",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Ava laienduse haldus aadressil about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Paroolide audit",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Käivita audit",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Eksport / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Eksport (krüpteeritud)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Eksport (dekrüpteeritud JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV eksport Firefoxist",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Impordi valitud",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Impordi eelvaade",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Ohtlik tsoon",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Kustuta kõik kirjed",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Kustuta kogu seif",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Puhastus viimase kasutuse järgi",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "vanemad kui 6 kuud",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "vanemad kui 1 aasta",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "vanemad kui 2 aastat",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "vanemad kui 5 aastat",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Paari",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Paari",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Genereeri sidumiskood",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Andmelekke kontroll",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Krüpteeritud eksporti saab importida ainult sama peakontrollsalasõnaga. Dekrüpteeritud eksport ja Firefoxi CSV-eksport sisaldavad paroole loetavalt — pärast importi kustuta fail.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Märgi importimiseks kirjed — väärtusi saab enne salvestamist muuta. Duplikaadid on eelnevalt märkimata.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Kustutab kirjed, mille \"viimati kasutatud\" (või loomise) kuupäev on vanem kui valitud periood. Ei saa tagasi võtta.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Uued versioonid paigalduvad automaatselt (kontroll kord päevas). Käsitsi kontroll: ava laienduse haldus.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Seifi tervisekontroll: nõrgad ja korduvkasutatavad paroolid. Suurim risk on paroolide ringlussevõtt — ühe saidi leke ohustab kõiki teisi.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Internetis lekkivad pidevalt häkitud saitide parooliandmebaasid — miljardeid kirjeid. See kontroll võrdleb kõiki su paroole Have I Been Pwned andmebaasiga.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Kui su parool ilmub lekkes, pea seda avalikult teadaolevaks — ründajad proovivad seda automaatselt kõigis teenustes. See tuleb kohe kõikjal, kus seda kasutatakse, ära vahetada.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privaatsus: kontroll on anonüümne (k-anonüümsuse meetod). Saadetakse ainult parooli räsi esimesed 5 tähemärki — parool ise ei lahku kunagi su arvutist.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Kontroll vajab internetiühendust ja suure seifi puhul võtab kümneid sekundeid.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Kustutab ainult paroolid — peakontrollsalasõna, seaded ja never-list jäävad.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Kustutab kõik paroolid ja peakontrollsalasõna (sealhulgas sünkroniseeritud andmed).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Seif on lukus — avage see külgribal.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Arvutan…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Pole",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Seif on korras — nõrku ega korduvkasutatavaid paroole pole.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: ühtegi parooli ei leitud lekkinud andmebaasides.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Korduvkasutatavad paroolid:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Nõrgad paroolid:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Lekkinud andmebaasidest leitud paroolid (HIBP) — vahetage need esimesel võimalusel:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Eksport sisaldab kõiki paroole LOETAVANA. Jätkata?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Peakontrollsalasõna muudetud",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (kohalik, ilma sünkroniseerimata)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Kohalik režiim: paroolid jäävad ainult sellesse seadmesse ega sünkroniseeru.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Vale või aegunud kood",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Sisestage sidumiskood",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Kustutada tõesti KÕIK paroolikirjed? Peakontrollsalasõna jääb. Pöördumatu.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Kustutada tõesti kogu seif? Toiming on pöördumatu.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Avage käsitsi: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontroll tagastatud Firefoxile — lubage FF seadetes.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · viimane viga: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Viimane hoiatus — paroolid kaotatakse jäädavalt. Jätkata?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "FF seadete lülitit haldab nüüd see laiendus.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Server peaks töötama HTTPS-is — vastasel juhul liigub tunnus loetavalt",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Server ei väljastanud koodi — kas serveri praegune versioon on paigaldatud?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server pole kättesaadav: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ server ei registreeri versiooni",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Avage külgriba tööriistariba võtmeikooni kaudu",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Faili ei saa lugeda: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Seotud ja salvestatud — sünkroniseerimine aktiivne",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF paroolihaldur keelatud ja laienduse poolt lukustatud (kinnitatud).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Laeb xpi alla — siis about:addons → ⚙ → Paigalda laiendus failist",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "laadi alla",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "See brauser ei toeta FF seadete kontrollimist.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "See seade pole veel seotud — sisestage esmalt kood allolevasse välja ja klõpsake Paari.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Seif värskendatud serverist",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Seif on ajakohane",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Seif on lukus",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Seif on lukus — avage see külgribal",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Seif üles laaditud serverisse",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Seif lukustus vahepeal — avage ja proovige uuesti",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Salvestatud",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Salvestatud",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Kõik kirjed kustutatud",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Täitke serveri URL ja tunnus (min. 16 märki)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " ~100 KB sync kvoodist",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " kirjet imporditud",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Pole midagi importida — märkige kirjed",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Sule",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Kas salvestada $1 parool?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(kasutajanime pole)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Uus peaparool",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Peaparool",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Avage ja salvestage",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Looge varahoidla ja salvestage",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignoreeri",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Mitte kunagi selle saidi jaoks",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "See sait ei paku enam salvestamist",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Peaparool peab olema vähemalt 4 tähemärki pikk",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Sisestage põhiparool",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Võlvi ei eksisteeri",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Avage paroolihoidla",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Täitke sisselogimismandaadid",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Võlv lukus",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(nime pole)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Muuda pealkirja",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Kirje pealkiri…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Teised varahoidlast",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Sellel saidil pole parooli – otsige ülalt",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Vault on juba olemas",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Vale peaparool",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Rikutud varahoidla andmed",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Osa hoidlast on kaassalvestuslaiendis – laadige see kaustas about:debugging ja proovige uuesti.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Rikutud varahoidla andmed (kaasmälu)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Võlvi ei saa dekrüpteerida",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Võlv vajab > ~95 KB – installige kaassalvestuslaiendus veel ~95 KB sünkroonimiskvoodi jaoks.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Kaassalvestusruum:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Sünkrooni salvestuskvoot.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server kättesaamatu",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "CSV-st ei leitud sisselogimismandaate",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Krüptitud eksport kuulub teisele peaparoolile",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Faili ei saa dekrüpteerida",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Tundmatu failivorming",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Fail ei sisalda paroole",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Võlv on tühi",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Kirjet ei leitud",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Kirjel puudub TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Kehtetu TOTP-saladus",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Kehtetu TOTP-saladus (oodatud on base32, nt 2FA QR-i seadistusest)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "lühike (< 8 tähemärki)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "ühine parool",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "pole piisavalt keeruline",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtreeritud praeguse saidi järgi – klõpsake filtri keelamiseks/lubamiseks",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 kirjed",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 on valitud",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Kas kustutada $1 kirjed? Pöördumatu.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Loodud: $1 · Viimati kasutatud: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ Muud kirjed kasutavad sama parooli ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Parooli tugevus: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "uus $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Eksport on alla laaditud",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Imporditud $1, $2 duplikaadid jäetud vahele",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Vähemalt 4 tähemärki",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Paroolid ei ühti",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Viga",
+    "description": "errGeneric"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopeeri",
+    "description": "copyBtn"
+  },
+  "purgeTitle": {
+    "message": "Puhastage viimasel kasutuskorral",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Telefoni või uue seadme lisamine:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Praegune peaparool",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sünkrooni kohe",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Pühkige kogu varahoidla",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Keela sisseehitatud Firefoxi paroolihaldur",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Salvestamispakkumiseta saidid",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Turvalisus",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Kontrollige rikkumisi",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Muuda peaparooli",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Muuda peaparooli",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "juba konfigureeritud seadmes genereerige kood ja kopeerige see uude – kõik seadistatakse automaatselt.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "ei sünkrooni laienduse andmeid",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "sealhulgas kanded ilma kasutuskuupäevata",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "kõik",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "krüpteeritud",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Hoiuhoidla",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Lülitage salvestuskoht olekusse Kohalik ja proovige uuesti",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Hoiatus:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Mozilla viga, mida nad pole aastaid parandanud). Seetõttu sünkroonime varahoidlat oma serveri kaudu – rangelt",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", keegi ei saa paroole lugeda, isegi mitte see server. Arvutis ei pea te midagi tegema: seaded edastatakse automaatselt.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — paroolihaldus (lehekülg)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Varahoidla lukus – avatud",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "$1 jaoks pole parooli",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Avage paroolihoidla",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Näita",
+    "description": "showPw"
+  },
+  "genLen": {
+    "message": "Pikkus:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Parooli generaator",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Paroolid krüpteeritakse põhiparooliga ja sünkroonitakse Firefoxi sünkroonimise kaudu.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopeeri",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopeeri kood",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Seaded",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Viimased paroolid (klõps = kopeeri):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Uus sissekanne",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Pealkiri",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Ava haldusleht",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Ava sait uuel vahelehel",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Kinnita lemmikutesse",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Ärge küsige 5 minutit",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Valige põhiparool.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "ilma selleta ei pääse te varahoidjale juurde – seda ei saa taastada.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "nt. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "nt. Minu pank, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "töö, pank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "- base32 teie kahefaktorilisest seadistusest",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— komadega eraldatud",
+    "description": "tagsHint"
+  },
+  "allTagsOpt": {
+    "message": "🏷 kõik sildid",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Panga/kaardi märkus",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kaardihoidja",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Peaparool",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Uus peaparool",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Kustuta valitud",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Laadige alla krüptitud eksport",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Sisenemise tüüp",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Salvesta",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Kasutajanimi",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kaardi number",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sorteeri: viimati kasutatud",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sorteeri: saidi järgi",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Tagasi",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Seaded",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Maksekaart",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Märkus",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Märkused",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Parool / sisselogimine",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Võlvi pole veel olemas. Valige põhiparool – see kaitseb kõiki andmeid. Ilma selleta ei pääse keegi paroolidele juurde.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Laienduse värskendused",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automaatne täitmine",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Eksport (dekrüptitud JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Ekspordi (krüpteeritud)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Ohutsoon",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Impordi eelvaade",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopeerige kood konfigureeritud seadmest siia",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Avage laienduste haldus rakenduses about:addons",
+    "description": "openAddons"
+  },
+  "cxUnlock": {
+    "message": "Avage lukustus"
+  },
+  "cxError": {
+    "message": "Viga"
+  },
+  "cxSearchVault": {
+    "message": "Otsige varahoidlast…"
+  }
+}

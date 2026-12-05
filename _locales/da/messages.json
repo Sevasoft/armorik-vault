@@ -1,0 +1,1071 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Vault til adgangskoder, kort, PIN-koder og noter — krypteret, offline, under din kontrol.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Lås op",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Lås",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Søg…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Gem",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Slet",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Vault",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Opret vault",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Hovedadgangskode",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Ny hovedadgangskode",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Hovedadgangskode igen",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Ingen adgangskode til dette websted.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(intern side)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Administrer adgangskoder på en side — god til mobil",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Tilbage",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Annuller",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Indstillinger",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Posttype",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Adgangskode / login",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Betalingskort",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Note",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Alle typer",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 alle tags",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Brugernavn",
+    "description": "username"
+  },
+  "password": {
+    "message": "Adgangskode",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generér",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Længde: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symboler",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Titel",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Noter",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Tags — adskilt med komma",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Oprettet",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Sidst brugt",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP-hemmelighed (2FA-koder)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kortnummer",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kortholder",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Udløb",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / kortnote",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kortets PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Seneste adgangskoder (klik = kopiér):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Slet valgte",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sortér: sidst brugt",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sortér: efter websted",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sortér: længst ubrugte",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sortér: nyeste",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "uden den mister du adgang til vaulten — den kan ikke gendannes.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Navn",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Adgangskoderne stemmer ikke overens",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Mindst 4 tegn",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(intet navn)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Fejl ved sletning",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtreret efter aktuelt websted — klik for at skifte",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klik for at kopiere",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Fjern fra favoritter",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Føj til favoritter",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Virkelig slette posten? Uigenkaldeligt.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Noten er tom",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Indtast kortnummeret",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Indtast PIN-koden",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Indtast websted og adgangskode",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "svag adgangskode",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "middel adgangskode",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "stærk adgangskode",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "fremragende adgangskode",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "betalingskort",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Generelt",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synkronisering",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Sikkerhedskopier",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Værktøjer",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Udvidelse",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Autoudfyldning",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Sikkerhed",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Lager",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Udfyld automatisk, når webstedet har præcis én konto",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Søg i hele vaulten ved udfyldning (også fremmede websteder)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Match adgangskoder efter domæne (ikke kun præcis vært)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Lås automatisk efter inaktivitet",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "aldrig",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minutter",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minutter",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 time",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 timer",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokal — kun denne enhed (praktisk talt ubegrænset)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — synkroniseret (grænse ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Websteder uden tilbud",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Udvidelsesopdateringer",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Åbn udvidelsesadministration i about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Adgangskodeaudit",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Kør audit",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Eksport / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Eksport (krypteret)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Eksport (dekrypteret JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV-eksport fra Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importér valgte",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Importforhåndsvisning",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Farezone",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Slet alle poster",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Slet hele vaulten",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Rydning efter sidste brug",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "ældre end 6 måneder",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "ældre end 1 år",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "ældre end 2 år",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "ældre end 5 år",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Par",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Par",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generér parringskode",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Tjek for datalæk",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Den krypterede eksport kan kun importeres med samme hovedadgangskode. Den dekrypterede eksport og CSV-eksporten fra Firefox indeholder adgangskoder i klartekst — slet filen efter import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Markér de poster, der skal importeres — værdierne kan redigeres før gemning. Dubletter er markeret fra i forvejen.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Sletter poster, hvis \"sidst brugt\" (eller oprettelse) er ældre end den valgte periode. Kan ikke fortrydes.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nye versioner installeres automatisk (kontrol en gang dagligt). Manuel kontrol: åbn udvidelsesadministration.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Sundhedstjek af vaulten: svage og genbrugte adgangskoder. Den største risiko er genbrug af adgangskoder — et læk fra ét websted bringer alle de andre i fare.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "På internettet lækker der løbende adgangskodedatabaser fra hackede websteder — milliarder af poster. Dette tjek sammenligner alle dine adgangskoder med databasen Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Hvis din adgangskode optræder i et læk, betragt den som offentligt kendt — angribere prøver den automatisk på alle tjenester. Den skal ændres straks overalt, hvor den bruges.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privatliv: tjekket er anonymt (k-anonymitet). Kun de første 5 tegn af adgangskodens hash sendes — selve adgangskoden forlader aldrig din computer.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Tjekket kræver internetforbindelse og tager adskillige sekunder for en stor vault.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Sletter kun adgangskoder — hovedadgangskode, indstillinger og never-list bevares.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Sletter alle adgangskoder og hovedadgangskoden (inklusive synkroniserede data).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Vaulten er låst — lås den op i sidepanelet.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Beregner…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Ingen",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Vaulten er i orden — ingen svage eller genbrugte adgangskoder.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: ingen adgangskode fundet i lækkede databaser.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Genbrugte adgangskoder:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Svage adgangskoder:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Adgangskoder fundet i lækkede databaser (HIBP) — skift dem hurtigst muligt:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Eksporten indeholder alle adgangskoder i KLARTEKST. Fortsæt?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Hovedadgangskode ændret",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokal, ingen synkronisering)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokal tilstand: adgangskoder bliver kun på denne enhed og synkroniseres ikke.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Ugyldig eller udløbet kode",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Indtast parringskoden",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Virkelig slette ALLE adgangskodeposter? Hovedadgangskoden bevares. Uigenkaldeligt.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Virkelig SLETTE hele vaulten? Handlingen er uigenkaldelig.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Åbn manuelt: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontrollen returneret til Firefox — aktivér i FF-indstillinger.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · sidste fejl: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Sidste advarsel — adgangskoderne går permanent tabt. Fortsæt?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Kontakten i FF-indstillinger styres nu af denne udvidelse.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Serveren bør køre på HTTPS — ellers rejser tokenet i klartekst",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Serveren udstedte ikke en kode — er den aktuelle serverversion installeret?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server utilgængelig: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ serveren har ingen versionsregistrering",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Åbn sidepanelet via nogleikonet i værktøjslinjen",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Filen kan ikke læses: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Parret og gemt — synkronisering aktiv",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF-adgangskodeadministration deaktiveret og låst af udvidelsen (verificeret).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Downloader xpi — derefter about:addons → ⚙ → Installér udvidelse fra fil",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "download",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Denne browser understøtter ikke kontrol af FF-indstillinger.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Denne enhed er ikke parret endnu — indtast først koden i feltet nedenfor og klik Par.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Vault opdateret fra serveren",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Vault er opdateret",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Vaulten er låst",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Vaulten er låst — lås den op i sidepanelet",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Vault uploadet til serveren",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Vaulten blev låst i mellemtiden — lås op og prøv igen",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Gemt",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Gemt",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Alle poster slettet",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Udfyld server-URL og token (min. 16 tegn)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " af ~100 KB sync-kvoten",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " poster importeret",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Intet at importere — markér posterne",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Tæt",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Gem adgangskode til $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(intet brugernavn)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Ny hovedadgangskode",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Hovedadgangskode",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Lås op og gem",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Opret hvælving og gem",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignorere",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Aldrig for denne side",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Dette websted vil ikke længere tilbyde at gemme",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Hovedadgangskoden skal være på mindst 4 tegn",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Indtast hovedadgangskoden",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Vault findes ikke",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Lås adgangskodeboks op",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Udfyld loginoplysninger",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Vault låst",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(intet navn)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Rediger titel",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Indlægstitel...",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Andre fra hvælvingen",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Ingen adgangskode til dette websted - søg ovenfor",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Vault findes allerede",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Forkert hovedadgangskode",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Ødelagte boksdata",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "En del af boksen er i den ledsagende lagerudvidelse - indlæs den i about:debugging og prøv igen.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Korrupte vault-data (ledsagende lagring)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault kan ikke dekrypteres",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Vaulten skal bruge > ~95 KB — installer den ledsagende lagerudvidelse for yderligere ~95 KB synkroniseringskvote.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Ledsagende opbevaring:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Synkroniseringslagringskvote.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server utilgængelig",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Ingen loginoplysninger fundet i CSV'en",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Den krypterede eksport tilhører en anden hovedadgangskode",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Filen kan ikke dekrypteres",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Ukendt filformat",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Filen indeholder ingen adgangskoder",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Hvælvingen er tom",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Indgang ikke fundet",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Indgangen har ingen TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Ugyldig TOTP-hemmelighed",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Ugyldig TOTP-hemmelighed (base32 forventes, f.eks. fra 2FA QR-opsætning)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kort (< 8 tegn)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "fælles adgangskode",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "ikke kompleks nok",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtreret efter nuværende websted — klik for at deaktivere/aktivere filteret",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 poster",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 valgt",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Vil du slette $1-poster? Irreversibel.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Oprettet: $1 · Sidst brugt: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ andre poster bruger samme adgangskode ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Adgangskodestyrke: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "ny i $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Eksporten er downloadet",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importerede $1, sprang over $2-duplikater",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Mindst 4 tegn",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Adgangskoder stemmer ikke overens",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Fejl",
+    "description": "errGeneric"
+  },
+  "backBtn": {
+    "message": "← Tilbage",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Indstillinger",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Betalingskort",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Bemærk",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Noter",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Adgangskode / login",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Hvælvingen eksisterer ikke endnu. Vælg en hovedadgangskode - den beskytter alle data. Uden det kan ingen få adgang til adgangskoderne.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Udvidelsesopdateringer",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Autofyld",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Eksporter (dekrypteret JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Eksporter (krypteret)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Farezone",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Importér forhåndsvisning",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopier koden fra den konfigurerede enhed her",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Åbn udvidelsesstyring i about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Rens ved sidste brug",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Tilføjelse af en telefon eller ny enhed:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Nuværende hovedadgangskode",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Synkroniser nu",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Tør hele hvælvingen af",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Deaktiver den indbyggede Firefox password manager",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Websteder uden gemme tilbud",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Sikkerhed",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Tjek brud",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Skift hovedadgangskode",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Skift hovedadgangskode",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "på den allerede konfigurerede enhed generere en kode og kopiere den til den nye - alt konfigureres automatisk.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "synkroniserer ikke udvidelsesdata",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "inklusive poster uden brugsdato",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "alle",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "krypteret",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Vault storage",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Skift lager til Lokal og prøv igen",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Advarsel:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(en Mozilla-fejl, de ikke har rettet i årevis). Derfor synkroniserer vi boksen gennem vores egen server - strengt taget",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", ingen kan læse adgangskoden, ikke engang den server. På computeren skal du ikke gøre noget: Indstillinger overføres automatisk.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — adgangskodeadministration (side)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Vault låst — åben",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Ingen adgangskode til $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Åbn adgangskodeboks",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Vise",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Lås op"
+  },
+  "cxError": {
+    "message": "Fejl"
+  },
+  "cxSearchVault": {
+    "message": "Søg i boksen..."
+  }
+}

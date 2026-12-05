@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Seif pentru parole, carduri, PIN-uri și note — criptat, offline, sub controlul dumneavoastră.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Deblocare",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Blocare",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Căutare…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Salvare",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Ștergere",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Seif",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Creare seif",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Parolă principală",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Parolă principală nouă",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Parola principală din nou",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Nicio parolă pentru acest site.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(pagină internă)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Gestionare parole într-o pagină — util pe mobil",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Înapoi",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Anulare",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Setări",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Tip intrare",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Parolă / autentificare",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Card de plată",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Notă",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Toate tipurile",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 toate etichetele",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (gazdă)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Nume utilizator",
+    "description": "username"
+  },
+  "password": {
+    "message": "Parolă",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generează",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Lungime: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Simboluri",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Titlu",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Note",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Etichete — separate prin virgulă",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Creat",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Ultima utilizare",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "Secret TOTP (coduri 2FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Număr card",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Deținător card",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Expirare",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bancă / notă card",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN card",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Parole recente (clic = copiere):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Șterge selectate",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sortare: ultima utilizare",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sortare: după site",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sortare: cel mai mult neutilizate",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sortare: cele mai noi",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "fără ea nu accesați seiful — nu poate fi recuperată.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Nume",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Parolele nu se potrivesc",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Cel puțin 4 caractere",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(fără nume)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Eroare la ștergere",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrat după site-ul curent — clic pentru comutare",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Clic pentru copiere",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Eliminare din favorite",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Adăugare la favorite",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Chiar ștergeți intrarea? Ireversibil.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Nota este goală",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Introduceți numărul cardului",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Introduceți PIN-ul",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Introduceți site-ul și parola",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "parolă slabă",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "parolă medie",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "parolă puternică",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "parolă excelentă",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "card de plată",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "General",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sincronizare",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Copii de rezervă",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Instrumente",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Supliment",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Completare automată",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Securitate",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Stocare",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Completare automată când site-ul are exact un cont",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Căutare în tot seiful la completare (chiar site-uri străine)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Potrivire parole după domeniu (nu doar gazda exactă)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Blocare automată după inactivitate",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "niciodată",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minute",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minute",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 oră",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 de ore",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Local — doar acest dispozitiv (practic nelimitat)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — sincronizat (limită ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Site-uri fără ofertă",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Actualizări supliment",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Deschide gestionarea suplimentului în about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Audit parole",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Rulează auditul",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Export / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Export (criptat)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Export (JSON decriptat)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Export CSV din Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importă selectate",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Previzualizare import",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Zonă periculoasă",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Șterge toate intrările",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Șterge tot seiful",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Curățare după ultima utilizare",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "mai vechi de 6 luni",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "mai vechi de 1 an",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "mai vechi de 2 ani",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "mai vechi de 5 ani",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Asociere",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Asociere",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generează cod de asociere",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Verificare breșe de date",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Exportul criptat poate fi importat doar cu aceeași parolă principală. Exportul decriptat și CSV-ul din Firefox conțin parolele în clar — ștergeți fișierul după import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Bifați intrările de importat — valorile pot fi editate înainte de salvare. Duplicatele sunt debifate în prealabil.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Șterge intrările a căror \"ultimă utilizare\" (sau creare) este mai veche decât perioada aleasă. Nu poate fi anulat.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Versiunile noi se instalează automat (verificare zilnică). Verificare manuală: deschideți gestionarea suplimentului.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Verificarea sănătății seifului: parole slabe și reutilizate. Cel mai mare risc este reciclarea parolelor — o scurgere de pe un site periclitează toate celelalte.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Pe internet se scurg continuu baze de date de parole de la site-uri sparte — miliarde de înregistrări. Această verificare compară toate parolele dvs. cu baza Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Dacă parola dvs. apare într-o breșă, tratați-o ca public cunoscută — atacatorii o încearcă automat pe toate serviciile. Trebuie schimbată imediat peste tot unde este folosită.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Confidențialitate: verificarea este anonimă (metoda k-anonimitate). Se trimit doar primele 5 caractere ale hash-ului — parola nu părăsește niciodată computerul.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Verificarea necesită conexiune la internet și durează zeci de secunde pentru un seif mare.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Șterge doar parolele — parola principală, setările și never-list rămân.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Șterge toate parolele și parola principală (inclusiv datele sincronizate).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Seiful este blocat — deblocați-l în bara laterală.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Se calculează…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Niciuna",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Seiful este în regulă — fără parole slabe sau reutilizate.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: nicio parolă găsită în bazele de date compromise.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Parole reutilizate:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Parole slabe:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Parole găsite în bazele compromise (HIBP) — schimbați-le cât mai curând:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Exportul conține toate parolele în TEXT CLAR. Continuați?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Parola principală schimbată",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (local, fără sincronizare)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Mod local: parolele rămân doar pe acest dispozitiv și nu se vor sincroniza.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Cod invalid sau expirat",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Introduceți codul de asociere",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Chiar ștergeți TOATE intrările de parole? Parola principală rămâne. Ireversibil.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Chiar ȘTERGEȚI tot seiful? Această acțiune este ireversibilă.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Deschideți manual: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Controlul returnat Firefoxului — activați în Setările FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · ultima eroare: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Ultimul avertisment — parolele vor fi pierdute definitiv. Continuați?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Comutatorul din setările FF este acum controlat de acest supliment.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Serverul ar trebui să ruleze pe HTTPS — altfel tokenul circulă în clar",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Serverul nu a emis un cod — este implementată versiunea curentă a serverului?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server indisponibil: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ serverul nu înregistrează nicio versiune",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Deschideți bara laterală prin pictograma cheie din bara de instrumente",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Fișierul nu poate fi citit: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Asociat și salvat — sincronizare activă",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ Managerul de parole FF dezactivat și blocat de supliment (verificat).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Descarcă xpi — apoi about:addons → ⚙ → Instalare supliment din fișier",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "descărcare",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Acest browser nu suportă controlul setărilor FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Acest dispozitiv nu este încă asociat — introduceți mai întâi codul în câmpul de mai jos și faceți clic pe Asociere.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Seif actualizat de pe server",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Seiful este actualizat",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Seiful este blocat",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Seiful este blocat — deblocați-l în bara laterală",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Seif încărcat pe server",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Seiful s-a blocat între timp — deblocați și încercați din nou",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Salvat",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Salvat",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Toate intrările șterse",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Completați URL-ul serverului și tokenul (min. 16 caractere)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " din cota sync ~100 KB",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " intrări importate",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nimic de importat — bifați intrările",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Seif: $1 intrări, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB în stocarea complementară",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Noua parolă trebuie să aibă cel puțin 4 caractere",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 intrări importate",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 duplicate ignorate",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Ștergeți intrările nefolosite de mai mult de $1 zile? Ireversibil.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 intrări șterse",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "$1 intrări verificate — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "slabe: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "grupuri cu aceeași parolă: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Ultima sincronizare reușită: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Ultima eroare: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 disponibil (aveți $2) — cel mai simplu: about:addons → ⚙ → Verificare actualizări, sau ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ aveți versiunea curentă $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Codul este valabil 10 minute — introduceți-l pe noul dispozitiv",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox nu a acceptat setarea — calea manuală: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Nu s-a putut seta: $1 — încercați about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Completare, Securitate, Site-uri fără",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Sincronizare Android, Stocare",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Export / import, Curățare",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Periculoasă",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Aproape",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Salvați parola pentru $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(fără nume de utilizator)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Parolă principală nouă",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Parola principală",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Deblocați și salvați",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Creați seif și salvați",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignora",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Niciodată pentru acest site",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Acest site nu va mai oferi economii",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Parola principală trebuie să aibă cel puțin 4 caractere",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Introduceți parola principală",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Seif nu există",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Deblocați seiful de parole",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Completați datele de conectare",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Seif blocat",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(fara nume)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Editați titlul",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Titlul intrării…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Alții din boltă",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Fără parolă pentru acest site - căutați mai sus",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Seif există deja",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Parolă principală greșită",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Date corupte ale seifului",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "O parte a seifului se află în extensia de stocare însoțitoare — încărcați-o în about:debugging și încercați din nou.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Date corupte ale seifului (stocare însoțitoare)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Seiful nu poate fi decriptat",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Seiful are nevoie de > ~95 KB — instalați extensia de stocare însoțitoare pentru încă ~95 KB de cotă de sincronizare.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Stocare însoțitoare:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Sincronizați cota de stocare.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server inaccesibil",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Nu s-au găsit date de conectare în CSV",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Exportul criptat aparține unei alte parole principale",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Fișierul nu poate fi decriptat",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Format de fișier necunoscut",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Fișierul nu conține parole",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Seiful este gol",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Intrarea nu a fost găsită",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Intrarea nu are TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Secret TOTP nevalid",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Secret TOTP nevalid (se așteaptă baza 32, de exemplu, din configurarea QR 2FA)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "scurt (< 8 caractere)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "parola comună",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "nu suficient de complex",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrat după site-ul curent - faceți clic pentru a dezactiva/activa filtrul",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "intrări $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 selectat",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Ștergeți intrările $1? Ireversibil.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Creat: $1 · Ultima utilizare: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ alte intrări folosesc aceeași parolă ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Puterea parolei: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "nou în $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Export descărcat",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "$1 importat, dublurile $2 au fost ignorate",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Cel puțin 4 caractere",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Parolele nu se potrivesc",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Eroare",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Lungime:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Generator de parole",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Parolele sunt criptate cu parola principală și sincronizate prin Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Copie",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Copiați codul",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Setări",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Parole recente (clic = copiere):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Noua intrare",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Titlu",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Deschideți pagina de management",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Deschide site-ul într-o filă nouă",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Fixați la favorite",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Nu cere 5 minute",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Alegeți o parolă principală.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "fără ea nu puteți accesa seiful — nu poate fi recuperat.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "de ex. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "de ex. Banca mea, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "munca, banca",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 din configurația dumneavoastră cu doi factori",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— separate prin virgulă",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Copiere",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 toate etichetele",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Notă bancară/card",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Titularul cardului",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Parola principală",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Parolă principală nouă",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Ștergeți selectat",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Descărcați export criptat",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Tip de intrare",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Salva",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Nume de utilizator",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Numărul de card",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sortare: ultima utilizare",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sortare: după site",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Înapoi",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Setări",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Card de plată",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Notă",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Note",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Parolă / autentificare",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Seiful nu există încă. Alegeți o parolă principală - aceasta va proteja toate datele. Fără el, nimeni nu poate accesa parolele.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Actualizări de extensie",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Completare automată",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Export (JSON decriptat)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Export (criptat)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Zona de pericol",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Previzualizare import",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Copiați codul de pe dispozitivul configurat aici",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Deschideți gestionarea extensiilor în about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Curățați la ultima utilizare",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Adăugarea unui telefon sau dispozitiv nou:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Parola principală actuală",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sincronizează acum",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Ștergeți întregul seif",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Dezactivează managerul de parole Firefox încorporat",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Site-uri fără ofertă de salvare",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Securitate",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Verificați încălcările",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Schimbați parola principală",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Schimbați parola principală",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "pe dispozitivul deja configurat generați un cod și copiați-l pe cel nou — totul este configurat automat.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "nu sincronizează datele de extensie",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "inclusiv intrări fără o dată de utilizare",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "toate",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "criptat",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Depozitare în seif",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Comutați stocarea la Local și încercați din nou",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Avertizare:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(o eroare Mozilla pe care nu l-au remediat de ani de zile). Prin urmare, sincronizăm seiful prin propriul nostru server - strict",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", nimeni nu poate citi parolele, nici măcar acel server. Pe computer nu trebuie să faci nimic: setările se transferă automat.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — gestionarea parolelor (pagina)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Seif blocat — deschis",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Nicio parolă pentru $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Deschideți seiful de parole",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Spectacol",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Deblocați"
+  },
+  "cxError": {
+    "message": "Eroare"
+  },
+  "cxSearchVault": {
+    "message": "Căutați în seif..."
+  }
+}

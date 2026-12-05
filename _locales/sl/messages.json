@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Trezor za gesla, kartice, PIN-e in opombe — šifriran, offline, pod vašim nadzorom.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Odkleni",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Zakleni",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Išči…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Shrani",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Izbriši",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Trezor",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Ustvarite trezor",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Glavno geslo",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Novo glavno geslo",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Glavno geslo znova",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Za to stran ni gesla.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(interna stran)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Upravljanje gesel na strani — primerno za mobilnik",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Nazaj",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Prekliči",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Nastavitve",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Vrsta zapisa",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Geslo / prijava",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Plačilna kartica",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Opomba",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Vse vrste",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 vse oznake",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Splet (gostitelj)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Uporabniško ime",
+    "description": "username"
+  },
+  "password": {
+    "message": "Geslo",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Ustvari",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Dolžina: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Simboli",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Naslov",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Opombe",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Oznake",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Ustvarjeno",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Nazadnje uporabljeno",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "Skrivnost TOTP (kode 2FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Številka kartice",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Imetnik kartice",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Potek",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Banka / opomba h kartici",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN kartice",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Nedavna gesla (klik = kopiraj):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Izbriši izbrane",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Razvrsti: nazadnje uporabljeno",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Razvrsti: po strani",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Razvrsti: najdlje neuporabljeno",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Razvrsti: najnovejše",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "brez njega ne pridete v trezor — ni ga mogoče obnoviti.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Ime",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Gesli se ne ujemata",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Vsaj 4 znaki",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(brez imena)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Napaka pri brisanju",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrirano po trenutni strani — klik za preklop",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klikni za kopiranje",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Odstrani iz priljubljenih",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Dodaj med priljubljene",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Res izbrisati zapis? Nepovratno.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Opomba je prazna",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Vnesite številko kartice",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Vnesite PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Vnesite spletno stran in geslo",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "šibko geslo",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "srednje geslo",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "močno geslo",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "odlično geslo",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "plačilna kartica",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Splošno",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sinhronizacija",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Varnostne kopije",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Orodja",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Dodatek",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Samodejno izpolnjevanje",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Varnost",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Shramba",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Samodejno izpolni, kadar ima stran natanko en račun",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Pri izpolnjevanju išči po vsem trezorju (tudi tujih straneh)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Seznanji gesla po domeni (ne le natančnega gostitelja)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Samodejno zakleni po nedejavnosti",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "nikoli",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minut",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minut",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 ura",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 ur",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokalno — samo ta naprava (praktično neomejeno)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — sinhronizirano (omejitev ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Strani brez ponudbe",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Posodobitve dodatka",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Odpri upravljanje dodatka v about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Pregled gesel",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Zaženi pregled",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Izvoz / uvoz",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Izvoz (šifrirano)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Izvoz (dešifrirani JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV izvoz iz Firefoxa",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Uvozi izbrano",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Predogled uvoza",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Nevarno območje",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Izbriši vse zapise",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Izbriši celoten trezor",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Čiščenje po zadnji uporabi",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "starejše od 6 mesecev",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "starejše od 1 leta",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "starejše od 2 let",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "starejše od 5 let",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Seznanjanje",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Seznanjanje",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Ustvari kodo za seznanjanje",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Preverjanje uhajanja podatkov",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Šifrirani izvoz je mogoče uvoziti le z enakim glavnim geslom. Dešifrirani izvoz in CSV izvoz iz Firefoxa vsebujeta gesla berljivo — po uvozu datoteko izbrišite.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Označite zapise za uvoz — vrednosti lahko pred shranjevanjem uredite. Dvojniki so vnaprej odznačeni.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Izbriše zapise, katerih \"nazadnje uporabljeno\" (ali ustvarjanje) je starejše od izbranega obdobja. Ni mogoče razveljaviti.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nove različice se namestijo same (preverjanje enkrat dnevno). Ročno preverjanje: odprite upravljanje dodatka.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Preverjanje zdravja trezorja: šibka in ponovno uporabljena gesla. Največje tveganje je recikliranje gesel — uhajanje z ene strani ogrozi vse ostale.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Na internetu nenehno uhajajo baze gesel napadenih spletnih strani — skupaj že milijarde zapisov. To preverjanje primerja vsa vaša gesla z bazo Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Če se vaše geslo pojavi v uhajanju, ga štejte za javno znanega — napadalci ga samodejno preizkušajo na vseh storitvah. Takšno geslo je treba takoj spremeniti povsod, kjer je uporabljeno.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Zasebnost: preverjanje je anonimno (metoda k-anonimnost). Pošlje se le prvih 5 znakov prstnega odtisa gesla — samo geslo nikoli ne zapusti vašega računalnika.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Preverjanje zahteva internetno povezavo in pri velikem trezorju traja desetine sekund.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Izbriše samo gesla — glavno geslo, nastavitve in never-list ostanejo.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Izbriše vsa gesla in glavno geslo (vključno s sinhroniziranimi podatki).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Trezor je zaklenjen — odklenite ga v stranski vrstici.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Računam…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Nič",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Trezor je v redu — ni šibkih ali ponovno uporabljenih gesel.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: no geslo ni bilo najdeno v ušelih bazah.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Ponovno uporabljena gesla:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Šibka gesla:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Gesla najdena v ušelih bazah (HIBP) — spremenite jih čim prej:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Izvoz vsebuje vsa gesla BERLJIVO. Nadaljevati?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Glavno geslo spremenjeno",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokalno, brez sinhronizacije)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokalni način: gesla ostanejo samo na tej napravi in se ne bodo sinhronizirala.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Neveljavna ali pretekla koda",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Vpišite kodo za seznanjanje",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Res izbrisati VSE zapise gesel? Glavno geslo ostane. Nepovratno.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Res IZBRISATI celoten trezor? Dejanje je nepovratno.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Odprite ročno: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Nadzor vrnjen Firefoxu — vklopite v nastavitvah FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · zadnja napaka: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Zadnje opozorilo — gesla bodo trajno izgubljena. Nadaljevati?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Stikalo v nastavitvah FF zdaj nadzira ta dodatek.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Strežnik bi moral teči na HTTPS — sicer žeton potuje berljivo",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Strežnik ni izdal kode — je nameščena aktualna različica strežnika?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "strežnik nedostopen: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ strežnik ne beleži nobene različice",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Odprite stransko vrstico prek ikone ključa v orodni vrstici",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Datoteke ni mogoče prebrati: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Seznanjeno in shranjeno — sinhronizacija aktivna",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF upravitelj gesel izključen in zaklenjen z dodatkom (preverjeno).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Prenese xpi — nato about:addons → ⚙ → Namesti dodatek iz datoteke",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "prenesi",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Ta brskalnik ne podpira nadzora nastavitev FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Ta naprava še ni seznanjena — najprej vpišite kodo v polje spodaj in kliknite Seznanjanje.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Trezor posodobljen s strežnika",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Trezor je aktualen",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Trezor je zaklenjen",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Trezor je zaklenjen — odklenite ga v stranski vrstici",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Trezor naložen na strežnik",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Trezor se je medtem zaklenil — odklenite in poskusite znova",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Shranjeno",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Shranjeno",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Vsi zapisi izbrisani",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Izpolnite URL strežnika in žeton (min. 16 znakov)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " od ~100 KB sync kvote",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " zapisov uvoženih",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nič za uvoz — označite zapise",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Trezor: $1 zapisov, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": " + $1 KB v spremljevalnem shrambi",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Novo geslo mora imeti vsaj 4 znake",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "Uvoženih $1 zapisov",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", preskočenih $1 dvojnikov",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Izbrisati zapise, neuporabljene dlje kot $1 dni? Nepovratno.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "Izbrisanih $1 zapisov",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "Preverjenih $1 zapisov — ",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "šibkih: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "skupin z enakim geslom: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Zadnja uspešna sinhronizacija: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Zadnja napaka: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ na voljo $1 (imate $2) — najenostavneje: about:addons → ⚙ → Preveri posodobitve, ali ",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ imate aktualno različico $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Koda velja 10 minut — vpišite jo na novi napravi",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox ni sprejel nastavitve — ročna pot: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Ni uspelo nastaviti: $1 — poskusite about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Izpolnjevanje, Varnost, Strani brez",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Sinhronizacija za Android, Shramba",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Izvoz / uvoz, Čiščenje",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Audit, Nevarna",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "Zapri",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Shrani geslo za $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(brez uporabniškega imena)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Novo glavno geslo",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Glavno geslo",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Odkleni in shrani",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Ustvarite trezor in shranite",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignoriraj",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Nikoli za to stran",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Ta stran ne bo več omogočala shranjevanja",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Glavno geslo mora imeti vsaj 4 znake",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Vnesite glavno geslo",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Trezor ne obstaja",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Odkleni trezor gesel",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Izpolnite poverilnice za prijavo",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Trezor zaklenjen",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(brez imena)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Uredi naslov",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Naslov vnosa…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Drugi iz trezorja",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Za to spletno mesto ni gesla — poiščite zgoraj",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Trezor že obstaja",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Napačno glavno geslo",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Poškodovani podatki trezorja",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Del trezorja je v spremljevalni razširitvi za shranjevanje — naložite ga v about:debugging in poskusite znova.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Poškodovani podatki trezorja (spremljevalna shramba)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Trezorja ni mogoče dešifrirati",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Trezor potrebuje > ~95 KB — namestite spremljevalno razširitev za shranjevanje za dodatnih ~95 KB kvote za sinhronizacijo.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Spremljevalni prostor za shranjevanje:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Kvota sinhronizacije prostora za shranjevanje.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "strežnik nedosegljiv",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "V datoteki CSV ni bilo mogoče najti poverilnic za prijavo",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Šifrirani izvoz pripada drugemu glavnemu geslu",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Datoteke ni mogoče dešifrirati",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Neznana oblika datoteke",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Datoteka ne vsebuje gesel",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Trezor je prazen",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Vnosa ni bilo mogoče najti",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Vnos nima TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Neveljavna skrivnost TOTP",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Neveljavna skrivnost TOTP (pričakovano base32, npr. iz nastavitve 2FA QR)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kratko (< 8 znakov)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "skupno geslo",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "ni dovolj zapleteno",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrirano po trenutnem spletnem mestu — kliknite, da onemogočite/omogočite filter",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "Vpisi $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 izbrano",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Izbrisati vnose $1? Nepovratno.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Ustvarjeno: $1 · Zadnja uporaba: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ drugi vnosi uporabljajo isto geslo ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Moč gesla: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "novo v $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Izvoz prenesen",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Uvožen $1, preskočen dvojnik $2",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Vsaj 4 znaki",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Gesli se ne ujemata",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Napaka",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Dolžina:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Generator gesel",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Gesla so šifrirana z glavnim geslom in sinhronizirana prek Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopiraj",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopiraj kodo",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "nastavitve",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Najnovejša gesla (kliknite = kopirajte):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Nov vnos",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Naslov",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Odpri stran za upravljanje",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Odpri spletno mesto v novem zavihku",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Pripni med priljubljene",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Ne sprašuj 5 minut",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Izberite glavno geslo.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "brez njega ne morete dostopati do trezorja — ni ga mogoče obnoviti.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "npr. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "npr. Moja banka, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "delo, banka",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 iz vaše dvofaktorske nastavitve",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— ločeno z vejico",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopiraj",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 vse oznake",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Opomba banke / kartice",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Nosilec kartice",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Glavno geslo",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Novo glavno geslo",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Izbriši izbrano",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Prenesite šifriran izvoz",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Vrsta vnosa",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Shrani",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Uporabniško ime",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Številka kartice",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Razvrsti: nazadnje uporabljeno",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Razvrsti: po mestu",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Nazaj",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Nastavitve",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Plačilna kartica",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Opomba",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Opombe",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Geslo / prijava",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Trezor še ne obstaja. Izberite glavno geslo - zaščitilo bo vse podatke. Brez tega nihče ne more dostopati do gesel.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Posodobitve razširitev",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Samodejno izpolnjevanje",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Izvoz (dešifriran JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Izvoz (šifrirano)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Nevarno območje",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Predogled uvoza",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Tukaj kopirajte kodo iz konfigurirane naprave",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Odprite upravljanje razširitev v about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Očistite ob zadnji uporabi",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Dodajanje telefona ali nove naprave:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Trenutno glavno geslo",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sinhroniziraj zdaj",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Obrišite celoten trezor",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Onemogočite vgrajeni upravitelj gesel Firefox",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Spletna mesta brez ponudbe za shranjevanje",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Varnost",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Preverite kršitve",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Spremenite glavno geslo",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Spremenite glavno geslo",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "na že konfigurirani napravi ustvarite kodo in jo kopirajte na novo — vse se nastavi samodejno.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "ne sinhronizira podatkov razširitve",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "vključno z vnosi brez datuma uporabe",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "vse",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "šifrirano",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Shramba v trezorju",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Preklopite shranjevanje na lokalno in poskusite znova",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Opozorilo:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(napaka Mozille, ki je niso odpravili že leta). Zato trezor sinhroniziramo prek lastnega strežnika — strogo",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", nihče ne more brati gesel, niti ta strežnik ne. V računalniku vam ni treba storiti ničesar: nastavitve se samodejno prenesejo.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — upravljanje gesel (stran)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Trezor zaklenjen - odprt",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Ni gesla za $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Odprite trezor gesel",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Prikaži",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Odkleni"
+  },
+  "cxError": {
+    "message": "Napaka"
+  },
+  "cxSearchVault": {
+    "message": "Preiščite trezor ..."
+  }
+}

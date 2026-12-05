@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "خزنة لكلمات المرور والبطاقات ورموز PIN والملاحظات — مشفرة، دون اتصال، تحت سيطرتك.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "فتح القفل",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "قفل",
+    "description": "lock"
+  },
+  "search": {
+    "message": "بحث…",
+    "description": "search"
+  },
+  "save": {
+    "message": "حفظ",
+    "description": "save"
+  },
+  "delete": {
+    "message": "حذف",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "الخزنة",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "إنشاء الخزنة",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "كلمة المرور الرئيسية",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "كلمة مرور رئيسية جديدة",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "كلمة المرور الرئيسية مرة أخرى",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "لا توجد كلمة مرور لهذا الموقع.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(صفحة داخلية)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "إدارة كلمات المرور في صفحة — مناسب للجوال",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "→ رجوع",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "إلغاء",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "الإعدادات",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "نوع الإدخال",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 كلمة مرور / تسجيل دخول",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 بطاقة دفع",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 رمز PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 ملاحظة",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "جميع الأنواع",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 جميع العلامات",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "الويب (المضيف)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "اسم المستخدم",
+    "description": "username"
+  },
+  "password": {
+    "message": "كلمة المرور",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ توليد",
+    "description": "generate"
+  },
+  "len": {
+    "message": "الطول: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "رموز",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "العنوان",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "ملاحظات",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "وسوم — مفصولة بفواصل",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "أُنشئ",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "آخر استخدام",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "سر TOTP (رموز 2FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "رقم البطاقة",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "حامل البطاقة",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "انتهاء الصلاحية",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "البنك / ملاحظة البطاقة",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN البطاقة",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "كلمات المرور الأخيرة (نقرة = نسخ):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "حذف المحدد",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "ترتيب: آخر استخدام",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "ترتيب: حسب الموقع",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "ترتيب: الأقدم غير المستخدم",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "ترتيب: الأحدث",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "بدونه لن تصل إلى الخزنة — لا يمكن استرداده.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "الاسم",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "كلمات المرور غير متطابقة",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "4 أحرف على الأقل",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(بدون اسم)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "خطأ في الحذف",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "مُصفّى حسب الموقع الحالي — انقر للتبديل",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "انقر للنسخ",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "إزالة من المفضلة",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "إضافة إلى المفضلة",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "هل تريد حقًا حذف الإدخال؟ لا يمكن التراجع.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "الملاحظة فارغة",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "أدخل رقم البطاقة",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "أدخل رمز PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "أدخل الموقع وكلمة المرور",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "كلمة مرور ضعيفة",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "كلمة مرور متوسطة",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "كلمة مرور قوية",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "كلمة مرور ممتازة",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "بطاقة دفع",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "عام",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "المزامنة",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "النسخ الاحتياطية",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "الأدوات",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "الإضافة",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "الملء التلقائي",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "الأمان",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "التخزين",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "الملء التلقائي عندما يكون للموقع حساب واحد بالضبط",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "البحث في الخزنة كلها عند الملء (حتى المواقع الأجنبية)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "مطابقة كلمات المرور حسب النطاق (ليس فقط المضيف الدقيق)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "القفل التلقائي بعد الخمول",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "أبدًا",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 دقائق",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 دقيقة",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "ساعة واحدة",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 ساعة",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "محلي — هذا الجهاز فقط (غير محدود عمليًا)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — متزامن (حد ~100 كيلوبايت)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "المواقع بدون اقتراح",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "تحديثات الإضافة",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "فتح إدارة الإضافة في about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "تدقيق كلمات المرور",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "تشغيل التدقيق",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "تصدير / استيراد",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "تصدير (مشفر)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "تصدير (JSON غير مشفر)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "تصدير CSV من Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "استيراد المحدد",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "معاينة الاستيراد",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "منطقة الخطر",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "حذف جميع الإدخالات",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "مسح الخزنة بالكامل",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "التنظيف حسب آخر استخدام",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "أقدم من 6 أشهر",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "أقدم من سنة",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "أقدم من سنتين",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "أقدم من 5 سنوات",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "إقران",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "إقران",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "إنشاء رمز إقران",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "فحص تسريبات البيانات",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "لا يمكن استيراد التصدير المشفر إلا بنفس كلمة المرور الرئيسية. التصدير غير المشفر وتصدير CSV من Firefox يحتويان على كلمات مرور مقروءة — احذف الملف بعد الاستيراد.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "حدد الإدخالات المراد استيرادها — يمكن تعديل القيم قبل الحفظ. التكرارات غير محددة مسبقًا.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "يحذف الإدخالات التي \"آخر استخدام\" لها (أو إنشاؤها) أقدم من الفترة المختارة. لا يمكن التراجع.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "تُثبَّت الإصدارات الجديدة تلقائيًا (فحص مرة يوميًا). الفحص اليدوي: افتح إدارة الإضافة.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "فحص صحة الخزنة: كلمات مرور ضعيفة ومُعاد استخدامها. أكبر خطر هو إعادة تدوير كلمات المرور — تسريب من موقع واحد يعرّض جميع المواقع الأخرى للخطر.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "تتسرب باستمرار قواعد بيانات كلمات المرور من المواقع المخترقة إلى الإنترنت — مليارات السجلات. يقارن هذا الفحص جميع كلمات مرورك مع قاعدة بيانات Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "إذا ظهرت كلمة مرورك في تسريب، اعتبرها معروفة علنًا — المهاجمون يجربونها تلقائيًا على جميع الخدمات. يجب تغييرها فورًا في كل مكان تُستخدم فيه.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "الخصوصية: الفحص مجهول الهوية (طريقة k-anonymity). تُرسَل أول 5 أحرف فقط من بصمة كلمة المرور — كلمة المرور نفسها لا تغادر جهازك أبدًا.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "يتطلب الفحص اتصالاً بالإنترنت ويستغرق عشرات الثواني لخزنة كبيرة.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "يحذف كلمات المرور فقط — كلمة المرور الرئيسية والإعدادات وقائمة never-list تبقى.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "يحذف جميع كلمات المرور وكلمة المرور الرئيسية (بما في ذلك البيانات المتزامنة).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "الخزنة مقفلة — افتحها من الشريط الجانبي.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "جارٍ الحساب…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "لا شيء",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ الخزنة بحالة جيدة — لا توجد كلمات مرور ضعيفة أو مكررة.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: لم يتم العثور على أي كلمة مرور في قواعد البيانات المسربة.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ كلمات مرور مُعاد استخدامها:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ كلمات مرور ضعيفة:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 كلمات مرور موجودة في قواعد بيانات مسربة (HIBP) — غيّرها في أقرب وقت:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "يحتوي التصدير على جميع كلمات المرور بنص واضح. هل تريد المتابعة؟",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "تم تغيير كلمة المرور الرئيسية",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (محلي، بدون مزامنة)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ الوضع المحلي: ستبقى كلمات المرور على هذا الجهاز فقط ولن تتم مزامنتها.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "رمز غير صالح أو منتهي الصلاحية",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "أدخل رمز الاقتران",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "هل تريد حقًا حذف جميع إدخالات كلمات المرور؟ تبقى كلمة المرور الرئيسية. لا يمكن التراجع.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "هل تريد حقًا مسح الخزنة بالكامل؟ هذا الإجراء لا يمكن التراجع عنه.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "افتح يدويًا: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "تمت إعادة التحكم إلى Firefox — فعّله في إعدادات FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · آخر خطأ: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "تحذير أخير — ستفقد كلمات المرور نهائيًا. هل تريد المتابعة؟",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "مفتاح إعدادات FF أصبح الآن تحت سيطرة هذه الإضافة.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ يجب أن يعمل الخادم عبر HTTPS — وإلا سينتقل الرمز المميز بنص واضح",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "لم يصدر الخادم رمزًا — هل تم نشر الإصدار الحالي من الخادم؟",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "الخادم غير متاح: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ الخادم لا يسجل أي إصدار",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "افتح الشريط الجانبي عبر أيقونة المفتاح في شريط الأدوات",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "تعذر قراءة الملف: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ تم الاقتران والحفظ — المزامنة نشطة",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ تم تعطيل مدير كلمات مرور FF وقفله بواسطة الإضافة (تم التحقق).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "ينزّل ملف xpi — ثم about:addons ← ⚙ ← تثبيت إضافة من ملف",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "تنزيل",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "هذا المتصفح لا يدعم التحكم في إعدادات FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "هذا الجهاز غير مقترن بعد — أدخل الرمز في الحقل أدناه أولاً وانقر على اقتران.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ تم تحديث الخزنة من الخادم",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ الخزنة محدثة",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "الخزنة مقفلة",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "الخزنة مقفلة — افتحها من الشريط الجانبي",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ تم رفع الخزنة إلى الخادم",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "تم قفل الخزنة في هذه الأثناء — افتحها وحاول مرة أخرى",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ تم الحفظ",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "تم الحفظ",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "تم حذف جميع الإدخالات",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "املأ عنوان URL للخادم والرمز المميز (16 حرفًا على الأقل)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " من حصة sync البالغة ~100 كيلوبايت",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " إدخالات مستوردة",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "لا شيء للاستيراد — حدد الإدخالات",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "يغلق",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 حفظ كلمة المرور لـ $1؟",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(بدون اسم مستخدم)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "كلمة المرور الرئيسية الجديدة",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "كلمة المرور الرئيسية",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "فتح وحفظ",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "إنشاء قبو وحفظه",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "يتجاهل",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "أبدا لهذا الموقع",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "لن يقدم هذا الموقع الادخار بعد الآن",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "يجب أن تتكون كلمة المرور الرئيسية من 4 أحرف على الأقل",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "أدخل كلمة المرور الرئيسية",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "المخزن غير موجود",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "فتح قبو كلمة المرور",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "ملء بيانات اعتماد تسجيل الدخول",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒الخزنة مقفلة",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(بدون اسم)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "تحرير العنوان",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "عنوان الدخول…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "وآخرون من الخزنة",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "لا توجد كلمة مرور لهذا الموقع — ابحث أعلاه",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "المخزن موجود بالفعل",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "كلمة مرور رئيسية خاطئة",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "بيانات المخزن التالفة",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "يوجد جزء من المخزن في ملحق التخزين المصاحب - قم بتحميله في about:debugging وحاول مرة أخرى.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "بيانات المخزن التالفة (التخزين المصاحب)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "لا يمكن فك تشفير Vault",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "يحتاج المخزن إلى > ~95 كيلو بايت — قم بتثبيت ملحق التخزين المصاحب لحصة مزامنة أخرى تبلغ ~95 كيلو بايت.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "تخزين رفيق:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "حصة تخزين المزامنة.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "الخادم غير قابل للوصول",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "لم يتم العثور على بيانات اعتماد تسجيل الدخول في ملف CSV",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "ينتمي التصدير المشفر إلى كلمة مرور رئيسية مختلفة",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "لا يمكن فك تشفير الملف",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "تنسيق الملف غير معروف",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "الملف لا يحتوي على كلمات مرور",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "القبو فارغ",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "لم يتم العثور على الإدخال",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "الإدخال لا يحتوي على TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "سر TOTP غير صالح",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "سر TOTP غير صالح (يتوقع Base32، على سبيل المثال من إعداد 2FA QR)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "قصير (<8 أحرف)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "كلمة المرور المشتركة",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "ليست معقدة بما فيه الكفاية",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "تمت تصفيته حسب الموقع الحالي - انقر لتعطيل/تمكين عامل التصفية",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "إدخالات $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "تم تحديد $1",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "هل تريد حذف إدخالات $1؟ لا رجعة فيه.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "تم الإنشاء: $1 · آخر استخدام: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ الإدخالات الأخرى تستخدم نفس كلمة المرور ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "قوة كلمة المرور: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "الجديد في $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "تم تنزيل التصدير",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "تم استيراد $1، وتم تخطي نسخ $2",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "4 أحرف على الأقل",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "كلمات المرور غير متطابقة",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "خطأ",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "طول:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "مولد كلمة المرور",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "يتم تشفير كلمات المرور باستخدام كلمة المرور الرئيسية ومزامنتها عبر Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "ينسخ",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "نسخ الرمز",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "إعدادات",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "كلمات المرور الأخيرة (انقر = نسخ):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "دخول جديد",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "عنوان",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "فتح صفحة الإدارة",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "افتح الموقع في علامة تبويب جديدة",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "تثبيت في المفضلة",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "لا تسأل لمدة 5 دقائق",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "اختر كلمة مرور رئيسية.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "وبدونها لا يمكنك الوصول إلى الخزينة، ولا يمكن استعادتها.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "على سبيل المثال JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "على سبيل المثال البنك الذي أتعامل معه، Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "العمل، البنك",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "- base32 من الإعداد الثنائي الخاص بك",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "- مفصولة بفواصل",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ نسخ",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 جميع العلامات",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "مذكرة البنك / البطاقة",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "حامل البطاقة",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "كلمة المرور الرئيسية",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "كلمة المرور الرئيسية الجديدة",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "حذف المحدد",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "تحميل التصدير المشفر",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "نوع الإدخال",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "يحفظ",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "اسم المستخدم",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "رقم البطاقة",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "الترتيب: آخر استخدام",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "الترتيب: حسب الموقع",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← العودة",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ الإعدادات",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 بطاقة الدفع",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 ملاحظة",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 ملاحظات",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 كلمة المرور / تسجيل الدخول",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "القبو غير موجود بعد. اختر كلمة مرور رئيسية – فهي ستحمي جميع البيانات. بدونها لا يمكن لأحد الوصول إلى كلمات المرور.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "تحديثات التمديد",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "الملء التلقائي",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "تصدير (تم فك تشفير JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "تصدير (مشفرة)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "منطقة الخطر",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "معاينة الاستيراد",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "انسخ الرمز من الجهاز الذي تم تكوينه هنا",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "افتح إدارة الامتدادات في about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "تطهير عن طريق الاستخدام الأخير",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "إضافة هاتف أو جهاز جديد:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "كلمة المرور الرئيسية الحالية",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "مزامنة الآن",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "مسح القبو بأكمله",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "قم بتعطيل مدير كلمات المرور المدمج في Firefox",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "المواقع دون حفظ العرض",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "حماية",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "التحقق من الخروقات",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "تغيير كلمة المرور الرئيسية",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "تغيير كلمة المرور الرئيسية",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "على الجهاز الذي تم تكوينه بالفعل، قم بإنشاء رمز وانسخه على الجهاز الجديد - يتم إعداد كل شيء تلقائيًا.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "لا يقوم بمزامنة بيانات الامتداد",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "بما في ذلك الإدخالات دون تاريخ الاستخدام",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "الجميع",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "مشفرة",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "تخزين قبو",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ قم بتبديل التخزين إلى محلي وأعد المحاولة",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "تحذير:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(خلل في Mozilla لم يتم إصلاحه منذ سنوات). لذلك، نقوم بمزامنة الخزينة من خلال خادمنا الخاص - بدقة",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": "لا يمكن لأحد قراءة كلمات المرور، ولا حتى ذلك الخادم. لا تحتاج إلى القيام بأي شيء على الكمبيوتر: يتم نقل الإعدادات تلقائيًا.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — إدارة كلمات المرور (الصفحة)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 الخزنة مقفلة – مفتوحة",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "لا توجد كلمة مرور لـ $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "فتح قبو كلمة المرور",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "يعرض",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "فتح"
+  },
+  "cxError": {
+    "message": "خطأ"
+  },
+  "cxSearchVault": {
+    "message": "ابحث في الخزنة…"
+  }
+}

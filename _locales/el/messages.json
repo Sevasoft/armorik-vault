@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Θυρίδα για κωδικούς, κάρτες, PIN και σημειώσεις — κρυπτογραφημένη, εκτός σύνδεσης, υπό τον έλεγχό σας.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Ξεκλείδωμα",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Κλείδωμα",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Αναζήτηση…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Αποθήκευση",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Διαγραφή",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Θυρίδα",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Δημιουργία θησαυροφυλάκιου",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Κύριος κωδικός",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Νέος κύριος κωδικός",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Κύριος κωδικός ξανά",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Δεν υπάρχει κωδικός πρόσβασης για αυτόν τον ιστότοπο.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(εσωτερική σελίδα)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Διαχείριση κωδικών σε σελίδα — βολικό για κινητό",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Πίσω",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Ματαίωση",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Ρυθμίσεις",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Τύπος καταχώρισης",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Κωδικός / σύνδεση",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Κάρτα πληρωμής",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Σημείωση",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Όλοι οι τύποι",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 όλες οι ετικέτες",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Όνομα χρήστη",
+    "description": "username"
+  },
+  "password": {
+    "message": "Κωδικός",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Δημιουργία",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Μήκος: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Σύμβολα",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Τίτλος",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Σημειώσεις",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Ετικέτες",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Δημιουργήθηκε",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Τελευταία χρήση",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "Μυστικό TOTP (2 κωδικοί FA)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Αριθμός κάρτας",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Κάτοχος κάρτας",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Λήξη",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Τράπεζα / σημείωση κάρτας",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN κάρτας",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Πρόσφατοι κωδικοί (κλικ = αντιγραφή):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Διαγραφή επιλεγμένων",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Ταξινόμηση: τελευταία χρήση",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Ταξινόμηση: κατά ιστότοπο",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Ταξινόμηση: η μεγαλύτερη αχρησιμοποίητη",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Ταξινόμηση: νεότερο",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "χωρίς αυτόν χάνετε την πρόσβαση στη θυρίδα — δεν μπορεί να ανακτηθεί.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Όνομα",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Οι κωδικοί δεν ταιριάζουν",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Τουλάχιστον 4 χαρακτήρες",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(χωρίς όνομα)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Σφάλμα διαγραφής",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Φιλτραρισμένο κατά τον τρέχοντα ιστότοπο — κλικ για εναλλαγή",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Κλικ για αντιγραφή",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Αφαίρεση από αγαπημένα",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Προσθήκη στα αγαπημένα",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Να διαγραφεί η καταχώριση; Μη αναστρέψιμο.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Η σημείωση είναι κενή",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Εισάγετε τον αριθμό κάρτας",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Εισάγετε το PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Εισάγετε ιστότοπο και κωδικό",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "αδύναμος κωδικός",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "μέτριος κωδικός",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "ισχυρός κωδικός",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "εξαιρετικός κωδικός",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "κάρτα πληρωμής",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Γενικά",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Συγχρονισμός",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Αντίγραφα ασφαλείας",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Εργαλεία",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Επέκταση",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Αυτόματη συμπλήρωση",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Ασφάλεια",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Αποθήκευση",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Αυτόματη συμπλήρωση όταν ο ιστότοπος έχει ακριβώς έναν λογαριασμό",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Αναζήτηση σε όλη τη θυρίδα κατά τη συμπλήρωση (ακόμη και ξένοι ιστότοποι)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Αντιστοίχιση κωδικών κατά domain (όχι μόνο ακριβές host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Αυτόματο κλείδωμα μετά από αδράνεια",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "ποτέ",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 λεπτά",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 λεπτά",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 ώρα",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 ώρες",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Τοπικό — μόνο αυτή η συσκευή (πρακτικά απεριόριστη)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — συγχρονισμένος (όριο ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Ιστότοποι χωρίς πρόταση",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Ενημερώσεις επέκτασης",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Άνοιγμα διαχείρισης επέκτασης στο about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Έλεγχος κωδικών",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Εκτέλεση ελέγχου",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Εξαγωγή / εισαγωγή",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Εξαγωγή (κρυπτογραφημένη)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Εξαγωγή (αποκρυπτογραφημένο JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Εξαγωγή CSV από Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Εισαγωγή επιλεγμένων",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Προεπισκόπηση εισαγωγής",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Επικίνδυνη ζώνη",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Διαγραφή όλων των καταχωρίσεων",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Διαγραφή όλης της θυρίδας",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Εκκαθάριση κατά τελευταία χρήση",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "παλαιότερα των 6 μηνών",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "παλαιότερα του 1 έτους",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "παλαιότερα των 2 ετών",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "παλαιότερα των 5 ετών",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Σύζευξη",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Σύζευξη",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Δημιουργία κωδικού σύζευξης",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Έλεγχος διαρροών δεδομένων",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Η κρυπτογραφημένη εξαγωγή μπορεί να εισαχθεί μόνο με τον ίδιο κύριο κωδικό. Η αποκρυπτογραφημένη εξαγωγή και το CSV από τον Firefox περιέχουν κωδικούς σε απλό κείμενο — διαγράψτε το αρχείο μετά την εισαγωγή.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Επιλέξτε τις καταχωρίσεις προς εισαγωγή — οι τιμές μπορούν να επεξεργαστούν πριν την αποθήκευση. Τα διπλότυπα είναι προ-αποεπιλεγμένα.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Διαγράφει καταχωρίσεις των οποίων η \"τελευταία χρήση\" (ή δημιουργία) είναι παλαιότερη από την επιλεγμένη περίοδο. Δεν αναιρείται.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Οι νέες εκδόσεις εγκαθίστανται αυτόματα (έλεγχος μία φορά την ημέρα). Χειροκίνητος έλεγχος: ανοίξτε τη διαχείριση επέκτασης.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Έλεγχος υγείας της θυρίδας: αδύναμοι και επαναχρησιμοποιούμενοι κωδικοί. Ο μεγαλύτερος κίνδυνος είναι η ανακύκλωση κωδικών — μια διαρροή από έναν ιστότοπο θέτει σε κίνδυνο όλους τους υπόλοιπους.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Στο διαδίκτυο διαρρέουν συνεχώς βάσεις κωδικών παραβιασμένων ιστότοπων — δισεκατομμύρια εγγραφές. Αυτός ο έλεγχος συγκρίνει όλους τους κωδικούς σας με τη βάση Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Αν ο κωδικός σας εμφανίζεται σε διαρροή, θεωρήστε τον δημόσια γνωστό — οι επιτιθέμενοι τον δοκιμάζουν αυτόματα σε όλες τις υπηρεσίες. Πρέπει να αλλάξει αμέσως παντού όπου χρησιμοποιείται.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Απόρρητο: ο έλεγχος είναι ανώνυμος (μέθοδος k-ανωνυμίας). Αποστέλλονται μόνο τα πρώτα 5 χαρακτήρες του hash — ο κωδικός δεν φεύγει ποτέ από τον υπολογιστή σας.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Ο έλεγχος απαιτεί σύνδεση στο διαδίκτυο και διαρκεί δεκάδες δευτερόλεπτα για μεγάλη θυρίδα.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Διαγράφει μόνο κωδικούς — ο κύριος κωδικός, οι ρυθμίσεις και η never-list παραμένουν.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Διαγράφει όλους τους κωδικούς και τον κύριο κωδικό (συμπεριλαμβανομένων των συγχρονισμένων δεδομένων).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Το θησαυροφυλάκιο είναι κλειδωμένο — ξεκλειδώστε το στην πλαϊνή γραμμή.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Υπολογισμός…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Κανένα",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Το θησαυροφυλάκιο είναι εντάξει — δεν υπάρχουν αδύναμοι ή επαναχρησιμοποιημένοι κωδικοί.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: κανένας κωδικός δεν βρέθηκε σε διαρρεύσασες βάσεις δεδομένων.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Επαναχρησιμοποιημένοι κωδικοί:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Αδύναμοι κωδικοί:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Κωδικοί που βρέθηκαν σε διαρρεύσασες βάσεις (HIBP) — αλλάξτε τους το συντομότερο:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Η εξαγωγή περιέχει όλους τους κωδικούς ΣΕ ΑΠΛΟ ΚΕΙΜΕΝΟ. Συνέχεια;",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Ο κύριος κωδικός άλλαξε",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (τοπικά, χωρίς συγχρονισμό)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Τοπική λειτουργία: οι κωδικοί παραμένουν μόνο σε αυτή τη συσκευή και δεν θα συγχρονιστούν.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Μη έγκυρος ή ληγμένος κωδικός",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Εισαγάγετε τον κωδικό σύζευξης",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Να διαγραφούν πραγματικά ΟΛΕΣ οι εγγραφές κωδικών; Ο κύριος κωδικός παραμένει. Μη αναστρέψιμο.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Να ΔΙΑΓΡΑΦΕΙ πραγματικά ολόκληρο το θησαυροφυλάκιο; Η ενέργεια είναι μη αναστρέψιμη.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Ανοίξτε χειροκίνητα: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Ο έλεγχος επεστράφη στον Firefox — ενεργοποιήστε στις ρυθμίσεις FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · τελευταίο σφάλμα: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Τελευταία προειδοποίηση — οι κωδικοί θα χαθούν οριστικά. Συνέχεια;",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Ο διακόπτης στις ρυθμίσεις FF ελέγχεται τώρα από αυτή την επέκταση.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Ο διακομιστής θα πρέπει να λειτουργεί σε HTTPS — αλλιώς το token ταξιδεύει αναγνώσιμο",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Ο διακομιστής δεν εξέδωσε κωδικό — είναι εγκατεστημένη η τρέχουσα έκδοση διακομιστή;",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "διακομιστής μη διαθέσιμος: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ ο διακομιστής δεν καταγράφει έκδοση",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Ανοίξτε την πλαϊνή γραμμή μέσω του εικονιδίου κλειδιού στη γραμμή εργαλείων",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Το αρχείο δεν μπορεί να διαβαστεί: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Συνδέθηκε και αποθηκεύτηκε — συγχρονισμός ενεργός",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ Διαχειριστής κωδικών FF απενεργοποιημένος και κλειδωμένος από την επέκταση (επαληθευμένο).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Κατεβάζει το xpi — μετά about:addons → ⚙ → Εγκατάσταση επέκτασης από αρχείο",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "λήψη",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Αυτό το πρόγραμμα περιήγησης δεν υποστηρίζει έλεγχο ρυθμίσεων FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Αυτή η συσκευή δεν είναι ακόμα συζευγμένη — εισαγάγετε πρώτα τον κωδικό στο πεδίο παρακάτω και κάντε κλικ Σύζευξη.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Θησαυροφυλάκιο ενημερώθηκε από τον διακομιστή",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Το θησαυροφυλάκιο είναι ενημερωμένο",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Το θησαυροφυλάκιο είναι κλειδωμένο",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Το θησαυροφυλάκιο είναι κλειδωμένο — ξεκλειδώστε το στην πλαϊνή γραμμή",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Θησαυροφυλάκιο μεταφορτώθηκε στον διακομιστή",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Το θησαυροφυλάκιο κλειδώθηκε στο μεταξύ — ξεκλειδώστε και δοκιμάστε ξανά",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Αποθηκεύτηκε",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Αποθηκεύτηκε",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Όλες οι εγγραφές διαγράφηκαν",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Συμπληρώστε το URL διακομιστή και το token (ελάχ. 16 χαρακτήρες)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " από την ποσόστωση sync ~100 KB",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " εγγραφές εισήχθησαν",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Τίποτα προς εισαγωγή — επιλέξτε τις εγγραφές",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Κοντά",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Αποθήκευση κωδικού πρόσβασης για το $1;",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(χωρίς όνομα χρήστη)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Νέος κύριος κωδικός πρόσβασης",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Κύριος κωδικός πρόσβασης",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Ξεκλειδώστε και αποθηκεύστε",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Δημιουργήστε θησαυροφυλάκιο και αποθηκεύστε",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Αγνοώ",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Ποτέ για αυτόν τον ιστότοπο",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Αυτός ο ιστότοπος δεν θα προσφέρει πλέον αποθήκευση",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Ο κύριος κωδικός πρόσβασης πρέπει να αποτελείται από τουλάχιστον 4 χαρακτήρες",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Εισαγάγετε τον κύριο κωδικό πρόσβασης",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Vault δεν υπάρχει",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Ξεκλειδώστε το θησαυροφυλάκιο κωδικών πρόσβασης",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Συμπληρώστε τα διαπιστευτήρια σύνδεσης",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Ο θάλαμος είναι κλειδωμένος",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(χωρίς όνομα)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Επεξεργασία τίτλου",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Τίτλος συμμετοχής…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Άλλοι από το θησαυροφυλάκιο",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Δεν υπάρχει κωδικός πρόσβασης για αυτόν τον ιστότοπο — αναζητήστε παραπάνω",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Το Vault υπάρχει ήδη",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Λάθος κύριος κωδικός πρόσβασης",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Κατεστραμμένα δεδομένα θησαυροφυλάκιου",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Μέρος του θησαυροφυλακίου βρίσκεται στη συνοδευτική επέκταση αποθήκευσης — φορτώστε το στο about:debugging και δοκιμάστε ξανά.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Κατεστραμμένα δεδομένα θησαυροφυλάκιου (συνοδευτική αποθήκευση)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Το Vault δεν μπορεί να αποκρυπτογραφηθεί",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Το θησαυροφυλάκιο χρειάζεται > ~95 KB — εγκαταστήστε τη συνοδευτική επέκταση αποθήκευσης για άλλα ~95 KB όριο συγχρονισμού.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Συνοδευτική αποθήκευση:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Συγχρονισμός αποθηκευτικού χώρου.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "ο διακομιστής δεν είναι προσβάσιμος",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Δεν βρέθηκαν διαπιστευτήρια σύνδεσης στο CSV",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Η κρυπτογραφημένη εξαγωγή ανήκει σε διαφορετικό κύριο κωδικό πρόσβασης",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Το αρχείο δεν μπορεί να αποκρυπτογραφηθεί",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Άγνωστη μορφή αρχείου",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Το αρχείο δεν περιέχει κωδικούς πρόσβασης",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Το θησαυροφυλάκιο είναι άδειο",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Η καταχώριση δεν βρέθηκε",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Η καταχώρηση δεν έχει TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Μη έγκυρο μυστικό TOTP",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Μη έγκυρο μυστικό TOTP (αναμένεται βάση 32, π.χ. από τη ρύθμιση 2FA QR)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "σύντομη (< 8 χαρακτήρες)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "κοινό κωδικό πρόσβασης",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "όχι αρκετά περίπλοκη",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Φιλτράρισμα κατά τρέχοντα ιστότοπο — κάντε κλικ για να απενεργοποιήσετε/ενεργοποιήσετε το φίλτρο",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "Εγγραφές $1",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "Επιλέχθηκε το $1",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Διαγραφή καταχωρήσεων $1; Αμετάκλητος.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Δημιουργήθηκε: $1 · Τελευταία χρήση: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ άλλες καταχωρήσεις χρησιμοποιούν τον ίδιο κωδικό πρόσβασης ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Ισχύς κωδικού πρόσβασης: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "νέο στο $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Έγινε λήψη της εξαγωγής",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Εισήχθη $1, παράβλεψη διπλότυπων $2",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Τουλάχιστον 4 χαρακτήρες",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Οι κωδικοί πρόσβασης δεν ταιριάζουν",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Σφάλμα",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Μήκος:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Γεννήτρια κωδικών πρόσβασης",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Οι κωδικοί πρόσβασης κρυπτογραφούνται με τον κύριο κωδικό πρόσβασης και συγχρονίζονται μέσω του Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Αντίγραφο",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Αντιγραφή κωδικού",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Ρυθμίσεις",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Πρόσφατοι κωδικοί πρόσβασης (κλικ = αντιγραφή):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Νέα καταχώρηση",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Τίτλος",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Ανοίξτε τη σελίδα διαχείρισης",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Άνοιγμα ιστότοπου σε νέα καρτέλα",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Καρφιτσώστε στα αγαπημένα",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Μην ζητάτε 5 λεπτά",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Επιλέξτε έναν κύριο κωδικό πρόσβασης.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "χωρίς αυτό δεν μπορείτε να έχετε πρόσβαση στο θησαυροφυλάκιο — δεν μπορεί να ανακτηθεί.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "π.χ. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "π.χ. Η τράπεζά μου, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "εργασία, τράπεζα",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 από τη ρύθμιση δύο παραγόντων",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— χωρισμένο με κόμμα",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Αντιγραφή",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 όλες οι ετικέτες",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Σημείωση τράπεζας / κάρτας",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Κάτοχος κάρτας",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Κύριος κωδικός πρόσβασης",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Νέος κύριος κωδικός πρόσβασης",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Διαγραφή επιλεγμένων",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Λήψη κρυπτογραφημένης εξαγωγής",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Τύπος καταχώρισης",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Εκτός",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Όνομα χρήστη",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Αριθμός κάρτας",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Ταξινόμηση: τελευταία χρήση",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Ταξινόμηση: κατά τοποθεσία",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Πίσω",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Ρυθμίσεις",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Κάρτα πληρωμής",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Σημείωση",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Σημειώσεις",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Κωδικός πρόσβασης / σύνδεση",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Το θησαυροφυλάκιο δεν υπάρχει ακόμα. Επιλέξτε έναν κύριο κωδικό πρόσβασης — θα προστατεύσει όλα τα δεδομένα. Χωρίς αυτό κανείς δεν μπορεί να έχει πρόσβαση στους κωδικούς πρόσβασης.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Ενημερώσεις επέκτασης",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Αυτόματη συμπλήρωση",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Εξαγωγή (αποκρυπτογραφημένο JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Εξαγωγή (κρυπτογραφημένη)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Επικίνδυνη ζώνη",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Εισαγωγή προεπισκόπησης",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Αντιγράψτε τον κωδικό από τη διαμορφωμένη συσκευή εδώ",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Ανοίξτε τη διαχείριση επεκτάσεων στο about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Καθαρίστε με την τελευταία χρήση",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Προσθήκη τηλεφώνου ή νέας συσκευής:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Τρέχων κύριος κωδικός πρόσβασης",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Συγχρονισμός τώρα",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Σκουπίστε ολόκληρο το θησαυροφυλάκιο",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Απενεργοποιήστε την ενσωματωμένη διαχείριση κωδικών πρόσβασης Firefox",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Ιστότοποι χωρίς προσφορά αποθήκευσης",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Ασφάλεια",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Ελέγξτε τις παραβιάσεις",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Αλλαγή κύριου κωδικού πρόσβασης",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Αλλαγή κύριου κωδικού πρόσβασης",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "στην ήδη διαμορφωμένη συσκευή δημιουργήστε έναν κωδικό και αντιγράψτε τον στη νέα — όλα ρυθμίζονται αυτόματα.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "δεν συγχρονίζει δεδομένα επέκτασης",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "συμπεριλαμβανομένων των καταχωρήσεων χωρίς ημερομηνία χρήσης",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "όλοι",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "κρυπτογραφημένο",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Θησαυροφυλάκιο",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Αλλάξτε τον χώρο αποθήκευσης σε Τοπικό και δοκιμάστε ξανά",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Προειδοποίηση:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(ένα σφάλμα της Mozilla που δεν έχουν διορθώσει εδώ και χρόνια). Επομένως, συγχρονίζουμε το θησαυροφυλάκιο μέσω του δικού μας διακομιστή — αυστηρά",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", κανείς δεν μπορεί να διαβάσει τους κωδικούς πρόσβασης, ούτε καν αυτός ο διακομιστής. Στον υπολογιστή δεν χρειάζεται να κάνετε τίποτα: οι ρυθμίσεις μεταφέρονται αυτόματα.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — διαχείριση κωδικού πρόσβασης (σελίδα)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Θόλος κλειδωμένος — ανοιχτός",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Δεν υπάρχει κωδικός πρόσβασης για το $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Ανοίξτε τη θήκη κωδικών πρόσβασης",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Επίδειξη",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Ξεκλειδώνω"
+  },
+  "cxError": {
+    "message": "Σφάλμα"
+  },
+  "cxSearchVault": {
+    "message": "Αναζήτηση στο θησαυροφυλάκιο…"
+  }
+}

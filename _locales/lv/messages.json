@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Seifs parolēm, kartēm, PIN kodiem un piezīmēm — šifrēts, bezsaistē, jūsu kontrolē.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Atslēgt",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Bloķēt",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Meklēt…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Saglabāt",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Dzēst",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Seifs",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Izveidot glabātuvi",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Galvenā parole",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Jaunā galvenā parole",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Galvenā parole vēlreiz",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Šai vietnei nav paroles.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(iekšējā lapa)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Pārvaldīt paroles lapā — ērti mobilajā",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Atpakaļ",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Atcelt",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Iestatījumi",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Ieraksta veids",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Parole / pieteikšanās",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Maksājumu karte",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Piezīme",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Visi veidi",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 visas atzīmes",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Tīmeklis (hosts)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Lietotājvārds",
+    "description": "username"
+  },
+  "password": {
+    "message": "Parole",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Ģenerēt",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Garums: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Simboli",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Nosaukums",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Piezīmes",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Tagi",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Izveidots",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Pēdējo reizi lietots",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP noslēpums (2FA kodi)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kartes numurs",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kartes īpašnieks",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Derīgums",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Banka / kartes piezīme",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kartes PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Nesenās paroles (klikšķis = kopēt):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Dzēst atlasītos",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Kārtot: pēdējo reizi lietotie",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Kārtot: pēc vietnes",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Kārtot: visilgāk neizmantotais",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Kārtot: jaunākais",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "bez tās jūs netiekat seifā — to nevar atgūt.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Nosaukums",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Paroles nesakrīt",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Vismaz 4 rakstzīmes",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(bez vārda)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Kļūda dzēšot",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrēts pēc pašreizējās vietnes — klikšķis pārslēdz",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klikšķis, lai kopētu",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Noņemt no izlases",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Pievienot izlasei",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Tiešām dzēst ierakstu? Neatgriezeniski.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Piezīme ir tukša",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Ievadiet kartes numuru",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Ievadiet PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Ievadiet vietni un paroli",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "vāja parole",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "vidēja parole",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "stipra parole",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "lieliska parole",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "maksājumu karte",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Vispārīgi",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sinhronizācija",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Dublējumi",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Rīki",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Paplašinājums",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automātiskā aizpildīšana",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Drošība",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Glabātuve",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automātiski aizpildīt, kad vietnei ir tieši viens konts",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Aizpildot meklēt visā seifā (arī svešas vietnes)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Sākt paroles pēc domēna (ne tikai precīza resursdatora)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automātiski bloķēt pēc neaktivitātes",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "nekad",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minūtes",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minūtes",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 stunda",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 stundas",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokāls — tikai šī ierīce (praktiski neierobežots)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — sinhronizēts (ierobežojums ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Vietnes bez piedāvājuma",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Paplašinājuma atjauninājumi",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Atvērt paplašinājuma pārvaldību vietnē about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Paroļu audits",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Palaist auditu",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Eksports / imports",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Eksports (šifrēts)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Eksports (atšifrēts JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV eksports no Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importēt atlasītos",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Importa priekšskatījums",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Bīstamā zona",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Dzēst visus ierakstus",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Dzēst visu seifu",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Tīrīšana pēc pēdējās lietošanas",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "vecāki par 6 mēnešiem",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "vecāki par 1 gadu",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "vecāki par 2 gadiem",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "vecāki par 5 gadiem",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Savienot pārī",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Savienot pārī",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Ģenerēt savienošanas kodu",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Datu noplūžu pārbaude",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Šifrēto eksportu var importēt tikai ar to pašu galveno paroli. Atšifrētais eksports un Firefox CSV eksports satur paroles lasāmā veidā — pēc importa failu izdzēsiet.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Atzīmējiet importējamos ierakstus — vērtības var rediģēt pirms saglabāšanas. Dublikāti ir iepriekš noņemti.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Izdzēš ierakstus, kuru \"pēdējo reizi lietots\" (vai izveidošanas) datums ir vecāks par izvēlēto periodu. Nevar atsaukt.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Jaunās versijas instalējas automātiski (pārbaude reizi dienā). Manuālā pārbaude: atveriet paplašinājuma pārvaldību.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Seifa veselības pārbaude: vājas un atkārtoti lietotas paroles. Lielākais risks ir paroļu reciklēšana — noplūde no vienas vietnes apdraud visas pārējās.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Internetā nepārtraukti noplūst uzlauztu vietņu paroļu datubāzes — miljardiem ierakstu. Šī pārbaude salīdzina visas jūsu paroles ar Have I Been Pwned datubāzi.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Ja jūsu parole parādās noplūdē, uzskatiet to par publiski zināmu — uzbrucēji to automātiski izmēģina visos pakalpojumos. Tā nekavējoties jāmaina visur, kur tiek lietota.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privātums: pārbaude ir anonīma (k-anonimitātes metode). Tiek nosūtīti tikai paroles hash pirmie 5 rakstzīmes — pati parole nekad ne pamet jūsu datoru.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Pārbaudei nepieciešams interneta pieslēgums un lielam seifam tā ilgst desmitiem sekunžu.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Izdzēš tikai paroles — galvenā parole, iestatījumi un never-list paliek.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Izdzēš visas paroles un galveno paroli (ieskaitot sinhronizētos datus).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Sēifs ir bloķēts — atbloķējiet to sānjoslā.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Aprēķina…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Nav",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Sēifs ir kārtībā — nav vāju vai atkārtoti lietotu paroļu.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: neviena parole nav atrasta noplūdušajās datu bāzēs.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Atkārtoti lietotās paroles:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Vājās paroles:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Noplūdušajās datu bāzēs atrastās paroles (HIBP) — nomainiet tās pēc iespējas ātrāk:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Eksports satur visas paroles LASĀMĀ veidā. Turpināt?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Galvenā parole nomainīta",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokāli, bez sinhronizācijas)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokālais režīms: paroles paliks tikai šajā ierīcē un netiks sinhronizētas.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Nederīgs vai beidzies kods",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Ievadiet savienošanas kodu",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Vai tiešām dzēst VISUS paroles ierakstus? Galvenā parole paliek. Neatgriezeniski.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Vai tiešām DZĒST visu sēifu? Šī darbība ir neatgriezeniska.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Atveriet manuāli: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Vadība atdota Firefox — iespējojiet FF iestatījumos.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · pēdējā kļūda: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Pēdējais brīdinājums — paroles tiks neatgriezeniski zaudētas. Turpināt?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Pārslēgu FF iestatījumos tagad kontrolē šis paplašinājums.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Serverim vajadzētu darboties ar HTTPS — pretējā gadījumā žetons ceļo lasāmi",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Serveris neizdeva kodu — vai ir uzstādīta aktuālā servera versija?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "serveris nav pieejams: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ serveris nereģistrē versiju",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Atveriet sānjoslu ar atslēgas ikonu rīkjoslā",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Failu nevar nolasīt: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Savienots un saglabāts — sinhronizācija aktīva",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF paroļu pārvaldnieks atspējots un bloķēts ar paplašinājumu (pārbaudīts).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Lejupielādē xpi — tad about:addons → ⚙ → Instalēt paplašinājumu no faila",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "lejupielādēt",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Šī pārlūkprogramma neatbalsta FF iestatījumu vadību.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Šī ierīce vēl nav savienota — vispirms ievadiet kodu zemāk esošajā laukā un noklikšķiniet Savienot.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Sēifs atjaunināts no servera",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Sēifs ir aktuāls",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Sēifs ir bloķēts",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Sēifs ir bloķēts — atbloķējiet to sānjoslā",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Sēifs augšupielādēts serverī",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Sēifs tikmēr tika bloķēts — atbloķējiet un mēģiniet vēlreiz",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Saglabāts",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Saglabāts",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Visi ieraksti dzēsti",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Aizpildiet servera URL un žetonu (min. 16 rakstzīmes)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " no ~100 KB sync kvotas",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " ieraksti importēti",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nekas nav importējams — atzīmējiet ierakstus",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Aizvērt",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Vai saglabāt paroli $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(nav lietotājvārda)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Jauna galvenā parole",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Galvenā parole",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Atbloķējiet un saglabājiet",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Izveidojiet glabātuvi un saglabājiet",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Ignorēt",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Nekad šai vietnei",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Šī vietne vairs nepiedāvās saglabāšanu",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Galvenajai parolei ir jābūt vismaz 4 rakstzīmēm",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Ievadiet galveno paroli",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Vault neeksistē",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Atbloķējiet paroles glabātuvi",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Aizpildiet pieteikšanās akreditācijas datus",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Velve ir bloķēta",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(bez vārda)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Rediģēt virsrakstu",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Ieraksta nosaukums…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Citi no velves",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Šai vietnei nav paroles — meklējiet augstāk",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Vault jau pastāv",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Nepareiza galvenā parole",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Bojāti glabātuves dati",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Daļa no glabātuves atrodas pavadošajā krātuves paplašinājumā — ielādējiet to sadaļā about:debugging un mēģiniet vēlreiz.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Bojāti glabātuves dati (pavadošā krātuve)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault nevar atšifrēt",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Glabāšanai nepieciešami > ~95 KB — instalējiet papildu krātuves paplašinājumu, lai iegūtu vēl aptuveni 95 KB sinhronizācijas kvotas.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Pavadošā krātuve:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Sinhronizēt krātuves kvotu.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "serveris nav sasniedzams",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "CSV failā netika atrasti pieteikšanās akreditācijas dati",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Šifrētais eksports pieder citai galvenajai parolei",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Failu nevar atšifrēt",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Nezināms faila formāts",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Failā nav paroļu",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Velve ir tukša",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Ieraksts nav atrasts",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Ierakstam nav TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Nederīgs TOTP noslēpums",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Nederīgs TOTP noslēpums (paredzams base32, piemēram, no 2FA QR iestatījuma)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "īss (< 8 rakstzīmes)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "kopējā parole",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "nav pietiekami sarežģīti",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrēts pēc pašreizējās vietnes — noklikšķiniet, lai atspējotu/iespējotu filtru",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 ieraksti",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "Atlasīts $1",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Vai dzēst $1 ierakstus? Neatgriezenisks.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Izveidots: $1 · Pēdējo reizi lietots: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ Citi ieraksti izmanto to pašu paroli ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Paroles stiprums: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "jaunums $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Eksports ir lejupielādēts",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importēts $1, izlaisti $2 dublikāti",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Vismaz 4 rakstzīmes",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Paroles nesakrīt",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Kļūda",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Garums:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Paroļu ģenerators",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Paroles tiek šifrētas ar galveno paroli un sinhronizētas, izmantojot Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopēt",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopēt kodu",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Iestatījumi",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Jaunākās paroles (noklikšķināt = kopēt):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Jauns ieraksts",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Nosaukums",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Atveriet pārvaldības lapu",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Atvērt vietni jaunā cilnē",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Piespraust izlasei",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Neprasiet 5 minūtes",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Izvēlieties galveno paroli.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "bez tā jūs nevarat piekļūt glabātuvei — to nevar atgūt.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "piem. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "piem. Mana banka, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "darbs, banka",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 no jūsu divu faktoru iestatījuma",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— atdalīts ar komatu",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopēt",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 visas atzīmes",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bankas/kartes piezīme",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kartes turētājs",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Galvenā parole",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Jauna galvenā parole",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Dzēst atlasīto",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Lejupielādēt šifrētu eksportēšanu",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Ieejas veids",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Saglabāt",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Lietotājvārds",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kartes numurs",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Kārtot: pēdējo reizi lietots",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Kārtot: pēc vietnes",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Atpakaļ",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Iestatījumi",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Norēķinu karte",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Piezīme",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Piezīmes",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Parole / pieteikšanās",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Velves vēl nav. Izvēlieties galveno paroli — tā aizsargās visus datus. Bez tā neviens nevar piekļūt parolēm.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Paplašinājuma atjauninājumi",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automātiskā aizpilde",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Eksportēt (atšifrēts JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Eksportēt (šifrēts)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Bīstamības zona",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Importēt priekšskatījumu",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Šeit nokopējiet kodu no konfigurētās ierīces",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Atveriet paplašinājumu pārvaldību vietnē about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Iztīrīt pēc pēdējās lietošanas reizes",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Tālruņa vai jaunas ierīces pievienošana:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Pašreizējā galvenā parole",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Sinhronizēt tūlīt",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Noslaukiet visu glabātuvi",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Atspējojiet iebūvēto Firefox paroļu pārvaldnieku",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Vietnes bez saglabāšanas piedāvājuma",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Drošība",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Pārbaudiet pārkāpumus",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Mainiet galveno paroli",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Mainiet galveno paroli",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "jau konfigurētajā ierīcē ģenerējiet kodu un kopējiet to jaunajā — viss tiek iestatīts automātiski.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "nesinhronizē paplašinājuma datus",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "ieskaitot ierakstus bez lietošanas datuma",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "visi",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "šifrēts",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Velvju krātuve",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Pārslēdziet krātuvi uz Vietējā un mēģiniet vēlreiz",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Brīdinājums:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Mozilla kļūda, ko viņi nav labojuši gadiem). Tāpēc mēs stingri sinhronizējam glabātuvi caur mūsu pašu serveri",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", neviens nevar nolasīt paroles, pat ne tas serveris. Datorā nekas nav jādara: iestatījumi tiek pārsūtīti automātiski.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — paroļu pārvaldība (lapa)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Velve bloķēta — atvērta",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Nav $1 paroles",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Atveriet paroļu glabātuvi",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Rādīt",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Atbloķēt"
+  },
+  "cxError": {
+    "message": "Kļūda"
+  },
+  "cxSearchVault": {
+    "message": "Meklēt glabātavā…"
+  }
+}

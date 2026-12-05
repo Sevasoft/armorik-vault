@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "パスワード、カード、PIN、メモを保管し、暗号化してオフラインで管理します。",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "ロックを解除する",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "ロック",
+    "description": "lock"
+  },
+  "search": {
+    "message": "検索…",
+    "description": "search"
+  },
+  "save": {
+    "message": "保存",
+    "description": "save"
+  },
+  "delete": {
+    "message": "消去",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "保管庫",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "ボールトの作成",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "マスターパスワード",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "新しいマスターパスワード",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "マスターパスワードをもう一度",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "このサイトにはパスワードがありません。",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(内部ページ)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "ページ内でパスワードを管理 - モバイルに適しています",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← 戻る",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "キャンセル",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "設定",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "エントリータイプ",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑パスワード/ログイン",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳支払いカード",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 注意",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "全種類",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷すべてのタグ",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "ウェブ（ホスト）",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "ユーザー名",
+    "description": "username"
+  },
+  "password": {
+    "message": "パスワード",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ 生成",
+    "description": "generate"
+  },
+  "len": {
+    "message": "長さ：",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "記号",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "タイトル",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "注意事項",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "タグ - カンマ区切り",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "作成されました",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "最後に使用した",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP シークレット (2FA コード)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "カード番号",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "カードホルダー",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "有効期限",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "銀行券/カード券",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "カード暗証番号",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "最近のパスワード (クリック = コピー):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "選択したものを削除",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "並べ替え: 最後に使用したもの",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "並べ替え: サイトごと",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "並べ替え: 最も長く使用されていないもの",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "並べ替え: 最新",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "これがないと、金庫にアクセスできなくなり、復元できなくなります。",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "名前",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "パスワードが一致しません",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "少なくとも 4 文字",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(名前なし)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "削除エラー",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "現在のサイトでフィルタリング — クリックして切り替えます",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "クリックしてコピー",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "お気に入りから削除",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "お気に入りに追加",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "本当にエントリを削除しますか?不可逆。",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "メモは空です",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "カード番号を入力してください",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "PINを入力してください",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "ウェブとパスワードを入力してください",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "弱いパスワード",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "中程度のパスワード",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "強力なパスワード",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "素晴らしいパスワード",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "支払いカード",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "一般的な",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "同期",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "バックアップ",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "ツール",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "アドオン",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "自動入力",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "安全",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "ストレージ",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "サイトにアカウントが 1 つだけある場合の自動入力",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "充填時にボールト全体を検索します (海外サイトも含む)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "(正確なホストだけでなく) ドメインごとにパスワードを照合します",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "非操作後の自動ロック",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "一度もない",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5分",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15分",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1時間",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24時間",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "ローカル — このデバイスのみ (実質的には無制限)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — 同期済み (最大 100 KB 制限)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "決してリストに載せない",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "アドオンのアップデート",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "about:addons でアドオン管理を開きます",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "パスワード監査",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "監査の実行",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "エクスポート/インポート",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "エクスポート（暗号化）",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "エクスポート (復号化された JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Firefox からの CSV エクスポート",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "選択したインポート",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "インポートプレビュー",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "危険地帯",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "すべてのエントリを削除する",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "金庫全体を拭く",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "最終使用までにパージ",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "6か月以上",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "1歳以上",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "2歳以上",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "5歳以上",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "ペア",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "ペア",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "ペアリングコードを生成する",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "データ侵害チェック",
+    "description": "hibpSec"
+  },
+  "expNote": {
+    "message": "暗号化されたエクスポートは、同じマスター パスワードを使用してのみインポートできます。 Firefox からの復号化されたエクスポートと CSV エクスポート (about:logins → エクスポート) にはプレーンテキストのパスワードが含まれています。インポート後にファイルを削除してください。",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "インポートするエントリにチェックを入れます。値は保存する前に編集できます。重複は事前にチェックされていません。",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "「最後に使用された」(使用されていない場合は作成) が選択した期間より古いエントリを削除します。元に戻すことはできません。",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "新しいバージョンは自動的にインストールされます (1 日に 1 回チェックされます)。手動チェック: アドオン管理を開きます。",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "ボールトの健全性チェック: 脆弱なパスワードと再利用されたパスワード。最大のリスクはパスワードの再利用であり、あるサイトからの漏洩が他のすべてのサイトを危険にさらすことになります。",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "侵害された Web サイトからのパスワード データベースが継続的にインターネットに漏洩し、合計で数十億件のレコードが記録されます。このチェックでは、すべてのパスワードを、漏洩したパスワードを追跡する Have I Been Pwned データベースと比較します。",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "パスワードが侵害された場合は、そのパスワードを公に知られているものとして扱います。攻撃者はすべてのサービスで自動的にパスワードを試みます。このようなパスワードは、どこで使用されてもすぐに変更する必要があります。",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "プライバシー: 小切手は匿名です (k-匿名性メソッド)。パスワード ハッシュの最初の 5 文字のみが送信されます。パスワード自体または完全なハッシュがコンピュータから流出することはありません。サービスは候補のリストを返し、ローカルで一致を確認します。",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "小切手にはインターネット接続が必要で、大規模な保管庫の場合は数十秒かかります。",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "パスワードのみを削除します。マスターパスワード、設定、およびネバーリストは残ります。",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "すべてのパスワードとマスターパスワード（同期データを含む）を削除します。",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "金庫はロックされています。サイドバーでロックを解除してください。",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "計算中…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "なし",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ ボールトは健全です。脆弱なパスワードや再利用されたパスワードはありません。",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: 漏洩したデータベースにパスワードは見つかりませんでした。",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ 再利用されたパスワード:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ 弱いパスワード:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 漏洩したデータベース (HIBP) で見つかったパスワード — できるだけ早く変更してください:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "エクスポートには、すべてのパスワードがプレーンテキストで含まれます。続く？",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "マスターパスワードが変更されました",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": "(ローカル、同期なし)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ ローカル モード: パスワードはこのデバイスにのみ保持され、他のデバイスとは同期されません。",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "無効または期限切れのコード",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "ペアリングコードを入力してください",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "本当にすべてのパスワードエントリを削除しますか?マスターパスワードは残ります。不可逆。",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "本当に金庫全体をワイプしますか?この操作は元に戻すことができません。",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "手動で開く: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "制御が Firefox に戻りました - FF 設定で有効にします。",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": "· 最後のエラー:",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "最終警告 — パスワードは永久に失われます。続く？",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "FF 設定の切り替えは、このアドオンによって制御されるようになりました。",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ サーバーは HTTPS で実行する必要があります。そうでない場合、トークンはプレーン テキストでネットワーク上を移動します。",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "サーバーはコードを発行しませんでした。サーバーの現在のバージョンはデプロイされていますか?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "サーバーが利用できません:",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ サーバーにはバージョンレコードがありません",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "ツールバーの鍵アイコンからサイドバーを開きます",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "ファイルを読み取れません:",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ ペアリングされ、保存されました - 同期がアクティブです",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF パスワード マネージャーが無効になっており、アドオンによってロックされています (確認済み)。",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "xpi をダウンロードします。次に、about:addons → ⚙ → ファイルからアドオンをインストールします (または ⚙ → アップデートを確認すると、FF が自動的にインストールします)。",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "ダウンロード",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "このブラウザは FF 設定の制御をサポートしていません。",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "このデバイスはまだペアリングされていません。まず下のフィールドにコードを入力し、「ペアリング」をクリックします。",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ ボールトはサーバーから更新されます",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ ボールトは最新です",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "金庫はロックされています",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "金庫はロックされています - サイドバーでロックを解除してください",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Vault がサーバーにアップロードされました",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "その間、金庫はロックされました - ロックを解除してもう一度お試しください",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ 保存済み",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "保存されました",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "すべてのエントリが削除されました",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "サーバーの URL とトークンを入力します (最低 16 文字)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": "約 100 KB の同期クォータ",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": "インポートされたエントリ",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "インポートするものはありません — エントリにチェックを入れます",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "ボールト: $1 エントリ、$2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": "+ コンパニオン ストレージ内の $1 KB",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "新しいパスワードは 4 文字以上である必要があります",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "$1 エントリがインポートされました",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": "、$1 の重複はスキップされました",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "$1 日以上使用されていないエントリを削除しますか?不可逆。",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "$1 エントリが削除されました",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "チェックされた $1 エントリ —",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "弱い：$1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "パスワードを共有するグループ: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "最後に成功した同期: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "最後のエラー: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ $1 が利用可能 ($2 をお持ちです) — 最も簡単な方法: about:addons → ⚙ → アップデートを確認する、または",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ 最新バージョン $1 をお持ちです",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "コードは 10 分間有効です - 新しいデバイスにコピーします",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox は設定を受け入れませんでした — 手動ルートを使用してください: about:config →signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "設定に失敗しました: $1 — about:config→signon.rememberSignons = falseを試してください",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "自動入力、セキュリティ、なしのサイト",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android同期、ストレージ",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "エクスポート/インポート、パージ",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "監査、危険",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "近い",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 $1のパスワードを保存しますか?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(ユーザー名なし)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "新しいマスターパスワード",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "マスターパスワード",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "ロックを解除して保存する",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "ボールトを作成して保存する",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "無視する",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "このサイトでは決してありません",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "このサイトでは保存は提供されなくなります",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "マスターパスワードは4文字以上である必要があります",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "マスターパスワードを入力してください",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "保管庫が存在しません",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "パスワード保管庫のロックを解除する",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "ログイン資格情報を入力します",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 金庫がロックされています",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(名前なし)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "タイトルの編集",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "エントリータイトル…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "その他は保管庫から",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "このサイトにはパスワードがありません — 上で検索してください",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "ボールトはすでに存在します",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "マスターパスワードが間違っています",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "破損したボールトデータ",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "ボールトの一部はコンパニオン ストレージ拡張機能にあります。それを about:debugging にロードして、再試行してください。",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "破損したボールト データ (コンパニオン ストレージ)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "保管庫を復号化できません",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "コンテナーには ~95 KB を超える必要があります。さらに ~95 KB の同期クォータを使用するには、コンパニオン ストレージ拡張機能をインストールします。",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "コンパニオンストレージ:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "ストレージ割り当てを同期します。",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "サーバーに到達できません",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "CSV にログイン資格情報が見つかりません",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "暗号化されたエクスポートは別のマスターパスワードに属します",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "ファイルを復号化できません",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "不明なファイル形式",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "ファイルにはパスワードが含まれていません",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "金庫は空です",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "エントリが見つかりません",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "エントリには TOTP がありません",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "無効な TOTP シークレット",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "無効な TOTP シークレット (base32 が予期されています。例: 2FA QR セットアップから)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "短い (< 8 文字)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "共通パスワード",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "十分に複雑ではありません",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "現在のサイトでフィルター - クリックしてフィルターを無効/有効にします",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 エントリ",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1を選択しました",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "$1 エントリを削除しますか?不可逆。",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "作成者: $1 · 最後に使用した: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ 他のエントリは同じパスワードを使用します ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "パスワード強度: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "$1の新機能",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "ダウンロードしたエクスポート",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "$1 をインポートし、$2 の重複をスキップしました",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "少なくとも 4 文字",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "パスワードが一致しません",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "エラー",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "長さ：",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "パスワードジェネレータ",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "パスワードはマスター パスワードで暗号化され、Firefox Sync 経由で同期されます。",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "コピー",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "コードをコピーする",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "設定",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "最近のパスワード (クリック = コピー):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "新規エントリー",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "タイトル",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "管理ページを開く",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "新しいタブでサイトを開く",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "お気に入りにピン留めする",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "5分も求めないでください",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "マスターパスワードを選択します。",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "これがなければボールトにアクセスできず、復元することもできません。",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "例えばJBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "例えば私の銀行、Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "仕事、銀行",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— 2 要素セットアップの Base32",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— カンマ区切り",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ コピー",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷すべてのタグ",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "銀行券/カード券",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "カードホルダー",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "マスターパスワード",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "新しいマスターパスワード",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "選択したものを削除",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "暗号化されたエクスポートをダウンロードする",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "エントリータイプ",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "保存",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "ユーザー名",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "カード番号",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "並べ替え: 最後に使用したもの",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "並べ替え: サイトごと",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← 戻る",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ 設定",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳支払いカード",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 注意",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 注意事項",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑パスワード/ログイン",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "ボールトはまだ存在しません。マスター パスワードを選択します。これによりすべてのデータが保護されます。これがなければ誰もパスワードにアクセスできません。",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "拡張機能のアップデート",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "自動入力",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "エクスポート (復号化された JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "エクスポート（暗号化）",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "危険地帯",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "インポートプレビュー",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "構成済みのデバイスからコードをここにコピーします",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "about:addons で拡張機能管理を開く",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "最終使用までにパージ",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "電話または新しいデバイスを追加する:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "現在のマスターパスワード",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "今すぐ同期する",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "保管庫全体をワイプする",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Firefox の組み込みパスワード マネージャーを無効にする",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "保存オファーのないサイト",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "安全",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "違反をチェックする",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "マスターパスワードを変更する",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "マスターパスワードを変更する",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "すでに構成されているデバイスでコードを生成し、それを新しいデバイスにコピーします。すべてが自動的にセットアップされます。",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "拡張データを同期しません",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "使用日のないエントリーも含む",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "全て",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "暗号化された",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "ボールトストレージ",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ ストレージをローカルに切り替えて再試行してください",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "警告：",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Mozilla のバグは何年も修正されていません)。したがって、厳密には、独自のサーバーを介してボールトを同期します。",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": "、そのサーバーであっても誰もパスワードを読み取ることはできません。コンピュータでは何もする必要はありません。設定は自動的に転送されます。",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — パスワード管理 (ページ)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 金庫はロックされています — 開いています",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "$1にはパスワードがありません",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "パスワード保管庫を開く",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "見せる",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "ロックを解除する"
+  },
+  "cxError": {
+    "message": "エラー"
+  },
+  "cxSearchVault": {
+    "message": "金庫を検索してください…"
+  }
+}

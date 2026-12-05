@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../ui.css">
+  <style>
+body{max-width:720px;margin:24px auto}
+section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+section h2{margin:0 0 10px;font-size:13px;color:var(--text);letter-spacing:.3px;text-transform:uppercase}
+section h2 .icn{margin-right:6px}
+label{line-height:1.9}
+hr{border:0;margin:0}
+</style>
+</head>
+<body>
+  <div class="row" style="align-items:center;margin-bottom:10px">
+    <h1 style="margin:0">🔑 Armorik Vault</h1>
+    <span class="grow"></span>
+    <span id="ver-tag" style="font-size:11px;font-weight:400;opacity:.7"></span>
+  </div>
+
+  <div id="tabbar" style="display:flex;gap:4px;margin-bottom:12px;flex-wrap:wrap">
+    <button class="tabbtn primary" data-tab="t-general" data-i18n="tabGeneral"></button>
+    <button class="tabbtn ghost" data-tab="t-vault" data-i18n="tabVault">Trezor</button>
+    <button class="tabbtn ghost" data-tab="t-sync" style="display:none" data-i18n="tabSync"></button>
+    <button class="tabbtn ghost" data-tab="t-backup" data-i18n="tabBackup"></button>
+    <button class="tabbtn ghost" data-tab="t-tools" data-i18n="tabTools"></button>
+    <button class="tabbtn ghost" data-tab="t-addon" data-i18n="tabAddon"></button>
+  </div>
+
+  <div id="addon-page" style="display:none;margin-bottom:12px">
+    <button class="ghost" id="o-addons"><span data-i18n="openAddons">Otevřít správu doplňku v about:addons</span></button>
+  </div>
+
+  <div id="vault-page" style="display:none">
+    <div style="margin-bottom:8px"><button class="ghost" id="o-trezor">⇱ Sidebar</button></div>
+    <iframe src="../manager/manager.html" style="width:100%;height:78vh;border:1px solid var(--line);border-radius:10px;background:var(--panel)"></iframe>
+  </div>
+
+  <section id="sec-autofill">
+  <h2><span class="icn">✏️</span><span data-i18n="autofillL">Doplňování</span></h2>
+  <label><input autocomplete="off" type="checkbox" id="o-autofill"> <span data-i18n="autofillOne"></span></label><br>
+  <label><input autocomplete="off" type="checkbox" id="o-domain"> <span data-i18n="matchDomain"></span></label><br>
+  <label><input autocomplete="off" type="checkbox" id="o-sall"> <span data-i18n="autofillAll"></span></label><br>
+  <label><input autocomplete="off" type="checkbox" id="o-ffdisable"> <span data-i18n="ffPwdOffTitle">Vypnout vestavěný správce hesel Firefoxu</span></label>
+  <div class="muted" id="ff-note" style="font-size:11px"></div>
+  <div style="margin-top:10px">
+    <span class="ok" id="o-ok"></span>
+    <span class="err" id="o-err"></span>
+  </div>
+</section>
+
+<section id="sec-security">
+  <h2><span class="icn">🔐</span><span data-i18n="securityL">Zabezpečení</span></h2>
+  <div class="row">
+    <label class="grow" style="margin:0"><span data-i18n="autoLock"></span></label>
+    <select id="o-lock" style="width:auto;margin:0">
+      <option value="0" data-i18n="never"></option>
+      <option value="5" data-i18n="min5"></option>
+      <option value="15" data-i18n="min15"></option>
+      <option value="60" data-i18n="hour1"></option>
+      <option value="1440" data-i18n="day24"></option>
+    </select>
+  </div>
+    <hr style="border-top:1px solid var(--line);margin:12px 0">
+  <label style="font-weight:600"><span data-i18n="changeMasterTitle">Změna hlavního hesla</span></label>
+  <input autocomplete="off" type="password" id="m-old" placeholder="Stávající hlavní heslo" data-i18n-ph="curMasterL">
+  <input autocomplete="off" type="password" id="m-new" placeholder="Nové hlavní heslo" data-i18n-ph="newMasterL">
+  <div class="err" id="m-err"></div>
+  <button id="m-go"><span data-i18n="changeMasterBtn">Změnit hlavní heslo</span></button>
+</section>
+
+<section id="sec-storage">
+  <h2><span class="icn">☁️</span><span data-i18n="storageTitle">Úložiště trezoru</span></h2>
+  <select id="o-area">
+    <option value="sync" data-i18n="storageSync">Firefox Sync — synchronizované (limit ~100 KB)</option>
+    <option value="local" data-i18n="storageLocal">Lokální — jen toto zařízení (prakticky bez limitu)</option>
+  </select>
+  <div class="muted" id="o-area-note"></div>
+  <div class="muted" id="usage"></div>
+</section>
+
+
+  <section id="sec-never">
+  <h2><span class="icn">🚫</span><span data-i18n="neverTitle">Weby bez nabídky uložení</span></h2>
+  <div class="list" id="never"></div>
+</section>
+
+  <section id="sec-export">
+  <h2><span class="icn">📦</span>Export / import</h2>
+  <div class="row">
+    <button id="x-enc"><span data-i18n="exportEnc">Export (zašifrovaný)</span></button>
+    <button id="x-plain" class="danger"><span data-i18n="exportPlain">Export (dešifrovaný JSON)</span></button>
+    <label class="ghost" style="padding:6px 10px;border-radius:6px;cursor:pointer">Import (JSON / FF CSV)…
+      <input autocomplete="off" type="file" id="x-file" accept=".json,.csv" class="hidden"></label>
+  </div>
+  <div class="muted" data-i18n="expNote"></div>
+  <div class="err" id="x-err"></div>
+  <div class="ok" id="x-ok"></div>
+
+  <div id="preview" class="hidden">
+    <h2><span data-i18n="importPreview">Náhled importu</span></h2>
+    <div class="muted" data-i18n="impNote"></div>
+    <div id="p-rows"></div>
+    <div class="row" style="margin-top:8px">
+      <label><input autocomplete="off" type="checkbox" id="p-all" checked><span data-i18n="selAll">vše</span></label>
+      <span class="grow"></span>
+      <button class="primary" id="p-import" data-i18n="importSel"></button>
+      <button class="ghost" id="p-cancel"><span data-i18n="cancel">Zrušit</span></button>
+    </div>
+    <div class="err" id="p-err"></div>
+    <button id="p-local" class="ghost hidden"><span data-i18n="switchLocal">⇩ Přepnout úložiště na Lokální a zkusit znovu</span></button>
+  </div>
+
+  </section>
+
+<section id="sec-purge">
+  <h2><span class="icn">🧹</span><span data-i18n="purgeTitle">Promazání podle posledního použití</span></h2>
+  <div class="row">
+    <select id="g-period" class="grow">
+      <option value="180" data-i18n="older6m"></option>
+      <option value="365" selected data-i18n="older1y"></option>
+      <option value="730" data-i18n="older2y"></option>
+      <option value="1825" data-i18n="older5y"></option>
+    </select>
+    <button class="danger" id="g-purge">Smazat</button>
+  </div>
+  <label><input autocomplete="off" type="checkbox" id="g-nodate"> <span data-i18n="inclNoDate">včetně záznamů bez data použití</span></label>
+  <div class="muted" data-i18n="purgeNote"></div>
+  <div class="ok" id="g-ok"></div>
+
+  </section>
+
+<section id="sec-upd">
+  <h2><span class="icn">🔄</span><span data-i18n="updTitle">Aktualizace doplňku</span></h2>
+  <div class="muted" data-i18n="updNote"></div>
+  <button id="upd-check" style="margin-top:6px">Zkontrolovat aktualizace</button>
+  <span class="muted" id="upd-status" style="margin-left:8px;font-size:12px"></span><a id="upd-link" href="#" style="font-size:12px"></a>
+</section>
+
+<section id="sec-audit">
+  <h2><span class="icn">🔍</span><span data-i18n="auditSec"></span></h2>
+  <div class="muted" data-i18n="auditIntro"></div>
+  <div style="margin-top:6px">
+    <button class="primary" id="a-go" data-i18n="auditGo"></button>
+  </div>
+  <div id="a-out" style="margin-top:8px"></div>
+</section>
+
+<section id="sec-hibp">
+  <h2><span class="icn">🔴</span><span data-i18n="hibpSec"></span></h2>
+  <div class="muted" data-i18n="hibpIntro1"></div>
+  <div class="muted" style="margin-top:4px" data-i18n="hibpWarn"></div>
+  <div class="muted" style="margin-top:4px" data-i18n="hibpPrivacy"></div>
+  <div class="muted" style="font-size:11px;margin-top:4px" data-i18n="hibpSlow"></div>
+  <div style="margin-top:6px">
+    <button class="ghost" id="a-hibp-go"><span data-i18n="hibpBtn">Zkontrolovat úniky</span></button>
+  </div>
+  <div id="a-out-hibp" style="margin-top:8px"></div>
+</section>
+
+<section id="sync-section">
+  <h2><span class="icn">🖥️</span>Synchronizace pro Android</h2>
+  <div class="muted">Firefox pro Android <b><span data-i18n="noSyncData">nesynchronizuje data doplňků</span></b> <span data-i18n="mozBug">(chyba Mozilly, kterou dlouhodobě neopravují). Proto trezor přenášíme přes vlastní server — výhradně</span> <b><span data-i18n="encWord">zašifrovaný</span></b><span data-i18n="encOutro">, hesla čitelně nevidí nikdo, ani ten server. Na počítači nemusíte nic řešit: nastavení se přenese samo.</span></div>
+  <div class="muted" style="margin-top:4px"><b><span data-i18n="pairTitle2">Přidání telefonu nebo nového zařízení:</span></b> <span data-i18n="pairExplain">na již nastaveném zařízení vygenerujte kód a na novém ho opište — vše se nastaví samo.</span></div>
+  <div style="margin:8px 0;padding:8px;background:var(--panel2);border-radius:6px">
+    <div class="row" style="align-items:center">
+      <button class="ghost" id="ss-pairgen" data-i18n="pairgenBtn"></button>
+      <span class="mono" id="ss-paircode" style="font-size:18px;letter-spacing:2px;color:var(--accent)"></span>
+    </div>
+    <div class="row" style="margin-top:6px">
+      <input autocomplete="off" type="text" id="ss-pairin" class="grow" placeholder="Opište sem kód z nastaveného zařízení" data-i18n-ph="pairCodeHint">
+      <button class="primary" id="ss-pairgo" data-i18n="pairBtn"></button>
+    </div>
+  </div>
+  <div>
+    <button class="ghost" id="ss-now"><span data-i18n="syncNow">Synchronizovat nyní</span></button>
+    <span class="muted" id="ss-status" style="font-size:11px;margin-left:6px"></span>
+  </div>
+  <div class="ok" id="ss-ok"></div>
+  <div class="err" id="ss-err"></div>
+  <div style="display:none">
+    <input autocomplete="off" type="text" id="ss-url">
+    <input autocomplete="off" type="password" id="ss-token">
+    <input autocomplete="off" type="checkbox" id="ss-enabled">
+    <button id="ss-save"></button>
+  </div>
+</section>
+
+<section id="sec-danger" style="border-color:var(--danger)">
+  <h2><span class="icn">⚠️</span><span data-i18n="dangerZone">Nebezpečná zóna</span></h2>
+  <button class="danger" id="delall" data-i18n="delEntries"></button>
+  <div class="muted" data-i18n="wipeEntriesNote"></div>
+  <div class="ok" id="d-ok"></div>
+  <hr style="margin:10px 0">
+  <button class="danger" id="wipe"><span data-i18n="wipeVault">Vymazat celý trezor</span></button>
+  <div class="muted" data-i18n="wipeAllNote"></div>
+</section>
+
+  <script src="../i18n.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

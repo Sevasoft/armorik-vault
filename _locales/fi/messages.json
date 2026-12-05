@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Holvi salasanoille, korteille, PIN-koodeille ja muistiinpanoille — salattu, offline, hallinnassasi.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Avaa lukitus",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Lukitse",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Hae…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Tallenna",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Poista",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Holvi",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Luo holvi",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Pääsalasana",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Uusi pääsalasana",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Pääsalasana uudelleen",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Ei salasanaa tälle sivustolle.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(sisäinen sivu)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Hallitse salasanoja sivulla — kätevä mobiilissa",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Takaisin",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Peruuta",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Asetukset",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Tietueen tyyppi",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Salasana / kirjautuminen",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Maksukortti",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Muistiinpano",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Kaikki tyypit",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 kaikki tagit",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (isäntä)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Käyttäjätunnus",
+    "description": "username"
+  },
+  "password": {
+    "message": "Salasana",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Luo",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Pituus: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symbolit",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Otsikko",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Muistiinpanot",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Tagit — pilkuin erotettuna",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Luotu",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Viimeksi käytetty",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP-salaisuus (2FA-koodit)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kortin numero",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kortin haltija",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Vanheneminen",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Pankki / kortin huomautus",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kortin PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Viimeisimmät salasanat (klikkaus = kopioi):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Poista valitut",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Järjestä: viimeksi käytetyt",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Järjestä: sivuston mukaan",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Järjestä: pisimpään käyttämättömät",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Järjestä: uusimmat",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "ilman sitä et pääse holviin — sitä ei voi palauttaa.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Nimi",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Salasanat eivät täsmää",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Vähintään 4 merkkiä",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(ei nimeä)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Virhe poistettaessa",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Suodatettu nykyisen sivuston mukaan — napsauta vaihtaaksesi",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Napsauta kopioidaksesi",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Poista suosikeista",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Lisää suosikkeihin",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Poistetaanko tietue? Peruuttamatonta.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Muistiinpano on tyhjä",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Syötä kortin numero",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Syötä PIN-koodi",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Syötä sivusto ja salasana",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "heikko salasana",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "keskitasoinen salasana",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "vahva salasana",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "erinomainen salasana",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "maksukortti",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Yleiset",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synkronointi",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Varmuuskopiot",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Työkalut",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Lisäosa",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automaattinen täyttö",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Turvallisuus",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Tallennus",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Täytä automaattisesti, kun sivustolla on tasan yksi tili",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Hae koko holvista täytettäessä (myös vieraat sivustot)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Sovita salasanat verkkotunnuksen mukaan (ei vain tarkka isäntä)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Lukitse automaattisesti käyttämättömyyden jälkeen",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "ei koskaan",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minuuttia",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minuuttia",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 tunti",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 tuntia",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Paikallinen — vain tämä laite (käytännössä rajaton)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — synkronoitu (raja ~100 kt)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Sivustot ilman tarjousta",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Lisäosan päivitykset",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Avaa lisäosien hallinta kohteessa about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Salasana-auditointi",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Suorita auditointi",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Vienti / tuonti",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Vienti (salattu)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Vienti (salauksen purkanut JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV-vienti Firefoxista",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Tuo valitut",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Tuonnin esikatselu",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Vaaravyöhyke",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Poista kaikki tietueet",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Tyhjennä koko holvi",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Puhdistus viimeisimmän käytön mukaan",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "yli 6 kuukautta vanhat",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "yli 1 vuosi vanhat",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "yli 2 vuotta vanhat",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "yli 5 vuotta vanhat",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Muodosta pari",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Muodosta pari",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Luo parituskoodi",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Tietovuototarkistus",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Salattu vienti voidaan tuoda vain samalla pääsalasanalla. Salauksen purkanut vienti ja Firefoxin CSV-vienti sisältävät salasanat selväkielisinä — poista tiedosto tuonnin jälkeen.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Valitse tuotavat tietueet — arvoja voi muokata ennen tallentamista. Kaksoiskappaleet on valmiiksi poistettu valinnoista.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Poistaa tietueet, joiden \"viimeksi käytetty\" (tai luonti) on vanhempi kuin valittu jakso. Ei voi peruuttaa.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Uudet versiot asentuvat automaattisesti (tarkistus kerran päivässä). Manuaalinen tarkistus: avaa lisäosien hallinta.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Holvin terveydentarkistus: heikot ja uudelleenkäytetyt salasanat. Suurin riski on salasanojen kierrätys — yhden sivuston vuoto vaarantaa kaikki muut.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Internetissä vuotaa jatkuvasti murtuneiden sivustojen salasanatietokantoja — miljardeja tietueita. Tämä tarkistus vertaa kaikkia salasanojasi Have I Been Pwned -tietokantaan.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Jos salasanasi esiintyy vuodossa, pidä sitä julkisesti tunnettuna — hyökkääjät kokeilevat sitä automaattisesti kaikissa palveluissa. Se on vaihdettava välittömästi kaikkialla, missä sitä käytetään.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Yksityisyys: tarkistus on anonyymi (k-anonymiteetti). Vain salasanan tiivisteen 5 ensimmäistä merkkiä lähetetään — itse salasana ei koskaan poistu tietokoneeltasi.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Tarkistus vaatii internetyhteyden ja kestää kymmeniä sekunteja suuressa holvissa.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Poistaa vain salasanat — pääsalasana, asetukset ja never-list säilyvät.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Poistaa kaikki salasanat ja pääsalasanan (mukaan lukien synkronoidut tiedot).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Holvi on lukittu — avaa se sivupaneelista.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Lasken…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Ei yhtään",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Holvi on kunnossa — ei heikkoja tai uudelleenkäytettyjä salasanoja.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: yhtään salasanaa ei löytynyt vuotaneista tietokannoista.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Uudelleenkäytetyt salasanat:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Heikot salasanat:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Vuotaneista tietokannoista löytyneet salasanat (HIBP) — vaihda ne mahdollisimman pian:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Vienti sisältää kaikki salasanat SELVÄKIELISINÄ. Jatketaanko?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Pääsalasana vaihdettu",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (paikallinen, ei synkronointia)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Paikallinen tila: salasanat jäävät vain tähän laitteeseen eivätkä synkronoidu.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Virheellinen tai vanhentunut koodi",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Syötä parituskoodi",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Poistetaanko KAIKKI salasanatietueet? Pääsalasana säilyy. Peruuttamatonta.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Tyhjennetäänkö koko holvi? Toiminto on peruuttamaton.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Avaa manuaalisesti: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Hallinta palautettu Firefoxille — ota käyttöön FF-asetuksissa.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · viimeisin virhe: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Viimeinen varoitus — salasanat menetetään pysyvästi. Jatketaanko?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "FF-asetusten kytkintä ohjaa nyt tämä lisäosa.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Palvelimen tulisi toimia HTTPS:llä — muuten tunnus kulkee selväkielisenä",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Palvelin ei antanut koodia — onko palvelimen nykyinen versio asennettu?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "palvelin ei tavoitettavissa: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ palvelin ei kirjaa versiota",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Avaa sivupaneeli työkalupalkin avainkuvakkeesta",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Tiedostoa ei voi lukea: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Pari muodostettu ja tallennettu — synkronointi aktiivinen",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF-salasanahallinta poistettu käytöstä ja lukittu lisäosalla (varmistettu).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Lataa xpi:n — sitten about:addons → ⚙ → Asenna lisäosa tiedostosta",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "lataa",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Tämä selain ei tue FF-asetusten ohjausta.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Tämä laite ei ole vielä paritettu — syötä ensin koodi alla olevaan kenttään ja napsauta Muodosta pari.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Holvi päivitetty palvelimelta",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Holvi on ajan tasalla",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Holvi on lukittu",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Holvi on lukittu — avaa se sivupaneelissa",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Holvi ladattu palvelimelle",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Holvi lukittiin sillä välin — avaa ja yritä uudelleen",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Tallennettu",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Tallennettu",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Kaikki tietueet poistettu",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Täytä palvelimen URL ja tunnus (min. 16 merkkiä)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " ~100 kt sync-kiintiöstä",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " tietuetta tuotu",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Ei tuotavaa — valitse tietueet",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Lähellä",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Tallennetaanko salasana $1:lle?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(ei käyttäjätunnusta)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Uusi pääsalasana",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Pääsalasana",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Avaa lukitus ja tallenna",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Luo holvi ja tallenna",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Sivuuttaa",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Ei koskaan tälle sivustolle",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Tämä sivusto ei enää tarjoa tallennusta",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Pääsalasanan on oltava vähintään 4 merkkiä pitkä",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Anna pääsalasana",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Holvia ei ole olemassa",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Avaa salasanavarasto",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Täytä kirjautumistiedot",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Holvi lukittu",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(ei nimeä)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Muokkaa otsikkoa",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Ilmoituksen otsikko…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Muut holvista",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Ei salasanaa tälle sivustolle – hae ylhäältä",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Holvi on jo olemassa",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Väärä pääsalasana",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Vioittuneet holvin tiedot",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Osa varastosta on lisätallennuslaajennuksessa – lataa se about:debuggingiin ja yritä uudelleen.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Vioittuneet holvin tiedot (kumppanin tallennustila)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Holvin salausta ei voi purkaa",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Varasto tarvitsee > ~95 kt — asenna lisätallennuslaajennus toiselle ~95 kt:n synkronointikiintiölle.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Seuran tallennustila:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Synkronoi tallennuskiintiö.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "palvelin tavoittamaton",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "CSV-tiedostosta ei löytynyt kirjautumistunnuksia",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Salattu vienti kuuluu eri pääsalasanalle",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Tiedoston salausta ei voi purkaa",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Tuntematon tiedostomuoto",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Tiedosto ei sisällä salasanoja",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Holvi on tyhjä",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Sisältöä ei löytynyt",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Merkinnässä ei ole TOTP:tä",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Virheellinen TOTP-salaisuus",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Virheellinen TOTP-salaisuus (odotettu base32, esim. 2FA QR -asetuksista)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "lyhyt (< 8 merkkiä)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "yhteinen salasana",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "ei tarpeeksi monimutkaista",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Suodatettu nykyisen sivuston mukaan – poista suodatin käytöstä tai ota se käyttöön napsauttamalla",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1-merkinnät",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 valittu",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Poistetaanko $1-merkinnät? Peruuttamaton.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Luotu: $1 · Viimeksi käytetty: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ Muut merkinnät käyttävät samaa salasanaa ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Salasanan vahvuus: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "uusi $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Vienti ladattu",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Tuotu $1, ohitettu $2-kopiot",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Vähintään 4 merkkiä",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Salasanat eivät täsmää",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Virhe",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Pituus:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Salasanageneraattori",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Salasanat salataan pääsalasanalla ja synkronoidaan Firefox Syncin kautta.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopioida",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopioi koodi",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Asetukset",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Viimeaikaiset salasanat (napsauta = kopioi):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Uusi merkintä",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Otsikko",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Avaa hallintasivu",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Avaa sivusto uudessa välilehdessä",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Kiinnitä suosikkeihin",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Älä pyydä 5 minuuttia",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Valitse pääsalasana.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "ilman sitä et pääse käsiksi holviin – sitä ei voi palauttaa.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "esim. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "esim. Pankkini, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "työ, pankki",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "- base32 kaksikerroksisesta asetuksestasi",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "- pilkuilla erotettuna",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopioi",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 kaikki tagit",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Pankki/korttilappu",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kortin haltija",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Pääsalasana",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Uusi pääsalasana",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Poista valitut",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Lataa salattu vienti",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Sisääntulotyyppi",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Tallentaa",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Käyttäjätunnus",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kortin numero",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Lajittele: viimeksi käytetty",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Lajittele: sivuston mukaan",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Takaisin",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Asetukset",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Maksukortti",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Huom",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Huomautuksia",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Salasana / kirjautuminen",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Varastoa ei vielä ole olemassa. Valitse pääsalasana – se suojaa kaikkia tietoja. Ilman sitä kukaan ei pääse käsiksi salasanoihin.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Laajennuspäivitykset",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Automaattinen täyttö",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Vie (salauksesta purettu JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Vie (salattu)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Vaaravyöhyke",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Tuo esikatselu",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopioi koodi määritetystä laitteesta tähän",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Avaa laajennusten hallinta about:addonsissa",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Tyhjennä viimeisellä käyttökerralla",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Puhelimen tai uuden laitteen lisääminen:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Nykyinen pääsalasana",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Synkronoi nyt",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Pyyhi koko holvi",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Poista Firefoxin sisäänrakennettu salasananhallinta käytöstä",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Sivustot ilman tallennustarjousta",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Turvallisuus",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Tarkista rikkomukset",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Vaihda pääsalasana",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Vaihda pääsalasana",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "luo koodi jo määritetylle laitteelle ja kopioi se uuteen - kaikki määritetään automaattisesti.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "ei synkronoi laajennustietoja",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "mukaan lukien merkinnät ilman käyttöpäivää",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "kaikki",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "salattu",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Varastovarasto",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Vaihda tallennustilaksi Paikallinen ja yritä uudelleen",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Varoitus:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Mozilla-vika, jota he eivät ole korjanneet vuosiin). Siksi synkronoimme holvin oman palvelimemme kautta - tiukasti",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", kukaan ei voi lukea salasanoja, ei edes tuo palvelin. Tietokoneella ei tarvitse tehdä mitään: asetukset siirretään automaattisesti.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — salasanan hallinta (sivu)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Holvi lukittu - auki",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Ei salasanaa $1:lle",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Avaa salasanavarasto",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Show",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Avata"
+  },
+  "cxError": {
+    "message": "Virhe"
+  },
+  "cxSearchVault": {
+    "message": "Etsi holvista…"
+  }
+}

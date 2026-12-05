@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="../ui.css">
+  <style>body{width:280px}</style>
+</head>
+<body>
+  <h1>🔑 <span data-i18n="extName"></span></h1>
+  <div id="v-locked" class="hidden">
+    <input autocomplete="off" type="password" id="pw" data-i18n-ph="masterPw" autofocus>
+    <div class="err" id="err"></div>
+    <button class="primary" id="b-unlock" style="width:100%" data-i18n="unlock"></button>
+  </div>
+  <div id="v-setup" class="hidden">
+    <div class="muted"><span data-i18n="setupIntro">Trezor zatím neexistuje. Zvolte hlavní heslo — bude chránit všechna data. Bez něj se k heslům nikdo nedostane.</span></div>
+    <input autocomplete="off" type="password" id="pw1" data-i18n-ph="newMasterPw">
+    <input autocomplete="off" type="password" id="pw2" data-i18n-ph="repeatPw">
+    <div class="err" id="err2"></div>
+    <button class="primary" id="b-setup" style="width:100%" data-i18n="createVault"></button>
+  </div>
+  <div id="v-main" class="hidden">
+    <div class="muted" id="site"></div>
+    <div class="list" id="list"></div>
+    <div class="row">
+      <button class="grow" id="b-vault" data-i18n="vault"></button>
+      <button class="ghost" id="b-mgr" data-i18n-title="mgrTitle">📋</button>
+      <button class="ghost" id="b-lock" data-i18n="lock"></button>
+    </div>
+  </div>
+  <script src="../i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

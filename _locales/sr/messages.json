@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Sef za lozinke, kartice, PIN-ove i beleške — šifrovan, van mreže, pod vašom kontrolom.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Otključaj",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Zaključaj",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Pretraga…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Sačuvaj",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Obriši",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Sef",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Napravi sef",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Glavna lozinka",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Nova glavna lozinka",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Glavna lozinka ponovo",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Нема лозинке за овај сајт.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(interna stranica)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Upravljanje lozinkama na stranici — praktično za mobilni",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Nazad",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Otkaži",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Podešavanja",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Tip zapisa",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Lozinka / prijava",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Platna kartica",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Beleška",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Svi tipovi",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 све ознаке",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Veb (host)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Korisničko ime",
+    "description": "username"
+  },
+  "password": {
+    "message": "Lozinka",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generiši",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Dužina: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Simboli",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Naslov",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Beleške",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Oznake — odvojene zarezom",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Kreirano",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Poslednje korišćeno",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP tajna (2FA kodovi)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Broj kartice",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Vlasnik kartice",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Istek",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Banka / beleška kartice",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "PIN kartice",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Nedavne lozinke (klik = kopiraj):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Obriši izabrane",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sortiraj: poslednje korišćeno",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sortiraj: po sajtu",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sortiraj: najduže nekorišćeno",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sortiraj: najnovije",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "bez nje ne možete u sef — ne može se povratiti.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Naziv",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Lozinke se ne poklapaju",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Najmanje 4 znaka",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(bez imena)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Greška pri brisanju",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrirano prema trenutnom sajtu — klik za prebacivanje",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klikni za kopiranje",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Ukloni iz omiljenih",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Dodaj u omiljene",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Stvarno obrisati zapis? Nepovratno.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Beleška je prazna",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Unesite broj kartice",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Unesite PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Unesite sajt i lozinku",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "slaba lozinka",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "srednja lozinka",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "jaka lozinka",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "odlična lozinka",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "platna kartica",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Opšte",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Sinhronizacija",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Rezervne kopije",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Alati",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Dodatak",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Automatsko popunjavanje",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Bezbednost",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Skladište",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Automatski popuni kada sajt ima tačno jedan nalog",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Pri popunjavanju pretraži ceo sef (i tuđe sajtove)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Upari lozinke prema domenu (ne samo tačan host)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Automatski zaključaj posle neaktivnosti",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "nikad",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minuta",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minuta",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 sat",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 sata",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokalno — samo ovaj uređaj (praktično bez limita)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — sinhronizovano (limit ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Sajtovi bez ponude",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Ažuriranja dodatka",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Otvori upravljanje dodatkom u about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Revizija lozinki",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Pokreni reviziju",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Izvoz / uvoz",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Izvoz (šifrovano)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Izvoz (dešifrovani JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV izvoz iz Firefoxa",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Uvezi izabrano",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Pregled uvoza",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Opasna zona",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Obriši sve zapise",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Obriši ceo sef",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Čišćenje prema poslednjoj upotrebi",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "starije od 6 meseci",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "starije od 1 godine",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "starije od 2 godine",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "starije od 5 godina",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Upari",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Upari",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generiši kod za uparivanje",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Provera curenja podataka",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Šifrovani izvoz može se uvesti samo sa istom glavnom lozinkom. Dešifrovani izvoz i CSV izvoz iz Firefoxa sadrže lozinke čitljivo — nakon uvoza datoteku obrišite.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Označite zapise za uvoz — vrednosti se mogu urediti pre čuvanja. Duplikati su unapred odznačeni.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Briše zapise čije je \"poslednje korišćeno\" (ili kreiranje) starije od izabranog perioda. Nepovratno.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nove verzije instaliraju se same (provera jednom dnevno). Ručna provera: otvorite upravljanje dodatkom.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Provera zdravlja sefa: slabe i ponovo korišćene lozinke. Najveći rizik je recikliranje lozinki — curenje sa jednog sajta ugrožava sve ostale.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Na internetu kontinuirano cure baze lozinki napadnutih sajtova — ukupno milijardi zapisa. Ova provera upoređuje sve vaše lozinke sa bazom Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Ako se vaša lozinka pojavila u curenju, smatrajte je javno poznatom — napadači je automatski isprobavaju na svim uslugama. Takvu lozinku odmah promenite svuda gde se koristi.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Privatnost: provera je anonimna (metoda k-anonimnosti). Šalje se samo prvih 5 znakova otiska lozinke — sama lozinka nikada ne napušta vaš računar.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Provera zahteva internet vezu i kod velikog sefa traje desetine sekundi.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Briše samo lozinke — glavna lozinka, podešavanja i never-list ostaju.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Briše sve lozinke i glavnu lozinku (uključujući sinhronizovane podatke).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Sef je zaključan — otključajte ga u bočnoj traci.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Računam…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Nema",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Sef je u redu — nema slabih niti ponovno korišćenih lozinki.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: nijedna lozinka nije pronađena u procurivelim bazama.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Ponovno korišćene lozinke:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Slabe lozinke:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Lozinke pronađene u procurivelim bazama (HIBP) — promenite ih što pre:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Izvoz sadrži sve lozinke ČITLJIVO. Nastaviti?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Glavna lozinka promenjena",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokalno, bez sinhronizacije)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokalni režim: lozinke ostaju samo na ovom uređaju i neće se sinhronizovati.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Nevažeći ili istekao kod",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Upišite kod za uparivanje",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Zaista izbrisati SVE zapise lozinki? Glavna lozinka ostaje. Nepovratno.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Zaista OBRISATI ceo sef? Ova radnja je nepovratna.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Otvorite ručno: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontrola vraćena Firefoxu — uključite u FF podešavanjima.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · poslednja greška: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Poslednje upozorenje — lozinke će biti trajno izgubljene. Nastaviti?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Prekidač u FF podešavanjima sada kontroliše ovaj dodatak.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Server bi trebalo da radi na HTTPS — inače token putuje čitljivo",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Server nije izdao kod — da li je instalirana aktuelna verzija servera?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server nedostupan: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ server ne beleži verziju",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Otvorite bočnu traku preko ikone ključa na traci alata",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Datoteku nije moguće pročitati: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Upareno i sačuvano — sinhronizacija aktivna",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF menadžer lozinki isključen i blokiran dodatkom (provereno).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Preuzima xpi — zatim about:addons → ⚙ → Instaliraj dodatak iz datoteke",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "preuzmi",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Ovaj pregledač ne podržava kontrolu FF podešavanja.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Ovaj uređaj još nije uparen — prvo upišite kod u polje ispod i kliknite Upari.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Sef ažuriran sa servera",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Sef je ažuran",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Sef je zaključan",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Sef je zaključan — otključajte ga u bočnoj traci",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Sef učitan na server",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Sef se u međuvremenu zaključio — otključajte i pokušajte ponovo",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Sačuvano",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Sačuvano",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Svi zapisi izbrisani",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Popunite URL servera i token (min. 16 znakova)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " od ~100 KB sync kvote",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " zapisa uvezeno",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Nema ništa za uvoz — označite zapise",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Затвори",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Сачувајте лозинку за ЗПХЗ1З?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(без корисничког имена)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Нова главна лозинка",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Главна лозинка",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Откључајте и сачувајте",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Направите трезор и сачувајте",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Игнорирај",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Никада за овај сајт",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Овај сајт више неће нудити уштеду",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Главна лозинка мора имати најмање 4 знака",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Унесите главну лозинку",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Трезор не постоји",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Откључајте трезор лозинки",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Попуните акредитиве за пријаву",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Трезор закључан",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(без имена)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Уреди наслов",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Наслов уноса…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Други из трезора",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Нема лозинке за овај сајт — претражите изнад",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Трезор већ постоји",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Погрешна главна лозинка",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Оштећени подаци трезора",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Део трезора је у пратећем додатку за складиштење — учитајте га у абоут:дебуггинг и покушајте поново.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Оштећени подаци трезора (праћење складиште)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Трезор се не може дешифровати",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Трезору је потребно > ~95 КБ — инсталирајте пратећу екстензију за складиштење за још око 95 КБ квоте за синхронизацију.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Пратећа меморија:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Квота за синхронизацију складишта.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "сервер недоступан",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "У ЦСВ-у нису пронађени акредитиви за пријаву",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Шифровани извоз припада другој главној лозинки",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Датотека се не може дешифровати",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Непознат формат датотеке",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Датотека не садржи лозинке",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Трезор је празан",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Унос није пронађен",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Унос нема ТОТП",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Неважећа ТОТП тајна",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Неважећа ТОТП тајна (очекује се басе32, нпр. од 2ФА КР подешавања)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "кратко (< 8 знакова)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "уобичајена лозинка",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "није довољно сложен",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Филтрирано према тренутном сајту — кликните да бисте онемогућили/омогућили филтер",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "ЗПХЗ1З уноси",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "ЗПХЗ1З изабран",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Избрисати ЗПХЗ1З уносе? Неповратно.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Направљено: ЗПХЗ1З · Последње коришћено: ЗПХЗ2З",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ остали уноси користе исту лозинку (ЗПХЗ1З×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Јачина лозинке: ЗПХЗ1З/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "ново у ЗПХЗ1З с",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Извоз је преузет",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Увезен ЗПХЗ1З, прескочени дупликати ЗПХЗ2З",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Најмање 4 знака",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Лозинке се не поклапају",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Грешка",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "дужина:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Генератор лозинки",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Лозинке су шифроване главном лозинком и синхронизоване преко Фирефок Синц-а.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Копирај",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Копирај код",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Подешавања",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Недавне лозинке (клик = копирај):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Нови унос",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Наслов",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Отворите страницу за управљање",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Отворите сајт у новој картици",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Закачите у фаворите",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Не тражите 5 минута",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Изаберите главну лозинку.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "без њега не можете приступити трезору — не може се повратити.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "нпр. ЈБСВИ3ДПЕХПК3ПКСП",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "нпр. Моја банка, Револут",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "посао, банка",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— басе32 из вашег двофакторског подешавања",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— одвојено зарезом",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Копирај",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 све ознаке",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Банка/картица нота",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Држач картице",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Главна лозинка",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Нова главна лозинка",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Избриши изабрано",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Преузмите шифровани извоз",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Тип уноса",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Сачувај",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Корисничко име",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Број картице",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Сортирај: последње коришћено",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Сортирај: по сајту",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Назад",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Подешавања",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Платна картица",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Напомена",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Белешке",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Лозинка / пријава",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Трезор још не постоји. Изаберите главну лозинку — она ће заштитити све податке. Без тога нико не може приступити лозинкама.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Ажурирања екстензија",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Аутофилл",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Извези (дешифровани ЈСОН)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Извези (шифровано)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Опасна зона",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Преглед увоза",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Копирајте код са конфигурисаног уређаја овде",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Отворите управљање екстензијама у абоут:аддонс",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Очистите после последње употребе",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Додавање телефона или новог уређаја:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Тренутна главна лозинка",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Синхронизујте сада",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Обришите цео трезор",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Онемогућите уграђени Фирефок менаџер лозинки",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Сајтови без понуде за чување",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Безбедност",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Проверите кршења",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Промените главну лозинку",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Промените главну лозинку",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "на већ конфигурисаном уређају генеришите код и копирајте га на нови — све се подешава аутоматски.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "не синхронизује податке екстензије",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "укључујући уносе без датума употребе",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "све",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "шифровано",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Складиште у трезору",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Пребаците складиште на локално и покушајте поново",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Упозорење:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(Мозилла грешка коју нису поправили годинама). Због тога синхронизујемо трезор преко сопственог сервера — стриктно",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", нико не може да прочита лозинке, чак ни тај сервер. На рачунару не морате ништа да радите: подешавања се аутоматски преносе.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Арморик — управљање лозинкама (страница)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Трезор закључан — отворен",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Нема лозинке за ЗПХЗ1З",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Отворите трезор лозинки",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Схов",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Откључај"
+  },
+  "cxError": {
+    "message": "Грешка"
+  },
+  "cxSearchVault": {
+    "message": "Претражите трезор…"
+  }
+}

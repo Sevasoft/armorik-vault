@@ -1,0 +1,1291 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Трезор за пароли, карти, ПИН кодове и бележки — криптиран, офлайн, под ваш контрол.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Отключи",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Заключване",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Търсене...",
+    "description": "search"
+  },
+  "save": {
+    "message": "Запазване",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Изтриване",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Трезор",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Създаване на трезор",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Главна парола",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Нова главна парола",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Отново главна парола",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Няма парола за този сайт.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(вътрешна страница)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Управлявайте пароли в страница — добре за мобилни устройства",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Назад",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Отказ",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Настройки",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Тип вход",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Парола / вход",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Платежна карта",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 ПИН",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Забележка",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Всички видове",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 всички тагове",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Уеб (хост)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Потребителско име",
+    "description": "username"
+  },
+  "password": {
+    "message": "Парола",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Генериране",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Дължина:",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Символи",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Заглавие",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Бележки",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Етикети",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Създаден",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Последно използван",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP тайна (2FA кодове)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Номер на картата",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Картодържател",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Изтичане",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Бележка от банка/карта",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "ПИН на картата",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Скорошни пароли (щракване = копиране):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Изтриване на избраното",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Сортиране: последно използвано",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Сортиране: по сайт",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Сортиране: най-дълго неизползвано",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Сортиране: най-нови",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "без него губите достъп до трезора — той не може да бъде възстановен.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Име",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Паролите не съвпадат",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Най-малко 4 знака",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(без име)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Грешка при изтриването",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Филтриран по текущия сайт — щракнете за превключване",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Кликнете, за да копирате",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Премахване от любими",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Добавяне към любими",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Наистина ли изтрихте записа? Необратимо.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Бележката е празна",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Въведете номера на картата",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Въведете PIN",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Въведете уеб и парола",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "слаба парола",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "средна парола",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "силна парола",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "отлична парола",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "платежна карта",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "генерал",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Синхронизация",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Архивиране",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Инструменти",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Добавка",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Автоматично попълване",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "сигурност",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Съхранение",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Автоматично попълване, когато сайтът има точно един акаунт",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Търсене в целия трезор при попълване (дори в чужди сайтове)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Съпоставете паролите по домейн (не само по точен хост)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Автоматично заключване след неактивност",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "никога",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 минути",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 минути",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 час",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 часа",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Локално — само това устройство (практически неограничено)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — синхронизирано (лимит ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Списък никога",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Актуализации на добавките",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Отворете управлението на добавките в about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Одит на парола",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Изпълнете одит",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Експорт/импорт",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Експортиране (криптирано)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Експортиране (дешифриран JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "Експортиране на CSV от Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Избрано импортиране",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Визуализация на импортиране",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Опасна зона",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Изтрийте всички записи",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Избършете целия трезор",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Почистете при последна употреба",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "по-стари от 6 месеца",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "по-стари от 1 година",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "по-стари от 2 години",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "по-стари от 5 години",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "чифт",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "чифт",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Генериране на код за сдвояване",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Проверка за нарушаване на данните",
+    "description": "hibpSec"
+  },
+  "expNote": {
+    "message": "Шифрованото експортиране може да се импортира само със същата главна парола. Декриптираният експорт и CSV експортът от Firefox (about:logins → Export) съдържат пароли в обикновен текст — изтрийте файла след импортиране.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Отбележете записите за импортиране — стойностите могат да се редактират преди запазване. Дубликатите са предварително непроверени.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Изтрива записи, чието „последно използване“ (или създаване, ако никога не е използвано) е по-старо от избрания период. Не може да се отмени.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Новите версии се инсталират автоматично (проверяват се веднъж на ден). Ръчна проверка: отворете управлението на добавките.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Проверка на състоянието на трезора: слаби и повторно използвани пароли. Най-големият риск е повторното използване на парола – изтичане на информация от един сайт застрашава всички останали.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "Базите данни с пароли от нарушени уебсайтове непрекъснато изтичат в интернет — общо милиарди записи. Тази проверка сравнява всичките ви пароли с базата данни Have I Been Pwned, която проследява изтеклите пароли.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Ако вашата парола се появи при пробив, третирайте я като публично известна - нападателите я пробват автоматично във всички услуги. Такава парола трябва да се смени незабавно навсякъде, където се използва.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Поверителност: проверката е анонимна (метод на k-анонимност). Изпращат се само първите 5 знака от хеша на паролата — самата парола или пълният хеш никога не напуска компютъра ви. Услугата връща списък с кандидати и вие проверявате съответствието локално.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Проверката изисква интернет връзка и отнема десетки секунди за голям трезор.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Изтрива само пароли — главната парола, настройките и списъкът никога остават.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Изтрива всички пароли и главната парола (включително синхронизирани данни).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Трезорът е заключен — отключете го в страничната лента.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Изчислява се...",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Няма",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Трезорът е здрав — няма слаби или повторно използвани пароли.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: не е открита парола в изтеклите бази данни.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Повторно използвани пароли:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Слаби пароли:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Пароли, намерени в изтекли бази данни (HIBP) — променете ги възможно най-скоро:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Експортирането съдържа всички пароли в ОБИЧЕН ТЕКСТ. Продължаване?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Главната парола е променена",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": "(локално, без синхронизация)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Локален режим: паролите остават само на това устройство и няма да се синхронизират с други.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Невалиден или изтекъл код",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Въведете кода за сдвояване",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Наистина ли да изтриете ВСИЧКИ въведени пароли? Главната парола остава. Необратимо.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Наистина ли ИЗБРИВАТЕ целия трезор? Това действие е необратимо.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Отворете ръчно: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Контролът е върнат на Firefox — активирайте го в настройките на FF.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": "· последна грешка:",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Последно предупреждение — паролите ще бъдат загубени завинаги. Продължаване?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Превключвателят на настройките на FF вече се контролира от тази добавка.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Сървърът трябва да работи на HTTPS — в противен случай токенът пътува по мрежата в обикновен текст",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Сървърът не е издал код — текущата версия на сървъра внедрена ли е?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "сървърът е недостъпен:",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ сървърът няма запис на версия",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Отворете страничната лента чрез иконата на ключ в лентата с инструменти",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Не може да се прочете файл:",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Сдвоени и запазени — активна синхронизация",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF мениджърът на пароли е деактивиран и заключен от добавката (проверено).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Изтегля xpi — след това about:addons → ⚙ → Инсталирайте добавката от файл (или ⚙ → Проверете за актуализации и FF я инсталира сам)",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "изтегляне",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Този браузър не поддържа контролиране на настройките на FF.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Това устройство все още не е сдвоено — първо въведете кода в полето по-долу и щракнете върху Сдвояване.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Vault актуализиран от сървъра",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Vault е актуален",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Трезорът е заключен",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Трезорът е заключен — отключете го в страничната лента",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Vault е качен на сървъра",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Междувременно трезорът е заключен — отключете и опитайте отново",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Запазено",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Запазено",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Всички записи са изтрити",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Попълнете URL адреса на сървъра и токена (мин. 16 знака)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": "от ~100 KB квота за синхронизиране",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": "импортирани записи",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Няма нищо за импортиране — отбележете записите",
+    "description": "nothingToImport"
+  },
+  "usageLine": {
+    "message": "Трезор: $1 записи, $2 KB$3$4",
+    "description": "usageLine"
+  },
+  "extSuffix": {
+    "message": "+ $1 KB в придружаващото хранилище",
+    "description": "extSuffix"
+  },
+  "newPwShort": {
+    "message": "Новата парола трябва да е поне 4 знака",
+    "description": "newPwShort"
+  },
+  "importedFull": {
+    "message": "Записите $1 са импортирани",
+    "description": "importedFull"
+  },
+  "skippedDup": {
+    "message": ", $1 дубликатите са пропуснати",
+    "description": "skippedDup"
+  },
+  "pruneConfirm": {
+    "message": "Да се ​​изтрият ли записи, които не са използвани повече от $1 дни? Необратимо.",
+    "description": "pruneConfirm"
+  },
+  "prunedN": {
+    "message": "Записите $1 са изтрити",
+    "description": "prunedN"
+  },
+  "auditSummary": {
+    "message": "Проверени $1 записи —",
+    "description": "auditSummary"
+  },
+  "auditWeakCount": {
+    "message": "слаб: $1",
+    "description": "auditWeakCount"
+  },
+  "auditReusedCount": {
+    "message": "групи, споделящи парола: $1",
+    "description": "auditReusedCount"
+  },
+  "lastSyncOk": {
+    "message": "Последна успешна синхронизация: $1",
+    "description": "lastSyncOk"
+  },
+  "lastErrorCap": {
+    "message": "Последна грешка: $1",
+    "description": "lastErrorCap"
+  },
+  "updAvailable": {
+    "message": "⬇ Наличен $1 (имате $2) — най-лесният: about:addons → ⚙ → Проверете за актуализации или",
+    "description": "updAvailable"
+  },
+  "updCurrent": {
+    "message": "✓ имате най-новата версия $1",
+    "description": "updCurrent"
+  },
+  "pairCodeValid": {
+    "message": "Кодът е валиден 10 минути — копирайте го на новото устройство",
+    "description": "pairCodeValid"
+  },
+  "ffSetupFail": {
+    "message": "⚠ Firefox не прие настройката — използвайте ръчния маршрут: about:config → signon.rememberSignons = false",
+    "description": "ffSetupFail"
+  },
+  "ffSetupErr": {
+    "message": "Неуспешно задаване: $1 — опитайте about:config → signon.rememberSignons = false",
+    "description": "ffSetupErr"
+  },
+  "descGeneral": {
+    "message": "Автоматично попълване, сигурност, сайтове без",
+    "description": "descGeneral"
+  },
+  "descSync": {
+    "message": "Android синхронизиране, съхранение",
+    "description": "descSync"
+  },
+  "descBackup": {
+    "message": "Експорт / импорт, чистка",
+    "description": "descBackup"
+  },
+  "descTools": {
+    "message": "Одит, опасно",
+    "description": "descTools"
+  },
+  "cxClose": {
+    "message": "затвори",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Запазване на паролата за $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(без потребителско име)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Нова главна парола",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Главна парола",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Отключете и запазете",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Създайте трезор и запазете",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Игнорирайте",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Никога за този сайт",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Този сайт вече няма да предлага спестяване",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Главната парола трябва да е поне 4 знака",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Въведете главната парола",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Трезорът не съществува",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Отключете хранилището с пароли",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Попълнете идентификационните данни за вход",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Трезорът е заключен",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(без име)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Редактиране на заглавието",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Заглавие на записа…",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Други от трезора",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Няма парола за този сайт — потърсете по-горе",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Трезорът вече съществува",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Грешна главна парола",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Повредени данни от трезора",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "Част от трезора е в придружаващото разширение за съхранение — заредете го в about:debugging и опитайте отново.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Повредени данни от трезора (придружаващо хранилище)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault не може да бъде дешифриран",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Трезорът се нуждае от > ~95 KB — инсталирайте придружаващото разширение за съхранение за още ~95 KB квота за синхронизиране.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Придружаващо хранилище:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Синхронизирайте квотата за съхранение.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "сървърът е недостъпен",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "В CSV файла не са намерени идентификационни данни за вход",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Шифрованото експортиране принадлежи на различна главна парола",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Файлът не може да бъде дешифриран",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Неизвестен файлов формат",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Файлът не съдържа пароли",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Трезорът е празен",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Записът не е намерен",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Записът няма TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Невалидна TOTP тайна",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Невалидна тайна за TOTP (очаква се base32, напр. от настройка на 2FA QR)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "кратко (< 8 знака)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "обща парола",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "не е достатъчно сложен",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Филтриран по текущия сайт — щракнете, за да деактивирате/активирате филтъра",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1 записи",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "Избран $1",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Изтриване на $1 записи? Необратимо.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Създаден: $1 · Последно използван: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ други записи използват същата парола ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Сила на паролата: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "ново в $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Експортирането е изтеглено",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Импортиран $1, пропуснати дубликати на $2",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Най-малко 4 знака",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Паролите не съвпадат",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Грешка",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Дължина:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Генератор на пароли",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Паролите се криптират с главната парола и се синхронизират чрез Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "копие",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Копирайте кода",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Настройки",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Скорошни пароли (щракване = копиране):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Нов запис",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Заглавие",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Отворете страницата за управление",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Отворете сайта в нов раздел",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Фиксиране към любими",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Не питайте за 5 минути",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Изберете главна парола.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "без него нямате достъп до трезора — той не може да бъде възстановен.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "напр. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "напр. Моята банка, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "работа, банка",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 от вашата двуфакторна настройка",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— разделени със запетая",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Копиране",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 всички тагове",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Бележка от банка/карта",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Картодържател",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Главна парола",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Нова главна парола",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Изтриване на избраното",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Изтеглете криптиран експорт",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Тип вход",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Запазване",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Потребителско име",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Номер на картата",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Сортиране: последно използвано",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Сортиране: по сайт",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Назад",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Настройки",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Платежна карта",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Забележка",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Бележки",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Парола / вход",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Трезорът все още не съществува. Изберете главна парола — тя ще защити всички данни. Без него никой няма достъп до паролите.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Актуализации на разширенията",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Автоматично попълване",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Експортиране (дешифриран JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Експортиране (криптирано)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Опасна зона",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Визуализация на импортиране",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Копирайте кода от конфигурираното устройство тук",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Отворете управлението на разширенията в about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Почистете при последна употреба",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Добавяне на телефон или ново устройство:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Текуща главна парола",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Синхронизиране сега",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Избършете целия трезор",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Деактивирайте вградения мениджър на пароли на Firefox",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Сайтове без запазена оферта",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "сигурност",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Проверете нарушенията",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Промяна на главната парола",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Промяна на главната парола",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "на вече конфигурираното устройство генерирайте код и го копирайте на новото — всичко се настройва автоматично.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "не синхронизира данни за разширението",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "включително записи без дата на използване",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "всички",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "криптиран",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Съхранение в трезор",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Превключете хранилището на локално и опитайте отново",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Предупреждение:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(бъг на Mozilla, който не са коригирали от години). Затова ние синхронизираме трезора чрез нашия собствен сървър — стриктно",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", никой не може да прочете паролите, дори и този сървър. На компютъра не трябва да правите нищо: настройките се прехвърлят автоматично.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — управление на пароли (страница)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Трезорът е заключен — отворен",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Няма парола за $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Отворете хранилището за пароли",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Покажи",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Отключи"
+  },
+  "cxError": {
+    "message": "Грешка"
+  },
+  "cxSearchVault": {
+    "message": "Претърсете трезора..."
+  }
+}

@@ -1,0 +1,1207 @@
+{
+  "extName": {
+    "message": "Armorik Vault",
+    "description": "extName"
+  },
+  "extDescription": {
+    "message": "Hvelv for passord, kort, PIN-koder og notater — kryptert, offline, under din kontroll.",
+    "description": "extDescription"
+  },
+  "unlock": {
+    "message": "Lås opp",
+    "description": "unlock"
+  },
+  "lock": {
+    "message": "Lås",
+    "description": "lock"
+  },
+  "search": {
+    "message": "Søk…",
+    "description": "search"
+  },
+  "save": {
+    "message": "Lagre",
+    "description": "save"
+  },
+  "delete": {
+    "message": "Slett",
+    "description": "delete"
+  },
+  "vault": {
+    "message": "Hvelv",
+    "description": "vault"
+  },
+  "createVault": {
+    "message": "Opprett hvelv",
+    "description": "createVault"
+  },
+  "masterPw": {
+    "message": "Hovedpassord",
+    "description": "masterPw"
+  },
+  "newMasterPw": {
+    "message": "Nytt hovedpassord",
+    "description": "newMasterPw"
+  },
+  "repeatPw": {
+    "message": "Hovedpassord igjen",
+    "description": "repeatPw"
+  },
+  "noPwForSite": {
+    "message": "Ingen passord for denne siden.",
+    "description": "noPwForSite"
+  },
+  "internalPage": {
+    "message": "(intern side)",
+    "description": "internalPage"
+  },
+  "mgrTitle": {
+    "message": "Administrer passord på en side — bra for mobil",
+    "description": "mgrTitle"
+  },
+  "back": {
+    "message": "← Tilbake",
+    "description": "back"
+  },
+  "cancel": {
+    "message": "Avbryt",
+    "description": "cancel"
+  },
+  "settings": {
+    "message": "Innstillinger",
+    "description": "settings"
+  },
+  "entryType": {
+    "message": "Oppføringstype",
+    "description": "entryType"
+  },
+  "tLogin": {
+    "message": "🔑 Passord / innlogging",
+    "description": "tLogin"
+  },
+  "tCard": {
+    "message": "💳 Betalingskort",
+    "description": "tCard"
+  },
+  "tPin": {
+    "message": "🔢 PIN",
+    "description": "tPin"
+  },
+  "tNote": {
+    "message": "📝 Notat",
+    "description": "tNote"
+  },
+  "allTypes": {
+    "message": "Alle typer",
+    "description": "allTypes"
+  },
+  "allTags": {
+    "message": "🏷 alle tagger",
+    "description": "allTags"
+  },
+  "webHost": {
+    "message": "Web (vert)",
+    "description": "webHost"
+  },
+  "username": {
+    "message": "Brukernavn",
+    "description": "username"
+  },
+  "password": {
+    "message": "Passord",
+    "description": "password"
+  },
+  "generate": {
+    "message": "↻ Generer",
+    "description": "generate"
+  },
+  "len": {
+    "message": "Lengde: ",
+    "description": "len"
+  },
+  "symbolsL": {
+    "message": "Symboler",
+    "description": "symbolsL"
+  },
+  "title": {
+    "message": "Tittel",
+    "description": "title"
+  },
+  "notesL": {
+    "message": "Notater",
+    "description": "notesL"
+  },
+  "tagsL": {
+    "message": "Tagger — separert med komma",
+    "description": "tagsL"
+  },
+  "created": {
+    "message": "Opprettet",
+    "description": "created"
+  },
+  "lastUsedL": {
+    "message": "Sist brukt",
+    "description": "lastUsedL"
+  },
+  "totpL": {
+    "message": "TOTP-hemmelighet (2FA-koder)",
+    "description": "totpL"
+  },
+  "cardNum": {
+    "message": "Kortnummer",
+    "description": "cardNum"
+  },
+  "cardHolder": {
+    "message": "Kortholder",
+    "description": "cardHolder"
+  },
+  "cardExp": {
+    "message": "Utløp",
+    "description": "cardExp"
+  },
+  "cardBank": {
+    "message": "Bank / kortnotat",
+    "description": "cardBank"
+  },
+  "pinCard": {
+    "message": "Kortets PIN",
+    "description": "pinCard"
+  },
+  "recentPw": {
+    "message": "Nylige passord (klikk = kopier):",
+    "description": "recentPw"
+  },
+  "delSelected": {
+    "message": "Slett valgte",
+    "description": "delSelected"
+  },
+  "sortLastUsed": {
+    "message": "Sorter: sist brukt",
+    "description": "sortLastUsed"
+  },
+  "sortHost": {
+    "message": "Sorter: etter nettsted",
+    "description": "sortHost"
+  },
+  "sortUnused": {
+    "message": "Sorter: lengst ubrukt",
+    "description": "sortUnused"
+  },
+  "sortNewest": {
+    "message": "Sorter: nyeste",
+    "description": "sortNewest"
+  },
+  "setupWarn": {
+    "message": "uten det mister du tilgang til hvelvet — det kan ikke gjenopprettes.",
+    "description": "setupWarn"
+  },
+  "nameL": {
+    "message": "Navn",
+    "description": "nameL"
+  },
+  "errPwMismatch": {
+    "message": "Passordene stemmer ikke overens",
+    "description": "errPwMismatch"
+  },
+  "errMin4": {
+    "message": "Minst 4 tegn",
+    "description": "errMin4"
+  },
+  "noName": {
+    "message": "(uten navn)",
+    "description": "noName"
+  },
+  "errDeleting": {
+    "message": "Feil ved sletting",
+    "description": "errDeleting"
+  },
+  "siteFilterTip": {
+    "message": "Filtrert etter gjeldende nettsted — klikk for å veksle",
+    "description": "siteFilterTip"
+  },
+  "clickToCopy": {
+    "message": "Klikk for å kopiere",
+    "description": "clickToCopy"
+  },
+  "favRemove": {
+    "message": "Fjern fra favoritter",
+    "description": "favRemove"
+  },
+  "favAdd": {
+    "message": "Legg til i favoritter",
+    "description": "favAdd"
+  },
+  "confirmDelEntry": {
+    "message": "Virkelig slette oppføringen? Uangivelig.",
+    "description": "confirmDelEntry"
+  },
+  "noteEmpty": {
+    "message": "Notatet er tomt",
+    "description": "noteEmpty"
+  },
+  "fillCardNum": {
+    "message": "Skriv inn kortnummeret",
+    "description": "fillCardNum"
+  },
+  "fillPin": {
+    "message": "Skriv inn PIN-koden",
+    "description": "fillPin"
+  },
+  "fillWebPw": {
+    "message": "Skriv inn nettsted og passord",
+    "description": "fillWebPw"
+  },
+  "pwWeak": {
+    "message": "svakt passord",
+    "description": "pwWeak"
+  },
+  "pwMedium": {
+    "message": "middels passord",
+    "description": "pwMedium"
+  },
+  "pwStrong": {
+    "message": "sterkt passord",
+    "description": "pwStrong"
+  },
+  "pwGreat": {
+    "message": "utmerket passord",
+    "description": "pwGreat"
+  },
+  "defCard": {
+    "message": "betalingskort",
+    "description": "defCard"
+  },
+  "tabGeneral": {
+    "message": "Generelt",
+    "description": "tabGeneral"
+  },
+  "tabSync": {
+    "message": "Synkronisering",
+    "description": "tabSync"
+  },
+  "tabBackup": {
+    "message": "Sikkerhetskopier",
+    "description": "tabBackup"
+  },
+  "tabTools": {
+    "message": "Verktøy",
+    "description": "tabTools"
+  },
+  "tabAddon": {
+    "message": "Utvidelse",
+    "description": "tabAddon"
+  },
+  "autofillSec": {
+    "message": "Autofylling",
+    "description": "autofillSec"
+  },
+  "securitySec": {
+    "message": "Sikkerhet",
+    "description": "securitySec"
+  },
+  "storageSec": {
+    "message": "Lagring",
+    "description": "storageSec"
+  },
+  "autofillOne": {
+    "message": "Fyll ut automatisk når nettstedet har nøyaktig én konto",
+    "description": "autofillOne"
+  },
+  "autofillAll": {
+    "message": "Søk i hele hvelvet ved utfylling (også fremmede nettsteder)",
+    "description": "autofillAll"
+  },
+  "matchDomain": {
+    "message": "Match passord etter domene (ikke bare eksakt vert)",
+    "description": "matchDomain"
+  },
+  "autoLock": {
+    "message": "Lås automatisk etter inaktivitet",
+    "description": "autoLock"
+  },
+  "never": {
+    "message": "aldri",
+    "description": "never"
+  },
+  "min5": {
+    "message": "5 minutter",
+    "description": "min5"
+  },
+  "min15": {
+    "message": "15 minutter",
+    "description": "min15"
+  },
+  "hour1": {
+    "message": "1 time",
+    "description": "hour1"
+  },
+  "day24": {
+    "message": "24 timer",
+    "description": "day24"
+  },
+  "storageLocal": {
+    "message": "Lokal — kun denne enheten (praktisk ubegrenset)",
+    "description": "storageLocal"
+  },
+  "storageSync": {
+    "message": "Firefox Sync — synkronisert (grense ~100 KB)",
+    "description": "storageSync"
+  },
+  "neverlistSec": {
+    "message": "Nettsteder uten tilbud",
+    "description": "neverlistSec"
+  },
+  "updateSec": {
+    "message": "Utvidelsesoppdateringer",
+    "description": "updateSec"
+  },
+  "addonMgr": {
+    "message": "Åpne utvidelsesbehandling i about:addons",
+    "description": "addonMgr"
+  },
+  "auditSec": {
+    "message": "Passordrevisjon",
+    "description": "auditSec"
+  },
+  "auditGo": {
+    "message": "Kjør revisjon",
+    "description": "auditGo"
+  },
+  "backupSec": {
+    "message": "Eksport / import",
+    "description": "backupSec"
+  },
+  "expEnc": {
+    "message": "Eksport (kryptert)",
+    "description": "expEnc"
+  },
+  "expPlain": {
+    "message": "Eksport (dekryptert JSON)",
+    "description": "expPlain"
+  },
+  "csvFf": {
+    "message": "CSV-eksport fra Firefox",
+    "description": "csvFf"
+  },
+  "importSel": {
+    "message": "Importer valgte",
+    "description": "importSel"
+  },
+  "previewImp": {
+    "message": "Importforhåndsvisning",
+    "description": "previewImp"
+  },
+  "dangerSec": {
+    "message": "Faresone",
+    "description": "dangerSec"
+  },
+  "delEntries": {
+    "message": "Slett alle oppføringer",
+    "description": "delEntries"
+  },
+  "wipeAll": {
+    "message": "Slett hele hvelvet",
+    "description": "wipeAll"
+  },
+  "purgeSec": {
+    "message": "Opprydding etter siste bruk",
+    "description": "purgeSec"
+  },
+  "older6m": {
+    "message": "eldre enn 6 måneder",
+    "description": "older6m"
+  },
+  "older1y": {
+    "message": "eldre enn 1 år",
+    "description": "older1y"
+  },
+  "older2y": {
+    "message": "eldre enn 2 år",
+    "description": "older2y"
+  },
+  "older5y": {
+    "message": "eldre enn 5 år",
+    "description": "older5y"
+  },
+  "syncPair": {
+    "message": "Koble",
+    "description": "syncPair"
+  },
+  "pairBtn": {
+    "message": "Koble",
+    "description": "pairBtn"
+  },
+  "pairgenBtn": {
+    "message": "Generer paringskode",
+    "description": "pairgenBtn"
+  },
+  "hibpSec": {
+    "message": "Sjekk for datalekkasjer",
+    "description": "hibp section"
+  },
+  "expNote": {
+    "message": "Den krypterte eksporten kan bare importeres med samme hovedpassord. Den dekrypterte eksporten og CSV-eksporten fra Firefox inneholder passord i klartekst — slett filen etter import.",
+    "description": "expNote"
+  },
+  "impNote": {
+    "message": "Merk oppføringene som skal importeres — verdiene kan redigeres før lagring. Duplikater er forhåndsavmerket.",
+    "description": "impNote"
+  },
+  "purgeNote": {
+    "message": "Sletter oppføringer hvis \"sist brukt\" (eller opprettelse) er eldre enn valgt periode. Kan ikke angres.",
+    "description": "purgeNote"
+  },
+  "updNote": {
+    "message": "Nye versjoner installeres automatisk (sjekk en gang daglig). Manuell sjekk: åpne utvidelsesbehandling.",
+    "description": "updNote"
+  },
+  "auditIntro": {
+    "message": "Helsesjekk av hvelvet: svake og gjenbrukte passord. Den største risikoen er passordgjenbruk — en lekkasje fra ett nettsted bringer alle andre i fare.",
+    "description": "auditIntro"
+  },
+  "hibpIntro1": {
+    "message": "På internett lekker det kontinuerlig passorddatabaser fra hackede nettsteder — milliarder av oppføringer. Denne sjekken sammenligner alle passordene dine med databasen Have I Been Pwned.",
+    "description": "hibpIntro1"
+  },
+  "hibpWarn": {
+    "message": "Hvis passordet ditt dukker opp i en lekkasje, betrakt det som offentlig kjent — angripere prøver det automatisk på alle tjenester. Det må endres umiddelbart overalt det brukes.",
+    "description": "hibpWarn"
+  },
+  "hibpPrivacy": {
+    "message": "Personvern: sjekken er anonym (k-anonymitet). Bare de første 5 tegnene i passordets hash sendes — selve passordet forlater aldri datamaskinen din.",
+    "description": "hibpPrivacy"
+  },
+  "hibpSlow": {
+    "message": "Sjekken krever internettforbindelse og tar flere titalls sekunder for et stort hvelv.",
+    "description": "hibpSlow"
+  },
+  "wipeEntriesNote": {
+    "message": "Sletter bare passord — hovedpassord, innstillinger og never-list forblir.",
+    "description": "wipeEntriesNote"
+  },
+  "wipeAllNote": {
+    "message": "Sletter alle passord og hovedpassordet (inkludert synkroniserte data).",
+    "description": "wipeAllNote"
+  },
+  "lockedSidebar": {
+    "message": "Hvelvet er låst — lås det opp i sidepanelet.",
+    "description": "lockedSidebar"
+  },
+  "computing": {
+    "message": "Beregner…",
+    "description": "computing"
+  },
+  "noneFound": {
+    "message": "Ingen",
+    "description": "noneFound"
+  },
+  "vaultOk": {
+    "message": "✓ Hvelvet er i orden — ingen svake eller gjenbrukte passord.",
+    "description": "vaultOk"
+  },
+  "hibpNone": {
+    "message": "✓ HIBP: ingen passord funnet i lekkede databaser.",
+    "description": "hibpNone"
+  },
+  "reusedHead": {
+    "message": "⚠ Gjenbrukte passord:",
+    "description": "reusedHead"
+  },
+  "weakHead": {
+    "message": "⚠ Svake passord:",
+    "description": "weakHead"
+  },
+  "pwnedHead": {
+    "message": "🔴 Passord funnet i lekkede databaser (HIBP) — endre dem så snart som mulig:",
+    "description": "pwnedHead"
+  },
+  "plainExportWarn": {
+    "message": "Eksporten inneholder alle passord i KLARTEKST. Fortsette?",
+    "description": "plainExportWarn"
+  },
+  "pwChanged": {
+    "message": "Hovedpassord endret",
+    "description": "pwChanged"
+  },
+  "localSuffix": {
+    "message": " (lokal, ingen synkronisering)",
+    "description": "localSuffix"
+  },
+  "localWarn": {
+    "message": "⚠ Lokal modus: passord blir bare på denne enheten og synkroniseres ikke.",
+    "description": "localWarn"
+  },
+  "pairBad": {
+    "message": "Ugyldig eller utløpt kode",
+    "description": "pairBad"
+  },
+  "pairPrompt": {
+    "message": "Skriv inn paringskoden",
+    "description": "pairPrompt"
+  },
+  "delAllConfirm": {
+    "message": "Virkelig slette ALLE passordoppføringer? Hovedpassordet beholdes. Uangivelig.",
+    "description": "delAllConfirm"
+  },
+  "wipeConfirm": {
+    "message": "Virkelig SLETTE hele hvelvet? Handlingen er uangivelig.",
+    "description": "wipeConfirm"
+  },
+  "addonsManual": {
+    "message": "Åpne manuelt: about:addons (Ctrl+Shift+A)",
+    "description": "addonsManual"
+  },
+  "ffControlBack": {
+    "message": "Kontrollen returnert til Firefox — aktiver i FF-innstillinger.",
+    "description": "ffControlBack"
+  },
+  "lastError": {
+    "message": " · siste feil: ",
+    "description": "lastError"
+  },
+  "finalWarn": {
+    "message": "Siste advarsel — passordene vil bli permanent tapt. Fortsette?",
+    "description": "finalWarn"
+  },
+  "ffControlled": {
+    "message": "Bryteren i FF-innstillingene styres nå av denne utvidelsen.",
+    "description": "ffControlled"
+  },
+  "serverHttps": {
+    "message": "⚠ Serveren bør kjøre på HTTPS — ellers reiser tokenet i klartekst",
+    "description": "serverHttps"
+  },
+  "serverNoCode": {
+    "message": "Serveren utstedte ingen kode — er den gjeldende serverversjonen installert?",
+    "description": "serverNoCode"
+  },
+  "serverDown": {
+    "message": "server utilgjengelig: ",
+    "description": "serverDown"
+  },
+  "serverNoVersion": {
+    "message": "⚠ serveren har ingen versjonsregistrering",
+    "description": "serverNoVersion"
+  },
+  "sidebarHowto": {
+    "message": "Åpne sidepanelet via nøkkelikonet i verktøylinjen",
+    "description": "sidebarHowto"
+  },
+  "fileReadErr": {
+    "message": "Filen kan ikke leses: ",
+    "description": "fileReadErr"
+  },
+  "pairedOk": {
+    "message": "✓ Paret og lagret — synkronisering aktiv",
+    "description": "pairedOk"
+  },
+  "ffPwdOff": {
+    "message": "✓ FF-passordbehandler deaktivert og låst av utvidelsen (verifisert).",
+    "description": "ffPwdOff"
+  },
+  "xpiHowto": {
+    "message": "Laster ned xpi — deretter about:addons → ⚙ → Installer utvidelse fra fil",
+    "description": "xpiHowto"
+  },
+  "download": {
+    "message": "last ned",
+    "description": "download"
+  },
+  "ffNoControl": {
+    "message": "Denne nettleseren støtter ikke kontroll av FF-innstillinger.",
+    "description": "ffNoControl"
+  },
+  "notPaired": {
+    "message": "Denne enheten er ikke paret ennå — skriv først inn koden i feltet nedenfor og klikk Koble.",
+    "description": "notPaired"
+  },
+  "vaultFromServer": {
+    "message": "✓ Hvelv oppdatert fra serveren",
+    "description": "vaultFromServer"
+  },
+  "vaultCurrent": {
+    "message": "✓ Hvelvet er oppdatert",
+    "description": "vaultCurrent"
+  },
+  "locked": {
+    "message": "Hvelvet er låst",
+    "description": "locked"
+  },
+  "lockedSide": {
+    "message": "Hvelvet er låst — lås det opp i sidepanelet",
+    "description": "lockedSide"
+  },
+  "vaultToServer": {
+    "message": "✓ Hvelv lastet opp til serveren",
+    "description": "vaultToServer"
+  },
+  "vaultLockedRetry": {
+    "message": "Hvelvet ble låst i mellomtiden — lås opp og prøv igjen",
+    "description": "vaultLockedRetry"
+  },
+  "savedOk": {
+    "message": "✓ Lagret",
+    "description": "savedOk"
+  },
+  "saved": {
+    "message": "Lagret",
+    "description": "saved"
+  },
+  "entriesDeleted": {
+    "message": "Alle oppføringer slettet",
+    "description": "entriesDeleted"
+  },
+  "fillUrlToken": {
+    "message": "Fyll inn server-URL og token (min. 16 tegn)",
+    "description": "fillUrlToken"
+  },
+  "syncQuota": {
+    "message": " av ~100 KB sync-kvote",
+    "description": "syncQuota"
+  },
+  "importedN": {
+    "message": " oppføringer importert",
+    "description": "importedN"
+  },
+  "nothingToImport": {
+    "message": "Ingenting å importere — merk oppføringene",
+    "description": "nothingToImport"
+  },
+  "cxClose": {
+    "message": "Lukke",
+    "description": "cxClose"
+  },
+  "cxSavePrompt": {
+    "message": "🔑 Lagre passord for $1?",
+    "description": "cxSavePrompt"
+  },
+  "cxNoUser": {
+    "message": "(ingen brukernavn)",
+    "description": "cxNoUser"
+  },
+  "cxNewMaster": {
+    "message": "Nytt hovedpassord",
+    "description": "cxNewMaster"
+  },
+  "cxMasterPw": {
+    "message": "Hovedpassord",
+    "description": "cxMasterPw"
+  },
+  "cxUnlockSave": {
+    "message": "Lås opp og lagre",
+    "description": "cxUnlockSave"
+  },
+  "cxCreateSave": {
+    "message": "Lag hvelv og lagre",
+    "description": "cxCreateSave"
+  },
+  "cxIgnore": {
+    "message": "Overse",
+    "description": "cxIgnore"
+  },
+  "cxNever": {
+    "message": "Aldri for denne siden",
+    "description": "cxNever"
+  },
+  "cxNeverDone": {
+    "message": "Denne siden vil ikke lenger tilby lagring",
+    "description": "cxNeverDone"
+  },
+  "cxMasterShort": {
+    "message": "Hovedpassordet må være på minst 4 tegn",
+    "description": "cxMasterShort"
+  },
+  "cxEnterMaster": {
+    "message": "Skriv inn hovedpassordet",
+    "description": "cxEnterMaster"
+  },
+  "cxNoVault": {
+    "message": "Vault eksisterer ikke",
+    "description": "cxNoVault"
+  },
+  "cxUnlockVault": {
+    "message": "Lås opp passordhvelvet",
+    "description": "cxUnlockVault"
+  },
+  "cxFillCreds": {
+    "message": "Fyll inn påloggingsinformasjon",
+    "description": "cxFillCreds"
+  },
+  "cxVaultLocked": {
+    "message": "🔒 Hvelv låst",
+    "description": "cxVaultLocked"
+  },
+  "cxNoName": {
+    "message": "(ingen navn)",
+    "description": "cxNoName"
+  },
+  "cxEditTitle": {
+    "message": "Rediger tittel",
+    "description": "cxEditTitle"
+  },
+  "cxTitlePh": {
+    "message": "Oppføringstittel...",
+    "description": "cxTitlePh"
+  },
+  "cxOthers": {
+    "message": "Andre fra hvelvet",
+    "description": "cxOthers"
+  },
+  "cxNoMatch": {
+    "message": "Ikke noe passord for denne siden – søk ovenfor",
+    "description": "cxNoMatch"
+  },
+  "errVaultExists": {
+    "message": "Arkiv eksisterer allerede",
+    "description": "errVaultExists"
+  },
+  "errBadMaster": {
+    "message": "Feil hovedpassord",
+    "description": "errBadMaster"
+  },
+  "errCorrupt": {
+    "message": "Ødelagte hvelvdata",
+    "description": "errCorrupt"
+  },
+  "errCompPart": {
+    "message": "En del av hvelvet er i tilleggslagringsutvidelsen – last den inn i about:debugging og prøv igjen.",
+    "description": "errCompPart"
+  },
+  "errCorruptComp": {
+    "message": "Ødelagte hvelvdata (medfølgende lagring)",
+    "description": "errCorruptComp"
+  },
+  "errDecrypt": {
+    "message": "Vault kan ikke dekrypteres",
+    "description": "errDecrypt"
+  },
+  "errNeedComp": {
+    "message": "Hvelvet trenger > ~95 KB – installer tilleggslagringsutvidelsen for ytterligere ~95 KB med synkroniseringskvote.",
+    "description": "errNeedComp"
+  },
+  "errCompPrefix": {
+    "message": "Følgelagring:",
+    "description": "errCompPrefix"
+  },
+  "errQuota": {
+    "message": "Synkroniseringslagringskvote.",
+    "description": "errQuota"
+  },
+  "errServerDown": {
+    "message": "server utilgjengelig",
+    "description": "errServerDown"
+  },
+  "errCsvEmpty": {
+    "message": "Fant ingen påloggingsinformasjon i CSV-en",
+    "description": "errCsvEmpty"
+  },
+  "errWrongMaster": {
+    "message": "Den krypterte eksporten tilhører et annet hovedpassord",
+    "description": "errWrongMaster"
+  },
+  "errFileDecrypt": {
+    "message": "Filen kan ikke dekrypteres",
+    "description": "errFileDecrypt"
+  },
+  "errFileFormat": {
+    "message": "Ukjent filformat",
+    "description": "errFileFormat"
+  },
+  "errFileEmpty": {
+    "message": "Filen inneholder ingen passord",
+    "description": "errFileEmpty"
+  },
+  "errVaultEmpty": {
+    "message": "Hvelvet er tomt",
+    "description": "errVaultEmpty"
+  },
+  "errNotFound": {
+    "message": "Oppføring ikke funnet",
+    "description": "errNotFound"
+  },
+  "errNoTotp": {
+    "message": "Oppføringen har ingen TOTP",
+    "description": "errNoTotp"
+  },
+  "errBadTotp": {
+    "message": "Ugyldig TOTP-hemmelighet",
+    "description": "errBadTotp"
+  },
+  "errBadTotpHint": {
+    "message": "Ugyldig TOTP-hemmelighet (forventet base32, f.eks. fra 2FA QR-oppsett)",
+    "description": "errBadTotpHint"
+  },
+  "whyShort": {
+    "message": "kort (< 8 tegn)",
+    "description": "whyShort"
+  },
+  "whyCommon": {
+    "message": "felles passord",
+    "description": "whyCommon"
+  },
+  "whySimple": {
+    "message": "ikke komplisert nok",
+    "description": "whySimple"
+  },
+  "chipFilter": {
+    "message": "Filtrert etter gjeldende nettsted – klikk for å deaktivere/aktivere filteret",
+    "description": "chipFilter"
+  },
+  "entriesCount": {
+    "message": "$1-oppføringer",
+    "description": "entriesCount"
+  },
+  "selectedN": {
+    "message": "$1 valgt",
+    "description": "selectedN"
+  },
+  "delNConfirm": {
+    "message": "Vil du slette $1-oppføringer? Irreversibel.",
+    "description": "delNConfirm"
+  },
+  "createdUsed": {
+    "message": "Opprettet: $1 · Sist brukt: $2",
+    "description": "createdUsed"
+  },
+  "samePwWarn": {
+    "message": "— ⚠ andre oppføringer bruker samme passord ($1×)",
+    "description": "samePwWarn"
+  },
+  "strengthTitle": {
+    "message": "Passordstyrke: $1/100",
+    "description": "strengthTitle"
+  },
+  "totpNewIn": {
+    "message": "ny i $1 s",
+    "description": "totpNewIn"
+  },
+  "ioExported": {
+    "message": "Eksport lastet ned",
+    "description": "ioExported"
+  },
+  "ioImported": {
+    "message": "Importerte $1, hoppet over $2 duplikater",
+    "description": "ioImported"
+  },
+  "min4": {
+    "message": "Minst 4 tegn",
+    "description": "min4"
+  },
+  "pwMismatch": {
+    "message": "Passord stemmer ikke",
+    "description": "pwMismatch"
+  },
+  "errGeneric": {
+    "message": "Feil",
+    "description": "errGeneric"
+  },
+  "genLen": {
+    "message": "Lengde:",
+    "description": "genLen"
+  },
+  "genTitle": {
+    "message": "Passordgenerator",
+    "description": "genTitle"
+  },
+  "setupHint": {
+    "message": "Passord krypteres med hovedpassordet og synkroniseres via Firefox Sync.",
+    "description": "setupHint"
+  },
+  "copy": {
+    "message": "Kopiere",
+    "description": "copy"
+  },
+  "copyCode": {
+    "message": "Kopier koden",
+    "description": "copyCode"
+  },
+  "settings2": {
+    "message": "Innstillinger",
+    "description": "settings2"
+  },
+  "genRecent": {
+    "message": "Nylige passord (klikk = kopier):",
+    "description": "genRecent"
+  },
+  "newEntry": {
+    "message": "Ny oppføring",
+    "description": "newEntry"
+  },
+  "titleL": {
+    "message": "Tittel",
+    "description": "titleL"
+  },
+  "openManager": {
+    "message": "Åpne administrasjonssiden",
+    "description": "openManager"
+  },
+  "openWebTab": {
+    "message": "Åpne nettstedet i ny fane",
+    "description": "openWebTab"
+  },
+  "pinFav": {
+    "message": "Fest til favoritter",
+    "description": "pinFav"
+  },
+  "mute5": {
+    "message": "Ikke be om 5 minutter",
+    "description": "mute5"
+  },
+  "chooseMaster": {
+    "message": "Velg et hovedpassord.",
+    "description": "chooseMaster"
+  },
+  "masterWarn": {
+    "message": "uten det kan du ikke få tilgang til hvelvet - det kan ikke gjenopprettes.",
+    "description": "masterWarn"
+  },
+  "totpPh": {
+    "message": "f.eks. JBSWY3DPEHPK3PXP",
+    "description": "totpPh"
+  },
+  "titlePh": {
+    "message": "f.eks. Banken min, Revolut",
+    "description": "titlePh"
+  },
+  "tagsPh": {
+    "message": "jobb, bank",
+    "description": "tagsPh"
+  },
+  "totpHint": {
+    "message": "— base32 fra ditt tofaktoroppsett",
+    "description": "totpHint"
+  },
+  "tagsHint": {
+    "message": "— kommaseparert",
+    "description": "tagsHint"
+  },
+  "copyBtn": {
+    "message": "⧉ Kopier",
+    "description": "copyBtn"
+  },
+  "allTagsOpt": {
+    "message": "🏷 alle tagger",
+    "description": "allTagsOpt"
+  },
+  "cardBankL": {
+    "message": "Bank/kortseddel",
+    "description": "cardBankL"
+  },
+  "cardHolderL": {
+    "message": "Kortholder",
+    "description": "cardHolderL"
+  },
+  "masterPwL": {
+    "message": "Hovedpassord",
+    "description": "masterPwL"
+  },
+  "newMasterL": {
+    "message": "Nytt hovedpassord",
+    "description": "newMasterL"
+  },
+  "delSel": {
+    "message": "Slett valgte",
+    "description": "delSel"
+  },
+  "dlEncExport": {
+    "message": "Last ned kryptert eksport",
+    "description": "dlEncExport"
+  },
+  "typeL": {
+    "message": "Oppføringstype",
+    "description": "typeL"
+  },
+  "save2": {
+    "message": "Spare",
+    "description": "save2"
+  },
+  "usernameL2": {
+    "message": "Brukernavn",
+    "description": "usernameL2"
+  },
+  "cardNumL": {
+    "message": "Kortnummer",
+    "description": "cardNumL"
+  },
+  "sortUsed": {
+    "message": "Sortering: sist brukt",
+    "description": "sortUsed"
+  },
+  "sortWeb": {
+    "message": "Sorter: etter nettsted",
+    "description": "sortWeb"
+  },
+  "backBtn": {
+    "message": "← Tilbake",
+    "description": "backBtn"
+  },
+  "settingsGear": {
+    "message": "⚙ Innstillinger",
+    "description": "settingsGear"
+  },
+  "typeCard": {
+    "message": "💳 Betalingskort",
+    "description": "typeCard"
+  },
+  "typeNote": {
+    "message": "📝 Merk",
+    "description": "typeNote"
+  },
+  "typeNotes": {
+    "message": "📝 Notater",
+    "description": "typeNotes"
+  },
+  "typeLogin": {
+    "message": "🔑 Passord / pålogging",
+    "description": "typeLogin"
+  },
+  "setupIntro": {
+    "message": "Hvelvet eksisterer ikke ennå. Velg et hovedpassord - det vil beskytte alle data. Uten det kan ingen få tilgang til passordene.",
+    "description": "setupIntro"
+  },
+  "updTitle": {
+    "message": "Utvidelsesoppdateringer",
+    "description": "updTitle"
+  },
+  "autofillL": {
+    "message": "Autofyll",
+    "description": "autofillL"
+  },
+  "exportPlain": {
+    "message": "Eksporter (dekryptert JSON)",
+    "description": "exportPlain"
+  },
+  "exportEnc": {
+    "message": "Eksporter (kryptert)",
+    "description": "exportEnc"
+  },
+  "dangerZone": {
+    "message": "Faresone",
+    "description": "dangerZone"
+  },
+  "importPreview": {
+    "message": "Importer forhåndsvisning",
+    "description": "importPreview"
+  },
+  "pairCodeHint": {
+    "message": "Kopier koden fra den konfigurerte enheten her",
+    "description": "pairCodeHint"
+  },
+  "openAddons": {
+    "message": "Åpne utvidelsesadministrasjon i about:addons",
+    "description": "openAddons"
+  },
+  "purgeTitle": {
+    "message": "Rens ved siste bruk",
+    "description": "purgeTitle"
+  },
+  "pairTitle2": {
+    "message": "Legge til en telefon eller ny enhet:",
+    "description": "pairTitle2"
+  },
+  "curMasterL": {
+    "message": "Nåværende hovedpassord",
+    "description": "curMasterL"
+  },
+  "syncNow": {
+    "message": "Synkroniser nå",
+    "description": "syncNow"
+  },
+  "wipeVault": {
+    "message": "Tørk hele hvelvet",
+    "description": "wipeVault"
+  },
+  "ffPwdOffTitle": {
+    "message": "Deaktiver den innebygde Firefox-passordbehandlingen",
+    "description": "ffPwdOffTitle"
+  },
+  "neverTitle": {
+    "message": "Nettsteder uten lagringstilbud",
+    "description": "neverTitle"
+  },
+  "securityL": {
+    "message": "Sikkerhet",
+    "description": "securityL"
+  },
+  "hibpBtn": {
+    "message": "Sjekk brudd",
+    "description": "hibpBtn"
+  },
+  "changeMasterTitle": {
+    "message": "Endre hovedpassord",
+    "description": "changeMasterTitle"
+  },
+  "changeMasterBtn": {
+    "message": "Endre hovedpassord",
+    "description": "changeMasterBtn"
+  },
+  "pairExplain": {
+    "message": "på den allerede konfigurerte enheten generer en kode og kopier den til den nye - alt settes opp automatisk.",
+    "description": "pairExplain"
+  },
+  "noSyncData": {
+    "message": "synkroniserer ikke utvidelsesdata",
+    "description": "noSyncData"
+  },
+  "inclNoDate": {
+    "message": "inkludert oppføringer uten bruksdato",
+    "description": "inclNoDate"
+  },
+  "selAll": {
+    "message": "alle",
+    "description": "selAll"
+  },
+  "encWord": {
+    "message": "kryptert",
+    "description": "encWord"
+  },
+  "storageTitle": {
+    "message": "Hvelvlagring",
+    "description": "storageTitle"
+  },
+  "switchLocal": {
+    "message": "⇩ Bytt lagring til Lokal og prøv på nytt",
+    "description": "switchLocal"
+  },
+  "attention": {
+    "message": "Advarsel:",
+    "description": "attention"
+  },
+  "mozBug": {
+    "message": "(en Mozilla-feil de ikke har fikset på flere år). Derfor synkroniserer vi hvelvet gjennom vår egen server - strengt tatt",
+    "description": "mozBug"
+  },
+  "encOutro": {
+    "message": ", ingen kan lese passordene, ikke engang den serveren. På datamaskinen trenger du ikke å gjøre noe: innstillingene overføres automatisk.",
+    "description": "encOutro"
+  },
+  "cmManager": {
+    "message": "🔑 Armorik — passordadministrasjon (side)",
+    "description": "cmManager"
+  },
+  "cmLockedOpen": {
+    "message": "🔒 Hvelv låst — åpen",
+    "description": "cmLockedOpen"
+  },
+  "cmNoPw": {
+    "message": "Ingen passord for $1",
+    "description": "cmNoPw"
+  },
+  "cmOpenVault": {
+    "message": "Åpne passordhvelvet",
+    "description": "cmOpenVault"
+  },
+  "showPw": {
+    "message": "Vise",
+    "description": "showPw"
+  },
+  "cxUnlock": {
+    "message": "Låse opp"
+  },
+  "cxError": {
+    "message": "Feil"
+  },
+  "cxSearchVault": {
+    "message": "Søk i hvelvet..."
+  }
+}
